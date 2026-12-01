@@ -1,5 +1,5 @@
-Sonido de guitarra de nailon de «Teoría de guitarra»
-=====================================================
+Sonidos del acompañamiento del Editor de partituras
+====================================================
 
 Estos archivos (.wav y sonidos.json) son una selección de muestras sacadas del banco de
 sonidos «MuseScore_General v0.2» (MuseScore_General.sf3), convertidas a WAV mono de 16 bits
