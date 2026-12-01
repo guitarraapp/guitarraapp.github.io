@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#121212">
 <title>Bucles de práctica</title>
 <style>
 :root{--bg:#121212;--panel:#1e1e1e;--cell:#2d2d2d;--bd:#3d3d3d;--ac:#00e676;--acd:#1b5e20;--acm:#388e3c;--tx:#e0e0e0;--mu:#8a8a8a}
@@ -14,73 +15,91 @@ a{color:var(--ac)}
 #piece-name:empty{display:none}
 .vbox{max-width:calc(50vh*16/9);width:100%;margin:0 auto}
 .vwrap{position:relative;width:100%;aspect-ratio:16/9;margin:0 auto;background:#000;border-radius:10px;overflow:hidden}
-.vwrap iframe,.vwrap>div{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vwrap iframe,.vwrap>#yt-player{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vwrap video{position:absolute;inset:0;width:100%;height:100%;background:#000;display:none}
 .vwrap.local video{display:block}
 .vwrap.local iframe,.vwrap.local #yt-player{display:none}
-body.islocal #qg{display:none}
+body.mirror .vwrap iframe,body.mirror .vwrap video{transform:scaleX(-1)}
+.over{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;background:var(--acd);border:2px solid var(--ac);color:#fff;font-size:1.05rem;font-weight:700;padding:14px 20px;border-radius:12px;max-width:90%;box-shadow:0 4px 20px #000a}
+.over[hidden]{display:none}
 input,select,button{background:var(--cell);color:#fff;border:1px solid var(--bd);padding:8px 10px;border-radius:6px;font:inherit;font-size:.9rem}
-input{width:84px}
+input{width:96px}
 button{cursor:pointer;min-height:40px}
 button:hover,select:hover{background:#3b3b3b}
 .ac{background:var(--acd);border-color:var(--ac)}.ac:hover{background:var(--acm)}
 .dg{background:#b71c1c;border-color:#b71c1c}.dg:hover{background:#d32f2f}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row.end{align-items:flex-end}
 .g{display:flex;flex-direction:column;gap:4px}
-.g>label{font-size:.7rem;color:var(--mu)}
-.seg{display:flex;gap:4px;align-items:center}
-#nv{min-width:56px}
-.status{font-size:.82rem;color:var(--mu);min-height:1.3em}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:6px;background:var(--panel);padding:12px;border-radius:10px}
-.cell{background:var(--cell);border:1px solid var(--bd);color:#ccc;padding:9px 4px;text-align:center;border-radius:5px;font-weight:bold;cursor:pointer;font-size:.8rem;line-height:1.3}
+.g>label,.lb{font-size:.72rem;color:var(--mu)}
+.seg{display:inline-flex;gap:0;border:1px solid var(--bd);border-radius:7px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-height:36px;padding:6px 11px;background:var(--cell)}
+.seg button+button{border-left:1px solid var(--bd)}
+.seg button.on{background:var(--ac);color:#000;font-weight:700}
+.status{font-size:.85rem;color:var(--mu);min-height:1.3em}
+.ctl{background:var(--panel);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.ctl .big{font-weight:700;color:#fff;min-width:64px;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;background:var(--panel);padding:12px;border-radius:10px}
+.cell{background:var(--cell);border:1px solid var(--bd);color:#ccc;padding:8px 4px;text-align:center;border-radius:5px;font-weight:bold;cursor:pointer;font-size:.85rem;line-height:1.3;user-select:none}
 .cell:hover{background:#3c3c3c}
-.cell small{display:block;font-weight:normal;font-size:.72rem;color:var(--mu)}
+.cell small{display:block;font-weight:normal;font-size:.7rem;color:var(--mu)}
 .cell.active{background:var(--ac);color:#000;border-color:var(--ac);box-shadow:0 0 8px rgba(0,230,118,.5)}
 .cell.active small{color:#063}
 .cell.span{background:var(--acd);color:#fff;border-color:var(--ac)}
 .cell.span small{color:#a5d6a7}
-details{background:var(--panel);border-radius:8px;padding:10px 14px;font-size:.85rem}
-details>.row{margin-top:10px}
-summary{cursor:pointer}
-.help{color:var(--mu);line-height:1.5;font-size:.78rem}
+.gmsg{grid-column:1/-1;color:var(--mu);font-size:.85rem;text-align:center;padding:8px}
+details{background:var(--panel);border-radius:8px;padding:10px 14px;font-size:.88rem}
+details>.row,details>.blk{margin-top:12px}
+summary{cursor:pointer;font-weight:600}
+.help{color:var(--mu);line-height:1.5;font-size:.8rem}
+.help table{border-collapse:collapse;width:100%;margin:6px 0}.help td{border-bottom:1px solid var(--bd);padding:4px 6px;vertical-align:top}
+.help td:first-child{white-space:nowrap}
 code{background:#0d0d0d;color:var(--ac);padding:1px 6px;border-radius:4px;word-break:break-all}
-.hint{font-size:.78rem;color:var(--mu);text-align:center;margin:0}
-body.listen .pr{display:none!important}
-body:not(.listen) .ls{display:none!important}
-@media(hover:none){.hint{display:none}}
-@media(max-width:560px){input{width:72px}.grid{grid-template-columns:repeat(auto-fill,minmax(76px,1fr))}}
+#lnk{width:100%;font-size:.78rem}
+.only-comp,.only-seg{display:none}
+body.comp .only-comp{display:revert}body:not(.comp) .only-seg{display:revert}
+body.comp .row.only-comp,body:not(.comp) .row.only-seg{display:flex}
+.ver{font-size:.75rem;color:var(--mu);text-align:center;margin:6px 0 0}
+@media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(60px,1fr))}}
 </style>
 </head>
 <body>
 <div class="container">
  <div id="piece-name"></div>
- <div class="vbox"><div class="vwrap" id="vwrap"><div id="yt-player"></div><video id="lv" controls playsinline preload="metadata"></video></div></div>
+ <div class="vbox"><div class="vwrap" id="vwrap"><div id="yt-player"></div><video id="lv" controls playsinline preload="metadata"></video>
+  <button class="over" id="pick" hidden></button><button class="over" id="go" hidden></button></div></div>
+
+ <div class="row">
+  <button class="ac" id="p0" title="Ver el vídeo desde el principio">▶ 0:00</button>
+  <button class="ac" id="pS" title="Ver desde el inicio de los bucles">▶ Inicio</button>
+  <button class="dg" id="stop" title="Detener">⏹</button>
+  <select id="speed" title="Velocidad"></select>
+ </div>
  <div class="status" id="status"></div>
 
- <div class="row pr">
-  <button class="ac" id="p0">▶ 0:00</button><button class="ac" id="pS">▶ Inicio</button><button class="ac" id="pL">▶ Loop</button>
-  <button class="dg" id="stop" title="Detener">⏹</button>
- </div>
- <div class="row ls">
-  <button class="ac" id="l0">▶ Escuchar desde 0:00</button><button class="ac" id="lS">▶ Escuchar desde inicio</button>
-  <button id="lp" title="Pausa / continuar">⏯</button>
+ <div class="ctl">
+  <div class="row"><span class="lb">Inicio</span><span class="big" id="tv">0:00</span>
+   <span class="seg"><button data-n="-0.5" title="−0,5 s">«</button><button data-n="-0.1" title="−0,1 s">‹</button><button data-n="0.1" title="+0,1 s">›</button><button data-n="0.5" title="+0,5 s">»</button></span>
+   <button id="mark" title="El bucle 1 (o el compás 1) empieza en el punto que está sonando">📍 Aquí</button></div>
+  <div class="row"><span class="lb">Seguidos</span><span class="seg" id="chips"></span><span class="lb" id="unitlb">bucles</span></div>
+  <div class="row"><button id="copy">🔗 Copiar enlace</button><button id="fix" class="only-comp" title="Pulsa justo cuando empieza un compás lejano: corrige el tempo">🎯 Fijar compás aquí</button></div>
+  <input id="lnk" readonly hidden>
  </div>
 
+ <div class="grid" id="grid"></div>
+
  <details id="settings"><summary>⚙ Ajustes</summary>
-  <div class="row">
-   <div class="g"><label for="start">Inicio (mm:ss)</label><input id="start" value="0:00" inputmode="numeric"></div>
-   <div class="g pr"><label for="delay">Delay inicio (s)</label><input type="number" id="delay" value="0" step="1"></div>
-   <div class="g pr"><label>Ajuste fino (±0,5 s)</label>
-    <div class="seg"><button id="nm">−</button><button id="nv" title="Poner a cero">0</button><button id="np">+</button></div></div>
+  <div class="row"><span class="lb">Bucles por</span><span class="seg"><button data-mode="seg" id="mSeg">Segundos</button><button data-mode="comp" id="mComp">Compases</button></span></div>
+  <div class="row end">
+   <div class="g"><label for="start">Inicio (mm:ss)</label><input id="start" value="0:00" inputmode="decimal"></div>
+   <div class="g only-seg"><label for="dur">Duración del bucle (s)</label><input type="number" id="dur" value="5" min="0.5" step="0.5"></div>
+   <div class="g only-comp"><label for="bpm">Tempo (pulsos/min)</label><input type="number" id="bpm" min="20" max="400" step="0.01" placeholder="—"></div>
+   <div class="g only-comp"><label for="pc">Pulsos por compás</label><input type="number" id="pc" value="4" min="1" max="16" step="1"></div>
+   <div class="g only-comp"><label>&nbsp;</label><button id="tap" title="Toca al ritmo del vídeo (4 a 8 veces)">👆 Tap</button></div>
   </div>
-  <div class="row pr">
-   <div class="g"><label for="dur">Duración loop (s)</label><input type="number" id="dur" value="5" min="0.5" step="0.5"></div>
-   <div class="g"><label for="chain">Encadenar loops</label><input type="number" id="chain" value="1" min="1" step="1"></div>
+  <div class="row end">
    <div class="g"><label for="pause">Pausa entre repeticiones (s)</label><input type="number" id="pause" value="0" min="0" step="0.5"></div>
-  </div>
-  <div class="row">
-   <div class="g"><label for="speed">Velocidad</label><select id="speed"></select></div>
-   <div class="g" id="qg"><label for="quality">Calidad</label><select id="quality"><option value="0">Normal</option><option value="1">Baja (50 %)</option><option value="2">Mínima (25 %)</option></select></div>
+   <div class="g"><label>Vídeo</label><span class="seg"><button data-mir="0" id="mir0">Normal</button><button data-mir="1" id="mir1">Espejo</button></span></div>
   </div>
   <div class="row">
    <input id="video-url" style="flex:1 1 220px;width:auto" placeholder="https://www.youtube.com/watch?v=...">
@@ -88,34 +107,45 @@ body:not(.listen) .ls{display:none!important}
    <button id="load-local" title="Elegir un vídeo de este dispositivo">📁 Vídeo local</button>
    <input type="file" id="lf" accept="video/*" hidden>
   </div>
-  <div class="row"><button id="mode-btn"></button></div>
  </details>
 
- <div class="grid pr" id="grid"></div>
- <p class="hint pr">Teclas ← y → : ajuste fino del inicio mientras suena.</p>
-
- <details class="help"><summary>ℹ Cómo enlazar a esta app</summary>
-  <p>Formato: <code>loop/?v=VÍDEO&amp;t=TIEMPO&amp;n=NOMBRE&amp;m=1</code> (todos los parámetros son opcionales).</p>
-  <p><b>v</b> = vídeo: cualquier URL de YouTube o el ID de 11 caracteres. Sin este parámetro, Ajustes se abre solo para que pegues la URL.<br>
-  <b>t</b> = tiempo donde empieza lo importante (mm:ss, h:mm:ss o segundos). En práctica es donde empiezan los loops; en música, donde empieza la música.<br>
-  <b>n</b> = nombre de la pieza (se muestra sobre el vídeo).<br>
-  <b>m</b> = modo música: con <code>m=1</code> o <code>m=si</code> se abre en modo escuchar (sin loops). Si no se pone, se abre en modo practicar.</p>
-  <p>Práctica: <code>loop/?v=https://youtu.be/go4TRHa1sKM&amp;t=3:45&amp;n=Cavatina</code><br>
-  Concierto: <code>loop/?v=https://youtu.be/go4TRHa1sKM&amp;t=2:10&amp;n=Concierto&amp;m=1</code></p>
-  <p><b>Vídeo local:</b> en Ajustes, el botón «Vídeo local» permite elegir un vídeo de tu móvil u ordenador (no se sube a ningún sitio). Funciona igual que con YouTube, salvo que no hay selector de calidad y, al recargar la página, hay que volver a elegir el archivo.</p>
-  <p>No se guarda nada en el navegador: solo cuentan los datos de la URL y lo que escribas en los formularios. La calidad empieza siempre en Normal.</p>
+ <details class="help"><summary>ℹ Cómo se usa y cómo enlazar</summary>
+  <p><b>Practicar:</b> toca un bucle para repetirlo; «Seguidos» repite varios a la vez. Con «‹ ›» (0,1 s) y «« »» (0,5 s) mueves el inicio de todos los bucles; con «📍 Aquí» lo fijas en el punto que está sonando (por ejemplo, cuando acaba el título de la explicación).</p>
+  <p><b>Por compases:</b> en Ajustes elige «Compases», fija el inicio del compás 1 con «📍 Aquí», pon los pulsos por compás y el tempo (o toca «👆 Tap» al ritmo del vídeo). Para afinar: pulsa ▶ Inicio y, justo cuando empiece un compás lejano (el 9, el 17…), pulsa «🎯 Fijar compás aquí»; el tempo se corrige para que cuadren todos. Funciona en vídeos con tempo estable; si la pieza va libre (rubato), usa segundos.</p>
+  <p><b>🔗 Copiar enlace</b> copia la dirección con todo ajustado (vídeo, inicio, duración o tempo, bucle o compás elegido, seguidos, velocidad, pausa y espejo). Pégala en la etiqueta del editor de partituras.</p>
+  <p><b>Pedal o teclado</b> (con el foco fuera del vídeo): → ↓ AvPág = siguiente; ← ↑ RePág = anterior; Espacio o Intro = parar / volver a empezar. La pantalla no se apaga mientras suena.</p>
+  <p><b>Parámetros del enlace</b> (todos opcionales): <code>loop/?v=…&amp;t=3:45.5&amp;bpm=72&amp;pc=4&amp;l=17&amp;n=Cavatina</code></p>
+  <table>
+   <tr><td><code>v</code></td><td>vídeo de YouTube (URL o identificador de 11 caracteres)</td></tr>
+   <tr><td><code>f</code></td><td>en lugar de <code>v</code>: nombre de un vídeo local; la app te pide elegirlo</td></tr>
+   <tr><td><code>n</code></td><td>nombre de la pieza</td></tr>
+   <tr><td><code>t</code></td><td>inicio de los bucles o del compás 1 (mm:ss, h:mm:ss o segundos)</td></tr>
+   <tr><td><code>d</code></td><td>duración del bucle en segundos (modo segundos)</td></tr>
+   <tr><td><code>bpm</code>, <code>pc</code></td><td>tempo y pulsos por compás: con <code>bpm</code> se abre en modo compases</td></tr>
+   <tr><td><code>l</code></td><td>bucle o compás con el que abrir (1, 2, 3…)</td></tr>
+   <tr><td><code>b</code></td><td>cuántos seguidos</td></tr>
+   <tr><td><code>s</code></td><td>velocidad (0.5, 0.75…)</td></tr>
+   <tr><td><code>pausa</code></td><td>pausa entre repeticiones (s)</td></tr>
+   <tr><td><code>e</code></td><td><code>e=1</code>: vídeo en espejo</td></tr>
+  </table>
+  <p>El número de bucle solo apunta al mismo sitio con el mismo inicio y la misma duración (o tempo): por eso «Copiar enlace» los incluye siempre. Los enlaces antiguos siguen abriendo (el parámetro <code>m</code> ya no hace nada).</p>
+  <p><b>Vídeo local:</b> no se sube a ningún sitio. El navegador no deja que una web abra sola un archivo del móvil: al llegar con <code>f</code>, toca el botón y elige el archivo.</p>
+  <p>Esta app no guarda nada en el navegador: ni almacenamiento local, ni bases de datos, ni caché propia. Solo usa los datos del enlace y lo que escribas.</p>
  </details>
+ <p class="ver" id="ver"></p>
 </div>
 
 <script>
-const MAX_LOOPS = 50, STEP = 0.5;
-const RATES = [0.25, 0.3, 0.4, 0.5, 0.7, 0.8, 1, 1.25, 1.5, 1.6, 1.8, 2];
-const QUAL = [{ w: '100%', q: 'default' }, { w: '50%', q: 'medium' }, { w: '25%', q: 'small' }];
+'use strict';
+const VER = '3.0.0';
+const MAX_CELLS = 400;
+const RATES = [0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.75, 0.8, 0.9, 1, 1.25, 1.5, 1.75, 2];
+const CHAINS = [1, 2, 3, 4, 6, 8];
 const $ = id => document.getElementById(id);
 
 let player, ytp, D = 0, loops = [], mon = null, cur = null, tS = 0, tE = 0;
-let mode = 'idle', waiting = false, vid = '', nudge = 0, listen = false, lastMsg = '';
-let isLocal = false, lurl = '', paramName = '';
+let mode = 'idle', waiting = false, vid = '', lastMsg = '', CH = 1, MODE = 'seg', MIR = false;
+let isLocal = false, lurl = '', lname = '', paramName = '', fParam = '', PEND = null, taps = [];
 
 // ===== Utilidades =====
 function ptime(s) {
@@ -125,19 +155,30 @@ function ptime(s) {
   for (const x of s.split(':')) t = t * 60 + (parseFloat(x) || 0);
   return Math.max(0, t);
 }
-function fmt(s) {
+function fmt(s) {                       // 3:45,5 (para leer)
   s = Math.max(0, Math.round(s * 10) / 10);
   const m = Math.floor(s / 60), r = Math.round((s - m * 60) * 10) / 10;
-  let x = r % 1 ? r.toFixed(1) : String(r | 0);
+  let x = r % 1 ? r.toFixed(1).replace('.', ',') : String(r | 0);
   if (r < 10) x = '0' + x;
   return m + ':' + x;
 }
-const num = (id, d) => { const v = parseFloat($(id).value); return isNaN(v) ? d : v; };
+function tstr(s) {                      // 3:45.53 (para el enlace y el campo Inicio)
+  s = Math.max(0, Math.round(s * 100) / 100);
+  const m = Math.floor(s / 60);
+  let r = (Math.round((s - m * 60) * 100) / 100).toFixed(2).replace(/\.?0+$/, '');
+  if (parseFloat(r) < 10) r = '0' + r;
+  return m + ':' + r;
+}
+const num = (id, d) => { const v = parseFloat(String($(id).value).replace(',', '.')); return isNaN(v) ? d : v; };
 const base = () => ptime($('start').value);
-const first = () => Math.max(0, base() + num('delay', 0) + nudge);   // inicio efectivo del loop 1
+const first = () => Math.max(0, base());
 const dur = () => Math.max(0.5, num('dur', 5));
-const chain = () => Math.max(1, Math.min(parseInt($('chain').value) || 1, MAX_LOOPS));
+const bpm = () => { const b = num('bpm', 0); return b >= 20 && b <= 400 ? b : 0; };
+const pc = () => Math.max(1, Math.min(16, Math.round(num('pc', 4))));
+const cellDur = () => MODE === 'comp' ? (bpm() ? pc() * 60 / bpm() : 0) : dur();
 const speed = () => num('speed', 1);
+const unit = (n) => MODE === 'comp' ? (n > 1 ? 'compases' : 'compás') : (n > 1 ? 'bucles' : 'bucle');
+const cellName = i => MODE === 'comp' ? 'compás ' + (i + 1) : 'bucle ' + (i + 1);
 function setStatus(m, html) { lastMsg = m; $('status')[html ? 'innerHTML' : 'textContent'] = m; }
 
 function extractId(u) {
@@ -150,31 +191,39 @@ function extractId(u) {
   return m ? m[1] : '';
 }
 
-// ===== Parámetros de la URL: v, t, n, m =====
+// ===== Parámetros de la URL =====
 function applyParams() {
   let p;
   try { p = new URLSearchParams(location.search); } catch (e) { p = new URLSearchParams(''); }
   const raw = p.get('v') || p.get('video') || p.get('url') || '';
   let u = '';
   if (raw && extractId(raw)) u = raw;
-  else {
-    const id = extractId(location.search) || extractId(location.href);
+  else if (!p.get('f')) {
+    const id = extractId(location.search);
     if (id) u = 'https://www.youtube.com/watch?v=' + id;
   }
   $('video-url').value = u;
   vid = extractId(u);
-  if (!vid) $('settings').open = true;   // sin vídeo: Ajustes abierto para pegar la URL
+  fParam = (p.get('f') || '').trim();
   const t = p.get('t') || p.get('tiempo');
-  if (t) $('start').value = t;
+  if (t) $('start').value = tstr(ptime(t));
   const n = (p.get('n') || p.get('nombre') || p.get('name') || '').trim();
-  paramName = n; $('piece-name').textContent = n;
-  document.title = n || 'Bucles de práctica';
-  const m = (p.get('m') || p.get('musica') || '').toLowerCase();
-  listen = ['1', 'si', 'sí', 's', 'true', 'yes', 'y'].includes(m);
+  paramName = n; showName(n);
+  const d = parseFloat(p.get('d')); if (d >= 0.5) $('dur').value = d;
+  const b = parseFloat(p.get('bpm')); if (b >= 20 && b <= 400) { $('bpm').value = b; MODE = 'comp'; }
+  const k = parseInt(p.get('pc')); if (k >= 1 && k <= 16) $('pc').value = k;
+  const l = parseInt(p.get('l')); if (l >= 1) PEND = l - 1;
+  const c = parseInt(p.get('b')); if (c >= 1) CH = Math.min(c, 32);
+  const pa = parseFloat(p.get('pausa')); if (pa >= 0) $('pause').value = pa;
+  MIR = p.get('e') === '1';
   buildSpeeds();
+  const s = parseFloat(p.get('s')); if (s > 0) { $('speed').value = String(s); if ($('speed').selectedIndex < 0) $('speed').value = '1'; }
+  if (fParam) { $('vwrap').classList.add('local'); $('pick').textContent = '📁 Elige el vídeo: «' + fParam + '»'; $('pick').hidden = false; }
+  else if (!vid) $('settings').open = true;   // sin vídeo: Ajustes abierto para pegar la URL
 }
+function showName(n) { $('piece-name').textContent = n; document.title = n || 'Bucles de práctica'; }
 
-// ===== Velocidades (0,25x es el mínimo que admite YouTube) =====
+// ===== Velocidades =====
 function buildSpeeds() {
   let lo = 0.25, hi = 2;
   try { const a = player.getAvailablePlaybackRates(); if (a && a.length) { lo = Math.min(...a); hi = Math.max(...a); } } catch (e) {}
@@ -192,14 +241,14 @@ function checkRate() {
     if (Math.abs(r - speed()) > 0.01) $('status').textContent = lastMsg + ' ⚠ YouTube aplica ' + r + 'x';
   } catch (e) {}
 }
-// Calidad: pide la calidad al reproductor y reduce el tamaño del vídeo (lo que realmente baja la resolución)
-function applyQ() {
-  const q = QUAL[parseInt($('quality').value) || 0];
-  $('vwrap').style.width = q.w;
-  try { player.setPlaybackQuality(q.q); } catch (e) {}
-}
 
-// ===== Reproductor local (<video>) con los mismos métodos que usa el de YouTube =====
+// ===== Pantalla encendida mientras suena =====
+let wl = null;
+async function wlOn() { if (wl || !('wakeLock' in navigator) || document.visibilityState !== 'visible') return; try { wl = await navigator.wakeLock.request('screen'); wl.addEventListener('release', () => { wl = null; }); } catch (e) {} }
+function wlOff() { try { if (wl) wl.release(); } catch (e) {} wl = null; }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && mode !== 'idle') wlOn(); });
+
+// ===== Reproductor local (<video>) con los mismos métodos que el de YouTube =====
 const V = $('lv');
 const localP = {
   getCurrentTime: () => V.currentTime,
@@ -211,30 +260,34 @@ const localP = {
   setPlaybackRate: r => { V.defaultPlaybackRate = r; V.playbackRate = r; },
   getPlaybackRate: () => V.playbackRate,
   getAvailablePlaybackRates: () => [0.25, 2],
-  setPlaybackQuality: () => {}
+  loadVideoById: () => {}
 };
-V.addEventListener('loadedmetadata', () => { D = V.duration || 0; localP.setPlaybackRate(speed()); build(); setStatus('Vídeo local cargado.'); });
+V.addEventListener('loadedmetadata', () => { D = V.duration || 0; localP.setPlaybackRate(speed()); build(); setStatus('Vídeo local cargado.'); armPending(); });
 V.addEventListener('error', () => { if (V.getAttribute('src')) setStatus('No se pudo reproducir este archivo (formato no compatible).'); });
 
 // ===== YouTube API =====
 applyParams();
+$('ver').textContent = 'Bucles de práctica · versión ' + VER;
 const yt = document.createElement('script');
 yt.src = 'https://www.youtube.com/iframe_api';
 document.head.appendChild(yt);
+addEventListener('DOMContentLoaded', initApp);
 
 function onYouTubeIframeAPIReady() {
-  ytp = player = new YT.Player('yt-player', {
+  ytp = new YT.Player('yt-player', {
     height: '100%', width: '100%', videoId: vid,
-    playerVars: { playsinline: 1, controls: 1, rel: 0, start: Math.floor(base()) },   // vídeo preparado en t
-    events: { onReady: initApp, onError: onErr, onStateChange: onState }
+    playerVars: { playsinline: 1, controls: 1, rel: 0, start: Math.floor(first()) },
+    events: { onReady: ytReady, onError: onErr, onStateChange: onState }
   });
 }
+function ytReady() {
+  if (isLocal) return;
+  player = ytp; buildSpeeds();
+  if (vid) pollDur(0);
+}
 function onState(e) {
-  if (e.data !== 1) return;   // sonando: aplicar velocidad solo si cambia
-  try {
-    if (Math.abs(player.getPlaybackRate() - speed()) > 0.01) player.setPlaybackRate(speed());
-    player.setPlaybackQuality(QUAL[parseInt($('quality').value) || 0].q);
-  } catch (x) {}
+  if (e.data !== 1) return;
+  try { if (Math.abs(player.getPlaybackRate() - speed()) > 0.01) player.setPlaybackRate(speed()); } catch (x) {}
   setTimeout(checkRate, 800);
 }
 function onErr(e) {
@@ -246,46 +299,57 @@ function onErr(e) {
   setStatus(m + (vid ? ' <a href="https://www.youtube.com/watch?v=' + vid + '" target="_blank" rel="noopener">Abrir en YouTube</a>' : ''), true);
 }
 
+let inited = false;
 function initApp() {
-  buildSpeeds();
-  setMode(listen);
-  ['start', 'dur', 'chain', 'delay'].forEach(id => $(id).addEventListener('change', onParam));
-  $('speed').addEventListener('change', () => { player.setPlaybackRate(speed()); setTimeout(checkRate, 600); });
-  $('quality').addEventListener('change', applyQ);
+  if (inited) return; inited = true;
+  setModeUI(); setMir(MIR); chipsUI();
+  ['start', 'dur', 'bpm', 'pc'].forEach(id => $(id).addEventListener('change', onParam));
+  $('speed').addEventListener('change', () => { if (!player) return; player.setPlaybackRate(speed()); if (mode === 'loop') setStatus('Repitiendo ' + loopMsg()); setTimeout(checkRate, 600); });
   $('load-video').onclick = loadFromField;
   $('load-local').onclick = () => $('lf').click();
+  $('pick').onclick = () => $('lf').click();
   $('lf').addEventListener('change', e => { loadLocal(e.target.files[0]); e.target.value = ''; });
   $('video-url').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); loadFromField(); } });
-  $('mode-btn').onclick = () => setMode(!listen);
-  $('nm').onclick = () => applyNudge(-STEP);
-  $('np').onclick = () => applyNudge(STEP);
-  $('nv').onclick = () => { nudge = 0; build(); if (cur !== null && mode === 'loop') startLoop(cur); };
+  document.querySelectorAll('[data-n]').forEach(b => b.onclick = () => shiftStart(parseFloat(b.dataset.n)));
+  document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { MODE = b.dataset.mode; setModeUI(); onParam(); });
+  document.querySelectorAll('[data-mir]').forEach(b => b.onclick = () => setMir(b.dataset.mir === '1'));
+  $('mark').onclick = markHere;
+  $('fix').onclick = fixBar;
+  $('tap').onclick = tap;
+  $('copy').onclick = copyLink;
+  $('go').onclick = () => { $('go').hidden = true; if (cur !== null) startLoop(cur); };
   $('stop').onclick = stop;
-  $('p0').onclick = () => { cur = null; playFrom(0, 'Reproduciendo seguido desde 0:00.'); };
-  $('pS').onclick = () => { cur = null; playFrom(first(), 'Reproduciendo seguido desde el inicio (' + fmt(first()) + ').'); };
-  $('pL').onclick = () => {
-    const i = cur !== null ? cur : 0; cur = i;
-    playFrom(loops[i] != null ? loops[i] : first(), 'Reproduciendo desde L' + (i + 1) + ' hasta el final.');
-  };
-  $('l0').onclick = () => { clearInterval(mon); mode = 'listen'; setStatus('Escuchando desde 0:00.'); seekPlay(0); };
-  $('lS').onclick = () => { clearInterval(mon); mode = 'listen'; setStatus('Escuchando desde ' + fmt(base()) + '.'); seekPlay(base()); };
-  $('lp').onclick = () => player.getPlayerState() === 1 ? player.pauseVideo() : player.playVideo();
-  document.addEventListener('keydown', e => {
-    const t = (e.target.tagName || '').toLowerCase();
-    if (t === 'input' || t === 'select' || listen) return;
-    if (e.key === 'ArrowLeft' || e.key === '-') { e.preventDefault(); applyNudge(-STEP); }
-    else if (e.key === 'ArrowRight' || e.key === '+') { e.preventDefault(); applyNudge(STEP); }
-  });
-  pollDur(0);
-}
-
-function setMode(l) {
-  listen = l; clearInterval(mon); waiting = false; cur = null;
-  mode = l ? 'listen' : 'idle';
-  document.body.classList.toggle('listen', l);
-  $('mode-btn').textContent = l ? '🎯 Cambiar a modo practicar' : '🎧 Cambiar a modo escuchar música';
+  $('p0').onclick = () => { cur = null; playFrom(0, 'Reproduciendo desde 0:00.'); };
+  $('pS').onclick = () => { cur = null; playFrom(first(), 'Reproduciendo desde el inicio (' + fmt(first()) + ').'); };
   build();
-  setStatus(l ? 'Modo escuchar: elige desde dónde oír.' : 'Elige un loop para comenzar la práctica.');
+  setStatus(fParam ? 'Elige el vídeo local para empezar.' : vid ? 'Toca un ' + unit(1) + ' para empezar a practicar.' : 'Pega la dirección de un vídeo de YouTube o elige un vídeo local.');
+}
+const ready = () => {
+  if (fParam && !isLocal) { setStatus('Primero elige el vídeo «' + fParam + '».'); return false; }
+  if (!player) { setStatus(vid ? 'El reproductor de YouTube aún se está cargando…' : 'Primero carga un vídeo (en Ajustes).'); return false; }
+  return true;
+};
+// los botones sueltan el foco al pulsarlos: así el pedal (Espacio/Intro) no los vuelve a pulsar
+document.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setTimeout(() => b.blur(), 0); });
+document.addEventListener('keydown', e => {
+  const t = (e.target.tagName || '').toLowerCase();
+  if (t === 'input' || t === 'select' || t === 'textarea' || t === 'summary') return;
+  const k = e.key;
+  if (['ArrowRight', 'ArrowDown', 'PageDown'].includes(k)) { e.preventDefault(); stepLoop(1); }
+  else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(k)) { e.preventDefault(); stepLoop(-1); }
+  else if (k === ' ' || k === 'Enter') { e.preventDefault(); if (mode !== 'idle') stop(); else if (loops.length) startLoop(cur !== null ? cur : 0); }
+});
+
+function setModeUI() {
+  document.body.classList.toggle('comp', MODE === 'comp');
+  $('mSeg').classList.toggle('on', MODE === 'seg'); $('mComp').classList.toggle('on', MODE === 'comp');
+  $('unitlb').textContent = MODE === 'comp' ? 'compases' : 'bucles';
+}
+function setSp() { try { player.setPlaybackRate(speed()); } catch (e) {} }
+function setMir(on) { MIR = on; document.body.classList.toggle('mirror', on); $('mir0').classList.toggle('on', !on); $('mir1').classList.toggle('on', on); }
+function chipsUI() {
+  $('chips').innerHTML = CHAINS.map(n => `<button data-c="${n}" class="${n === CH ? 'on' : ''}">${n}</button>`).join('');
+  $('chips').querySelectorAll('button').forEach(b => b.onclick = () => { CH = +b.dataset.c; chipsUI(); onParam(); });
 }
 function onParam() {
   build();
@@ -294,8 +358,9 @@ function onParam() {
 function loadFromField() {
   const id = extractId($('video-url').value);
   if (!id) { setStatus('Introduce una URL de YouTube válida.'); return; }
-  if (isLocal) leaveLocal();
-  clearInterval(mon); waiting = false; cur = null; mode = listen ? 'listen' : 'idle';
+  if (!ytp || !ytp.cueVideoById) { setStatus('El reproductor de YouTube no se ha cargado (¿sin conexión?).'); return; }
+  if (isLocal || fParam) leaveLocal();
+  clearInterval(mon); waiting = false; cur = null; mode = 'idle'; wlOff();
   vid = id; D = 0;
   $('start').value = '0:00';
   player.cueVideoById({ videoId: id, startSeconds: 0 });
@@ -305,80 +370,109 @@ function loadFromField() {
 function leaveLocal() {
   V.pause(); V.removeAttribute('src'); V.load();
   if (lurl) { URL.revokeObjectURL(lurl); lurl = ''; }
-  isLocal = false; player = ytp;
-  $('vwrap').classList.remove('local'); document.body.classList.remove('islocal');
-  $('piece-name').textContent = paramName; document.title = paramName || 'Bucles de práctica';
-  applyQ(); buildSpeeds();
+  isLocal = false; fParam = ''; lname = ''; player = ytp || null; $('pick').hidden = true;
+  $('vwrap').classList.remove('local');
+  showName(paramName);
+  buildSpeeds();
 }
 function loadLocal(f) {
   if (!f) return;
   if (!isLocal) { try { ytp.pauseVideo(); } catch (x) {} }
   if (lurl) URL.revokeObjectURL(lurl);
-  clearInterval(mon); waiting = false; cur = null; mode = listen ? 'listen' : 'idle';
-  isLocal = true; player = localP; vid = ''; D = 0; lurl = URL.createObjectURL(f);
-  $('vwrap').classList.add('local'); document.body.classList.add('islocal');
-  $('vwrap').style.width = '100%';
-  const nm = paramName || f.name.replace(/\.[^.]+$/, '');
-  $('piece-name').textContent = nm; document.title = nm;
-  $('start').value = '0:00';
+  clearInterval(mon); waiting = false; mode = 'idle'; wlOff();
+  const fromLink = !!fParam && !isLocal;
+  isLocal = true; player = localP; vid = ''; D = 0; lurl = URL.createObjectURL(f); lname = f.name;
+  $('vwrap').classList.add('local'); $('pick').hidden = true;
+  showName(paramName || f.name.replace(/\.[^.]+$/, ''));
+  if (!fromLink) { $('start').value = '0:00'; cur = null; PEND = null; }
   buildSpeeds(); localP.setPlaybackRate(speed());
   V.src = lurl;
-  build(); setStatus('Cargando vídeo local…');
+  build();
+  setSp();
+  if (fromLink && fParam !== f.name) setStatus('Ojo: el enlace era para «' + fParam + '» y has elegido «' + f.name + '». Cargando…');
+  else setStatus('Cargando vídeo local…');
 }
 function pollDur(n) {
+  if (isLocal && player !== localP) return;
   const d = player && player.getDuration ? player.getDuration() : 0;
-  if (d > 0) { if (Math.abs(d - D) > 0.5) { D = d; build(); } }
+  if (d > 0) { if (Math.abs(d - D) > 0.5) { D = d; build(); } armPending(); }
   else if (n < 20) setTimeout(() => pollDur(n + 1), 500);
+  else armPending();
+}
+// Enlace con l=: deja preparado ese bucle y un botón para empezar (el navegador no deja sonar sin un toque)
+function armPending() {
+  if (PEND === null) return;
+  const i = PEND; PEND = null;
+  if (i >= loops.length) { setStatus('El ' + cellName(i) + ' del enlace queda fuera del vídeo.'); return; }
+  cur = i; mark();
+  const el = $('l' + i); if (el) el.scrollIntoView({ block: 'nearest' });
+  $('go').textContent = '▶ ' + cellName(i).replace(/^./, c => c.toUpperCase()) + (CH > 1 ? ' (+' + (CH - 1) + ')' : '');
+  $('go').hidden = false;
+  setStatus('Listo: toca ▶ para empezar.');
 }
 
-// ===== Cuadrícula: loops desde el inicio efectivo hasta el final (máx. 50) =====
+// ===== Cuadrícula =====
 function build() {
-  const f = first(), d = dur();
-  let N = MAX_LOOPS;
-  if (D > 0) N = Math.min(MAX_LOOPS, Math.max(0, Math.ceil((D - f - 0.01) / d)));
+  const f = first(), d = cellDur();
+  $('tv').textContent = fmt(f);
   loops = [];
-  for (let i = 0; i < N; i++) loops.push(f + i * d);
   const box = $('grid');
   box.innerHTML = '';
+  if (!d) { box.innerHTML = '<div class="gmsg">Pon el tempo en Ajustes (o toca 👆 Tap al ritmo del vídeo) para ver los compases.</div>'; cur = null; return; }
+  let N = 50;
+  if (D > 0) N = Math.min(MAX_CELLS, Math.max(0, Math.ceil((D - f - 0.01) / d)));
+  for (let i = 0; i < N; i++) loops.push(f + i * d);
+  const frag = document.createDocumentFragment();
   loops.forEach((s, i) => {
     const b = document.createElement('div');
     b.className = 'cell'; b.id = 'l' + i;
-    b.innerHTML = 'L' + (i + 1) + '<small>' + fmt(s) + '</small>';
+    b.innerHTML = (MODE === 'comp' ? '' : 'L') + (i + 1) + '<small>' + fmt(s) + '</small>';
     b.onclick = () => startLoop(i);
-    box.appendChild(b);
+    frag.appendChild(b);
   });
-  if (D > 0 && N === 0) box.textContent = 'El inicio queda más allá del final del vídeo.';
-  $('nv').textContent = (nudge > 0 ? '+' : '') + nudge.toFixed(1);
+  box.appendChild(frag);
+  if (D > 0 && N === 0) box.innerHTML = '<div class="gmsg">El inicio queda más allá del final del vídeo.</div>';
   if (cur !== null && cur >= N) cur = null;
   mark();
 }
 function range(i) {
-  const c = Math.min(i + chain() - 1, loops.length - 1);
-  let e = loops[c] + dur();
+  const c = Math.min(i + CH - 1, loops.length - 1);
+  let e = loops[c] + cellDur();
   if (D > 0) e = Math.min(e, D);
   return { s: loops[i], e: e, c: c };
 }
 function mark() {
-  document.querySelectorAll('.cell').forEach(c => c.classList.remove('active', 'span'));
-  if (cur === null) return;
+  document.querySelectorAll('.cell.active,.cell.span').forEach(c => c.classList.remove('active', 'span'));
+  if (cur === null || !loops.length) return;
   const r = range(cur);
   for (let i = cur; i <= r.c; i++) { const el = $('l' + i); if (el) el.classList.add(i === cur ? 'active' : 'span'); }
 }
+function loopMsg() {
+  const r = range(cur), many = r.c > cur, U = MODE === 'comp' ? (many ? 'Compases ' : 'Compás ') : (many ? 'Bucles ' : 'Bucle ');
+  return U + (cur + 1) + (many ? '–' + (r.c + 1) : '') + ' · ' + fmt(r.s) + ' → ' + fmt(r.e);
+}
 
-// ===== Reproducción =====
+// ===== Reproducción (motor de la 2.x, sin cambios de fondo) =====
 function seekPlay(t) {
   const st = player.getPlayerState();
-  // vídeo aún sin arrancar: una sola orden (carga ya en t) en vez de saltar y luego reproducir
-  if ((st === 5 || st === -1) && vid) { player.loadVideoById({ videoId: vid, startSeconds: t }); return; }
+  if ((st === 5 || st === -1) && vid && !isLocal) { player.loadVideoById({ videoId: vid, startSeconds: t }); return; }
   if (Math.abs(player.getCurrentTime() - t) > 0.4) player.seekTo(t, true);
   if (st !== 1) player.playVideo();
 }
 function startLoop(i) {
+  if (!loops.length || i < 0 || i >= loops.length || !ready()) return;
+  $('go').hidden = true;
   clearInterval(mon); waiting = false; mode = 'loop'; cur = i;
   const r = range(i); tS = r.s; tE = r.e;
   mark();
-  setStatus('Repitiendo ' + (r.c > i ? 'loops L' + (i + 1) + '–L' + (r.c + 1) : 'loop L' + (i + 1)) + ' · ' + fmt(tS) + ' → ' + fmt(tE));
-  seekPlay(tS); startMon();
+  setStatus('Repitiendo ' + loopMsg());
+  seekPlay(tS); startMon(); wlOn();
+}
+function stepLoop(d) {
+  if (!loops.length) return;
+  const i = Math.max(0, Math.min(loops.length - 1, cur === null ? 0 : cur + d));
+  startLoop(i);
+  const el = $('l' + i); if (el) el.scrollIntoView({ block: 'nearest' });
 }
 function startMon() {
   clearInterval(mon);
@@ -397,28 +491,87 @@ function startMon() {
           }, p * 1000);
         } else player.seekTo(tS, true);
       }
-    } else if (D > 0 && c >= D - 0.2) { clearInterval(mon); setStatus('Reproducción finalizada.'); }
+    } else if (D > 0 && c >= D - 0.2) { clearInterval(mon); mode = 'idle'; wlOff(); setStatus('Reproducción finalizada.'); }
   }, 40);
 }
 function playFrom(t, msg) {
+  if (!ready()) return;
+  $('go').hidden = true;
   clearInterval(mon); waiting = false; mode = 'toEnd';
-  mark(); setStatus(msg); seekPlay(t); startMon();
+  mark(); setStatus(msg); seekPlay(t); startMon(); wlOn();
 }
 function stop() {
   clearInterval(mon); waiting = false; mode = 'idle';
-  if (player) player.pauseVideo();
-  cur = null; mark(); setStatus('Detenido.');
+  if (player) try { player.pauseVideo(); } catch (e) {}
+  cur = null; mark(); setStatus('Detenido.'); wlOff();
 }
 
-// ===== Ajuste fino: se mantiene al cambiar de loop =====
-function applyNudge(d) {
-  nudge = Math.round((nudge + d) * 10) / 10;
+// ===== Inicio: mover, marcar aquí =====
+function setStart(s, msg) {
+  $('start').value = tstr(Math.max(0, s));
   build();
   if (cur !== null && mode === 'loop') {
     const r = range(cur); tS = r.s; tE = r.e;
-    setStatus('Ajuste fino ' + (nudge > 0 ? '+' : '') + nudge.toFixed(1) + ' s · ' + fmt(tS) + ' → ' + fmt(tE));
+    setStatus((msg ? msg + ' · ' : '') + loopMsg());
     player.seekTo(tS, true);
-  }
+  } else if (msg) setStatus(msg);
+}
+function shiftStart(d) { setStart(Math.round((base() + d) * 100) / 100, 'Inicio ' + fmt(base() + d)); }
+function now() { try { return player.getCurrentTime() || 0; } catch (e) { return 0; } }
+function markHere() {
+  if (mode === 'idle' && !now()) { setStatus('Pon en marcha el vídeo y pulsa «📍 Aquí» cuando empiece lo que quieres practicar.'); return; }
+  const t = now(); const wasLoop = mode === 'loop';
+  if (wasLoop) { clearInterval(mon); mode = 'toEnd'; startMon(); cur = null; }
+  setStart(t, (MODE === 'comp' ? 'Compás 1' : 'Bucle 1') + ' empieza en ' + fmt(t));
+}
+
+// ===== Compases: tap y «fijar compás aquí» =====
+function tap() {
+  const t = performance.now();
+  if (taps.length && t - taps[taps.length - 1] > 2500) taps = [];
+  taps.push(t); if (taps.length > 9) taps.shift();
+  if (taps.length < 3) { setStatus('Sigue tocando al ritmo del vídeo… (' + taps.length + ')'); return; }
+  const iv = (taps[taps.length - 1] - taps[0]) / (taps.length - 1) / 1000;
+  const b = Math.round(60 / (iv * speed()) * 10) / 10;     // tempo del vídeo, aunque suene más lento
+  $('bpm').value = b;
+  setStatus('Tempo ' + String(b).replace('.', ',') + ' (' + taps.length + ' toques)' + (speed() !== 1 ? ' · corregido por la velocidad ' + String(speed()).replace('.', ',') + 'x' : ''));
+  onParam();
+}
+function fixBar() {
+  if (MODE !== 'comp' || !cellDur()) { setStatus('Primero pon el tempo (o usa 👆 Tap).'); return; }
+  const t = now(), f = first(), d = cellDur(), i = Math.round((t - f) / d);
+  if (mode !== 'toEnd' || i < 2) { setStatus('Pulsa ▶ Inicio y, cuando empiece un compás alejado del 1 (por ejemplo el 9 o el 17), pulsa «🎯 Fijar compás aquí».'); return; }
+  const nb = Math.round(60 * pc() * i / (t - f) * 100) / 100;
+  $('bpm').value = nb;
+  const keep = cur, wasLoop = mode === 'loop';
+  build();
+  if (wasLoop && keep !== null) { cur = keep; const r = range(cur); tS = r.s; tE = r.e; mark(); }
+  setStatus('Compás ' + (i + 1) + ' fijado aquí · tempo ' + String(nb).replace('.', ','));
+}
+
+// ===== Copiar enlace =====
+function linkNow() {
+  const q = [];
+  if (isLocal && lname) q.push('f=' + encodeURIComponent(lname));
+  else if (fParam) q.push('f=' + encodeURIComponent(fParam));
+  else if (vid) q.push('v=' + vid);
+  if (paramName) q.push('n=' + encodeURIComponent(paramName));
+  q.push('t=' + tstr(first()));
+  if (MODE === 'comp' && bpm()) { q.push('bpm=' + Math.round(bpm() * 100) / 100); q.push('pc=' + pc()); }
+  else q.push('d=' + dur());
+  if (cur !== null) q.push('l=' + (cur + 1));
+  if (CH > 1) q.push('b=' + CH);
+  if (speed() !== 1) q.push('s=' + speed());
+  if (num('pause', 0) > 0) q.push('pausa=' + num('pause', 0));
+  if (MIR) q.push('e=1');
+  return location.origin + location.pathname + '?' + q.join('&');
+}
+function copyLink() {
+  const u = linkNow(), box = $('lnk');
+  box.value = u; box.hidden = false;
+  const done = () => setStatus('Enlace copiado' + (cur !== null ? ' (' + cellName(cur) + ')' : '') + '. Pégalo en el editor de partituras.');
+  const manual = () => { box.focus(); box.select(); setStatus('Copia el enlace de la casilla (mantén pulsado → Copiar).'); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(done, manual); else manual();
 }
 </script>
 </body>
