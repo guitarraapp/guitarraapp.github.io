@@ -61,6 +61,17 @@ body.comp .only-comp{display:revert}body:not(.comp) .only-seg{display:revert}
 body.comp .row.only-comp,body:not(.comp) .row.only-seg{display:flex}
 .ver{font-size:.75rem;color:var(--mu);text-align:center;margin:6px 0 0}
 @media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(60px,1fr))}}
+#wiz[hidden]{display:none!important}
+#wiz{background:var(--panel);border:1px solid var(--ac);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+body.wiz .ctl,body.wiz #grid,body.wiz #settings,body.wiz .help,body.wiz .pr0{display:none!important}
+#wiz h2{font-size:1rem;margin:0;color:var(--ac)}#wiz p{margin:0;font-size:.88rem;line-height:1.45;color:#cfcfcf}
+#wiz .mk{font-size:1.9rem;font-weight:800;color:#fff;text-align:center;letter-spacing:.02em}
+#wiz .bt{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}#wiz .bt button{min-height:46px;font-size:.95rem;padding:4px}
+#wiz .bt2{display:grid;grid-template-columns:1fr 1fr;gap:6px}#wiz .bt2 button{min-height:48px}
+#wiz .num{display:flex;align-items:center;justify-content:center;gap:8px}#wiz .num b{font-size:1.9rem;min-width:64px;text-align:center;color:#fff}#wiz .num button{min-width:52px;min-height:46px;font-size:1.05rem}
+#wiz .nav{display:flex;gap:8px;justify-content:space-between}#wiz .nav button{min-height:48px;flex:1}
+#wiz .info{background:#0d0d0d;border-radius:8px;padding:8px 10px;font-size:.9rem}
+.big2{min-height:48px;font-size:1rem}
 </style>
 </head>
 <body>
@@ -82,10 +93,11 @@ body.comp .row.only-comp,body:not(.comp) .row.only-seg{display:flex}
    <span class="seg"><button data-n="-0.5" title="−0,5 s">«</button><button data-n="-0.1" title="−0,1 s">‹</button><button data-n="0.1" title="+0,1 s">›</button><button data-n="0.5" title="+0,5 s">»</button></span>
    <button id="mark" title="El bucle 1 (o el compás 1) empieza en el punto que está sonando">📍 Aquí</button></div>
   <div class="row"><span class="lb">Seguidos</span><span class="seg" id="chips"></span><span class="lb" id="unitlb">bucles</span></div>
-  <div class="row"><button id="copy">🔗 Copiar enlace</button><button id="fix" class="only-comp" title="Pulsa justo cuando empieza un compás lejano: corrige el tempo">🎯 Fijar compás aquí</button></div>
+  <div class="row"><button id="copy">🔗 Copiar enlace</button><button id="wizb" class="ac">📐 Ajustar compases</button></div>
   <input id="lnk" readonly hidden>
  </div>
 
+ <div id="wiz" hidden></div>
  <div class="grid" id="grid"></div>
 
  <details id="settings"><summary>⚙ Ajustes</summary>
@@ -93,9 +105,7 @@ body.comp .row.only-comp,body:not(.comp) .row.only-seg{display:flex}
   <div class="row end">
    <div class="g"><label for="start">Inicio (mm:ss)</label><input id="start" value="0:00" inputmode="decimal"></div>
    <div class="g only-seg"><label for="dur">Duración del bucle (s)</label><input type="number" id="dur" value="5" min="0.5" step="0.5"></div>
-   <div class="g only-comp"><label for="bpm">Tempo (pulsos/min)</label><input type="number" id="bpm" min="20" max="400" step="0.01" placeholder="—"></div>
-   <div class="g only-comp"><label for="pc">Pulsos por compás</label><input type="number" id="pc" value="4" min="1" max="16" step="1"></div>
-   <div class="g only-comp"><label>&nbsp;</label><button id="tap" title="Toca al ritmo del vídeo (4 a 8 veces)">👆 Tap</button></div>
+   <div class="g only-comp"><label for="dc">Duración del compás (s)</label><input type="number" id="dc" min="0.2" max="20" step="0.001" placeholder="usa 📐"></div>
   </div>
   <div class="row end">
    <div class="g"><label for="pause">Pausa entre repeticiones (s)</label><input type="number" id="pause" value="0" min="0" step="0.5"></div>
@@ -110,25 +120,26 @@ body.comp .row.only-comp,body:not(.comp) .row.only-seg{display:flex}
  </details>
 
  <details class="help"><summary>ℹ Cómo se usa y cómo enlazar</summary>
-  <p><b>Practicar:</b> toca un bucle para repetirlo; «Seguidos» repite varios a la vez. Con «‹ ›» (0,1 s) y «« »» (0,5 s) mueves el inicio de todos los bucles; con «📍 Aquí» lo fijas en el punto que está sonando (por ejemplo, cuando acaba el título de la explicación).</p>
-  <p><b>Por compases:</b> en Ajustes elige «Compases», fija el inicio del compás 1 con «📍 Aquí», pon los pulsos por compás y el tempo (o toca «👆 Tap» al ritmo del vídeo). Para afinar: pulsa ▶ Inicio y, justo cuando empiece un compás lejano (el 9, el 17…), pulsa «🎯 Fijar compás aquí»; el tempo se corrige para que cuadren todos. Funciona en vídeos con tempo estable; si la pieza va libre (rubato), usa segundos.</p>
-  <p><b>🔗 Copiar enlace</b> copia la dirección con todo ajustado (vídeo, inicio, duración o tempo, bucle o compás elegido, seguidos, velocidad, pausa y espejo). Pégala en la etiqueta del editor de partituras.</p>
+  <p><b>Practicar:</b> toca un bucle (o compás) de la cuadrícula para repetirlo; «Seguidos» repite varios a la vez. Hay un manual en PDF con todo paso a paso.</p>
+  <p><b>Por segundos:</b> mueve el inicio con «‹ ›» (0,1 s) y «« »» (0,5 s), o para el vídeo donde empieza lo que quieres y pulsa «📍 Aquí». La duración de cada bucle, en Ajustes.</p>
+  <p><b>Por compases:</b> pulsa «📐 Ajustar compases» y sigue los 3 pasos con el vídeo parado: marca dónde empieza el compás 1, marca un compás lejano (el 9, el 17…) y comprueba. Funciona en vídeos con tempo estable.</p>
+  <p><b>🔗 Copiar enlace</b> copia la dirección con todo ajustado. Pégala en la etiqueta del editor de partituras.</p>
   <p><b>Pedal o teclado</b> (con el foco fuera del vídeo): → ↓ AvPág = siguiente; ← ↑ RePág = anterior; Espacio o Intro = parar / volver a empezar. La pantalla no se apaga mientras suena.</p>
-  <p><b>Parámetros del enlace</b> (todos opcionales): <code>loop/?v=…&amp;t=3:45.5&amp;bpm=72&amp;pc=4&amp;l=17&amp;n=Cavatina</code></p>
+  <p><b>Parámetros del enlace</b> (todos opcionales): <code>loop/?v=…&amp;t=3:45.5&amp;dc=2.35&amp;l=17&amp;n=Cavatina</code></p>
   <table>
    <tr><td><code>v</code></td><td>vídeo de YouTube (URL o identificador de 11 caracteres)</td></tr>
    <tr><td><code>f</code></td><td>en lugar de <code>v</code>: nombre de un vídeo local; la app te pide elegirlo</td></tr>
    <tr><td><code>n</code></td><td>nombre de la pieza</td></tr>
    <tr><td><code>t</code></td><td>inicio de los bucles o del compás 1 (mm:ss, h:mm:ss o segundos)</td></tr>
    <tr><td><code>d</code></td><td>duración del bucle en segundos (modo segundos)</td></tr>
-   <tr><td><code>bpm</code>, <code>pc</code></td><td>tempo y pulsos por compás: con <code>bpm</code> se abre en modo compases</td></tr>
+   <tr><td><code>dc</code></td><td>duración del compás en segundos: con <code>dc</code> se abre en modo compases (los enlaces antiguos con <code>bpm</code> y <code>pc</code> siguen valiendo)</td></tr>
    <tr><td><code>l</code></td><td>bucle o compás con el que abrir (1, 2, 3…)</td></tr>
    <tr><td><code>b</code></td><td>cuántos seguidos</td></tr>
    <tr><td><code>s</code></td><td>velocidad (0.5, 0.75…)</td></tr>
    <tr><td><code>pausa</code></td><td>pausa entre repeticiones (s)</td></tr>
    <tr><td><code>e</code></td><td><code>e=1</code>: vídeo en espejo</td></tr>
   </table>
-  <p>El número de bucle solo apunta al mismo sitio con el mismo inicio y la misma duración (o tempo): por eso «Copiar enlace» los incluye siempre. Los enlaces antiguos siguen abriendo (el parámetro <code>m</code> ya no hace nada).</p>
+  <p>El número de bucle solo apunta al mismo sitio con el mismo inicio y la misma duración: por eso «Copiar enlace» los incluye siempre. Los enlaces antiguos siguen abriendo (el parámetro <code>m</code> ya no hace nada).</p>
   <p><b>Vídeo local:</b> no se sube a ningún sitio. El navegador no deja que una web abra sola un archivo del móvil: al llegar con <code>f</code>, toca el botón y elige el archivo.</p>
   <p>Esta app no guarda nada en el navegador: ni almacenamiento local, ni bases de datos, ni caché propia. Solo usa los datos del enlace y lo que escribas.</p>
  </details>
@@ -137,7 +148,7 @@ body.comp .row.only-comp,body:not(.comp) .row.only-seg{display:flex}
 
 <script>
 'use strict';
-const VER = '3.0.0';
+const VER = '3.1.0';
 const MAX_CELLS = 400;
 const RATES = [0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.75, 0.8, 0.9, 1, 1.25, 1.5, 1.75, 2];
 const CHAINS = [1, 2, 3, 4, 6, 8];
@@ -145,7 +156,7 @@ const $ = id => document.getElementById(id);
 
 let player, ytp, D = 0, loops = [], mon = null, cur = null, tS = 0, tE = 0;
 let mode = 'idle', waiting = false, vid = '', lastMsg = '', CH = 1, MODE = 'seg', MIR = false;
-let isLocal = false, lurl = '', lname = '', paramName = '', fParam = '', PEND = null, taps = [];
+let isLocal = false, lurl = '', lname = '', paramName = '', fParam = '', PEND = null;
 
 // ===== Utilidades =====
 function ptime(s) {
@@ -173,9 +184,8 @@ const num = (id, d) => { const v = parseFloat(String($(id).value).replace(',', '
 const base = () => ptime($('start').value);
 const first = () => Math.max(0, base());
 const dur = () => Math.max(0.5, num('dur', 5));
-const bpm = () => { const b = num('bpm', 0); return b >= 20 && b <= 400 ? b : 0; };
-const pc = () => Math.max(1, Math.min(16, Math.round(num('pc', 4))));
-const cellDur = () => MODE === 'comp' ? (bpm() ? pc() * 60 / bpm() : 0) : dur();
+const barD = () => { const b = num('dc', 0); return b >= 0.2 && b <= 20 ? b : 0; };
+const cellDur = () => MODE === 'comp' ? barD() : dur();
 const speed = () => num('speed', 1);
 const unit = (n) => MODE === 'comp' ? (n > 1 ? 'compases' : 'compás') : (n > 1 ? 'bucles' : 'bucle');
 const cellName = i => MODE === 'comp' ? 'compás ' + (i + 1) : 'bucle ' + (i + 1);
@@ -210,8 +220,8 @@ function applyParams() {
   const n = (p.get('n') || p.get('nombre') || p.get('name') || '').trim();
   paramName = n; showName(n);
   const d = parseFloat(p.get('d')); if (d >= 0.5) $('dur').value = d;
-  const b = parseFloat(p.get('bpm')); if (b >= 20 && b <= 400) { $('bpm').value = b; MODE = 'comp'; }
-  const k = parseInt(p.get('pc')); if (k >= 1 && k <= 16) $('pc').value = k;
+  const dc = parseFloat(p.get('dc')); if (dc >= 0.2 && dc <= 20) { $('dc').value = dc; MODE = 'comp'; }
+  else { const b = parseFloat(p.get('bpm')), k = parseInt(p.get('pc')) || 4; if (b >= 20 && b <= 400) { $('dc').value = Math.round(k * 60 / b * 1000) / 1000; MODE = 'comp'; } }   // enlaces de la 3.0
   const l = parseInt(p.get('l')); if (l >= 1) PEND = l - 1;
   const c = parseInt(p.get('b')); if (c >= 1) CH = Math.min(c, 32);
   const pa = parseFloat(p.get('pausa')); if (pa >= 0) $('pause').value = pa;
@@ -303,7 +313,7 @@ let inited = false;
 function initApp() {
   if (inited) return; inited = true;
   setModeUI(); setMir(MIR); chipsUI();
-  ['start', 'dur', 'bpm', 'pc'].forEach(id => $(id).addEventListener('change', onParam));
+  ['start', 'dur', 'dc'].forEach(id => $(id).addEventListener('change', onParam));
   $('speed').addEventListener('change', () => { if (!player) return; player.setPlaybackRate(speed()); if (mode === 'loop') setStatus('Repitiendo ' + loopMsg()); setTimeout(checkRate, 600); });
   $('load-video').onclick = loadFromField;
   $('load-local').onclick = () => $('lf').click();
@@ -314,8 +324,7 @@ function initApp() {
   document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { MODE = b.dataset.mode; setModeUI(); onParam(); });
   document.querySelectorAll('[data-mir]').forEach(b => b.onclick = () => setMir(b.dataset.mir === '1'));
   $('mark').onclick = markHere;
-  $('fix').onclick = fixBar;
-  $('tap').onclick = tap;
+  $('wizb').onclick = wizOpen;
   $('copy').onclick = copyLink;
   $('go').onclick = () => { $('go').hidden = true; if (cur !== null) startLoop(cur); };
   $('stop').onclick = stop;
@@ -342,6 +351,7 @@ document.addEventListener('keydown', e => {
 
 function setModeUI() {
   document.body.classList.toggle('comp', MODE === 'comp');
+  $('wizb').textContent = MODE === 'comp' ? '📐 Ajustar compases' : '📐 Por compases';
   $('mSeg').classList.toggle('on', MODE === 'seg'); $('mComp').classList.toggle('on', MODE === 'comp');
   $('unitlb').textContent = MODE === 'comp' ? 'compases' : 'bucles';
 }
@@ -418,7 +428,7 @@ function build() {
   loops = [];
   const box = $('grid');
   box.innerHTML = '';
-  if (!d) { box.innerHTML = '<div class="gmsg">Pon el tempo en Ajustes (o toca 👆 Tap al ritmo del vídeo) para ver los compases.</div>'; cur = null; return; }
+  if (!d) { box.innerHTML = '<div class="gmsg">Pulsa «📐 Ajustar compases» para colocar los compases.</div>'; cur = null; return; }
   let N = 50;
   if (D > 0) N = Math.min(MAX_CELLS, Math.max(0, Math.ceil((D - f - 0.01) / d)));
   for (let i = 0; i < N; i++) loops.push(f + i * d);
@@ -525,29 +535,77 @@ function markHere() {
   setStart(t, (MODE === 'comp' ? 'Compás 1' : 'Bucle 1') + ' empieza en ' + fmt(t));
 }
 
-// ===== Compases: tap y «fijar compás aquí» =====
-function tap() {
-  const t = performance.now();
-  if (taps.length && t - taps[taps.length - 1] > 2500) taps = [];
-  taps.push(t); if (taps.length > 9) taps.shift();
-  if (taps.length < 3) { setStatus('Sigue tocando al ritmo del vídeo… (' + taps.length + ')'); return; }
-  const iv = (taps[taps.length - 1] - taps[0]) / (taps.length - 1) / 1000;
-  const b = Math.round(60 / (iv * speed()) * 10) / 10;     // tempo del vídeo, aunque suene más lento
-  $('bpm').value = b;
-  setStatus('Tempo ' + String(b).replace('.', ',') + ' (' + taps.length + ' toques)' + (speed() !== 1 ? ' · corregido por la velocidad ' + String(speed()).replace('.', ',') + 'x' : ''));
-  onParam();
+// ===== Asistente de compases: 3 pasos con el vídeo PARADO =====
+// 1) dónde empieza el compás 1 · 2) dónde empieza un compás lejano (N) · 3) comprobar y retocar.
+// Duración del compás = (marca N − marca 1) / (N − 1): un error al marcar se reparte entre N−1 compases.
+const W = { step: 0, m1: 0, m2: 0, n: 9, k: 9, bar: 0, tm: null };
+const fx = t => tstr(t).replace('.', ',');
+function wSeek(t) {                                  // llevar el vídeo a t y dejarlo parado
+  t = Math.max(0, D > 0 ? Math.min(t, D - 0.1) : t);
+  clearTimeout(W.tm); let st = -1; try { st = player.getPlayerState(); } catch (e) {}
+  try { if (st === 1) player.pauseVideo(); player.seekTo(t, true); } catch (e) {}
+  if (st !== 1 && st !== 2 && !isLocal) setTimeout(() => { try { player.pauseVideo(); player.seekTo(t, true); } catch (e) {} }, 350);
 }
-function fixBar() {
-  if (MODE !== 'comp' || !cellDur()) { setStatus('Primero pon el tempo (o usa 👆 Tap).'); return; }
-  const t = now(), f = first(), d = cellDur(), i = Math.round((t - f) / d);
-  if (mode !== 'toEnd' || i < 2) { setStatus('Pulsa ▶ Inicio y, cuando empiece un compás alejado del 1 (por ejemplo el 9 o el 17), pulsa «🎯 Fijar compás aquí».'); return; }
-  const nb = Math.round(60 * pc() * i / (t - f) * 100) / 100;
-  $('bpm').value = nb;
-  const keep = cur, wasLoop = mode === 'loop';
-  build();
-  if (wasLoop && keep !== null) { cur = keep; const r = range(cur); tS = r.s; tE = r.e; mark(); }
-  setStatus('Compás ' + (i + 1) + ' fijado aquí · tempo ' + String(nb).replace('.', ','));
+function wHear(t, secs) {                            // oír desde t unos segundos y volver a t
+  clearTimeout(W.tm); seekPlay(Math.max(0, t)); if (!isLocal && Math.abs(now() - t) > 0.05) try { player.seekTo(Math.max(0, t), true); } catch (e) {}
+  W.tm = setTimeout(() => { try { player.pauseVideo(); player.seekTo(Math.max(0, t), true); } catch (e) {} }, secs * 1000 / speed());
 }
+function wizOpen() {
+  if (!ready()) return;
+  stop(); W.step = 1;
+  W.m1 = (MODE === 'comp' || base() > 0) ? base() : now();
+  if (MODE === 'comp' && barD()) { W.bar = barD(); W.m2 = W.m1 + (W.n - 1) * W.bar; } else { W.bar = 0; W.m2 = 0; }
+  document.body.classList.add('wiz'); $('wiz').hidden = false; wizShow(); wSeek(W.m1);
+  setStatus('Asistente de compases: el vídeo queda parado mientras marcas.');
+}
+function wizClose(msg) { clearTimeout(W.tm); try { player.pauseVideo(); } catch (e) {} document.body.classList.remove('wiz'); $('wiz').hidden = true; W.step = 0; if (msg) setStatus(msg); }
+const mkBtns = k => `<div class="bt"><button data-w="${k}:-10">−10 s</button><button data-w="${k}:-1">−1 s</button><button data-w="${k}:1">+1 s</button><button data-w="${k}:10">+10 s</button></div>
+ <div class="bt"><button data-w="${k}:-0.1">−0,1</button><button data-w="${k}:-0.02">−0,02</button><button data-w="${k}:0.02">+0,02</button><button data-w="${k}:0.1">+0,1</button></div>
+ <div class="bt2"><button class="ac" data-wh="${k}">▶ Oír desde aquí</button><button data-wtake="${k}">Usar el punto del vídeo</button></div>`;
+function wizShow() {
+  const w = $('wiz'); let h = '';
+  if (W.step === 1) h = `<h2>Paso 1 de 3 · ¿Dónde empieza el compás 1?</h2>
+   <p>Lleva el vídeo cerca del primer golpe del compás 1 (con los botones o con la barra del vídeo y luego «Usar el punto del vídeo»). Pulsa «Oír desde aquí» y corrige hasta que empiece justo en la primera nota.</p>
+   <div class="mk">${fx(W.m1)}</div>${mkBtns('m1')}
+   <div class="nav"><button data-wn="x">Cancelar</button><button class="ac" data-wn="2">Siguiente →</button></div>`;
+  else if (W.step === 2) h = `<h2>Paso 2 de 3 · Un compás lejano</h2>
+   <p>Elige un compás que reconozcas bien en la partitura, cuanto más lejos mejor (el 9, el 17, el 33…). Marca dónde empieza, igual que en el paso 1.</p>
+   <div class="num"><button data-wc="-4">−4</button><button data-wc="-1">−1</button><b>${W.n}</b><button data-wc="1">+1</button><button data-wc="4">+4</button></div>
+   ${W.bar ? `<div class="bt2"><button data-wgo="1">Ir más o menos al compás ${W.n}</button><span class="dim" style="align-self:center;font-size:.8rem;color:var(--mu)">según el ajuste anterior</span></div>` : ''}
+   <div class="mk">${W.m2 ? fx(W.m2) : '—'}</div>${mkBtns('m2')}
+   <div class="nav"><button data-wn="1">← Atrás</button><button class="ac" data-wn="3">Siguiente →</button></div>`;
+  else if (W.step === 3) { const sk = W.m1 + (W.k - 1) * W.bar;
+   h = `<h2>Paso 3 de 3 · Comprobar</h2>
+   <div class="info">Cada compás dura <b>${W.bar.toFixed(3).replace('.', ',')} s</b>. El compás ${W.k} empieza en <b>${fx(sk)}</b>.</div>
+   <p>Escucha algunos compases. Si alguno empieza un poco pronto o tarde, corrígelo: el compás 1 no se mueve y la corrección se reparte entre todos.</p>
+   <div class="num"><button data-wk="-4">−4</button><button data-wk="-1">−1</button><b>${W.k}</b><button data-wk="1">+1</button><button data-wk="4">+4</button></div>
+   <div class="bt2"><button class="ac" data-wk2="hear">▶ Oír el compás ${W.k}</button><button data-wk2="hear2">▶ Oír ${W.k} y ${W.k + 1}</button></div>
+   <p style="text-align:center">El compás ${W.k} empieza…</p>
+   <div class="bt"><button data-wa="-0.2">antes −0,2</button><button data-wa="-0.05">antes −0,05</button><button data-wa="0.05">después +0,05</button><button data-wa="0.2">después +0,2</button></div>
+   <div class="nav"><button data-wn="2">← Atrás</button><button class="ac" data-wn="ok">✓ Listo</button></div>`; }
+  w.innerHTML = h;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('#wiz button'); if (!b || !W.step) return; const d = b.dataset;
+  if (d.w) { const [k, v] = d.w.split(':'); W[k] = Math.max(0, Math.round(((W[k] || W.m1) + parseFloat(v)) * 100) / 100); wizShow(); wSeek(W[k]); return; }
+  if (d.wh) { const t = W[d.wh] || W.m1; wHear(t, 3); return; }
+  if (d.wtake) { W[d.wtake] = Math.round(now() * 100) / 100; wizShow(); wSeek(W[d.wtake]); return; }
+  if (d.wc) { W.n = Math.max(2, Math.min(999, W.n + +d.wc)); wizShow(); return; }
+  if (d.wgo) { W.m2 = Math.round((W.m1 + (W.n - 1) * W.bar) * 100) / 100; wizShow(); wSeek(W.m2); return; }
+  if (d.wk) { W.k = Math.max(1, Math.min(999, W.k + +d.wk)); wizShow(); return; }
+  if (d.wk2) { const sk = W.m1 + (W.k - 1) * W.bar; wHear(sk - 0.15, (d.wk2 === 'hear2' ? 2 : 1) * W.bar + 0.5); return; }
+  if (d.wa) { const a = parseFloat(d.wa);
+    if (W.k <= 1) W.m1 = Math.max(0, Math.round((W.m1 + a) * 100) / 100);
+    else { const sk = W.m1 + (W.k - 1) * W.bar + a; if (sk > W.m1 + 0.2) W.bar = (sk - W.m1) / (W.k - 1); }
+    wizShow(); const sk2 = W.m1 + (W.k - 1) * W.bar; wHear(sk2 - 0.15, W.bar + 0.5); return; }
+  if (d.wn === 'x') { wizClose('Ajuste cancelado: no se ha cambiado nada.'); return; }
+  if (d.wn === '1') { W.step = 1; wizShow(); wSeek(W.m1); return; }
+  if (d.wn === '2') { if (W.step === 1 && W.m2 && W.m2 <= W.m1 + 0.5) W.m2 = 0; W.step = 2; wizShow(); if (W.m2) wSeek(W.m2); else if (W.bar) wSeek(W.m1 + (W.n - 1) * W.bar); return; }
+  if (d.wn === '3') { if (!W.m2 || W.m2 <= W.m1 + 0.3) { setStatus('Marca dónde empieza el compás ' + W.n + ' (tiene que estar después del compás 1).'); return; }
+    W.bar = (W.m2 - W.m1) / (W.n - 1); W.k = W.n; W.step = 3; wizShow(); return; }
+  if (d.wn === 'ok') { MODE = 'comp'; $('start').value = tstr(W.m1); $('dc').value = Math.round(W.bar * 1000) / 1000; setModeUI(); cur = null; build();
+    wizClose('Compases ajustados: cada uno dura ' + W.bar.toFixed(2).replace('.', ',') + ' s. Toca un compás para practicarlo.'); return; }
+});
 
 // ===== Copiar enlace =====
 function linkNow() {
@@ -557,7 +615,7 @@ function linkNow() {
   else if (vid) q.push('v=' + vid);
   if (paramName) q.push('n=' + encodeURIComponent(paramName));
   q.push('t=' + tstr(first()));
-  if (MODE === 'comp' && bpm()) { q.push('bpm=' + Math.round(bpm() * 100) / 100); q.push('pc=' + pc()); }
+  if (MODE === 'comp' && barD()) q.push('dc=' + Math.round(barD() * 1000) / 1000);
   else q.push('d=' + dur());
   if (cur !== null) q.push('l=' + (cur + 1));
   if (CH > 1) q.push('b=' + CH);
