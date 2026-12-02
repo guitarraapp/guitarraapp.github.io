@@ -1,1 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e3a8a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Solfeo · Guitarra</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{
+  --bg:#f1f5f9;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--border:#cbd5e1;
+  --pri:#2563eb;--pri-d:#1e3a8a;--pri-l:#eff6ff;--ok:#16a34a;--ok-l:#dcfce7;--err:#dc2626;--err-l:#fee2e2;--warn:#b45309;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+.top{background:var(--pri-d);color:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
+.top h1{font-size:1.05rem;margin:0;font-weight:700}
+.top small{opacity:.75}
+main{max-width:760px;margin:0 auto;padding:10px}
+.hidden{display:none!important}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.card h3{margin:0 0 8px;font-size:.95rem}
+.lbl{font-size:.78rem;font-weight:700;color:var(--muted);margin:10px 0 5px;text-transform:uppercase;letter-spacing:.03em}
+.lbl:first-child{margin-top:0}
+.hint{font-size:.82rem;color:var(--muted);margin:5px 0 0;line-height:1.35}
+.row{display:flex;gap:8px;align-items:center}
+.between{justify-content:space-between}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.grid2 label{display:flex;flex-direction:column;gap:4px;font-size:.78rem;font-weight:700;color:var(--muted)}
+select,input[type=text],input[type=number],textarea{font:inherit;font-size:.92rem;padding:8px 9px;border:1px solid var(--border);border-radius:9px;background:#fff;color:var(--ink);width:100%}
+textarea{resize:vertical;min-height:70px;white-space:pre-wrap}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+.seg{display:flex;gap:5px}
+.seg button{flex:1;padding:9px 4px;border:1px solid var(--border);background:#f8fafc;border-radius:9px;font-weight:700;font-size:.88rem;color:var(--muted)}
+.seg button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chip{padding:6px 11px;border-radius:99px;border:1.5px solid var(--border);background:#fff;font-weight:700;font-size:.85rem;color:var(--muted)}
+.chip.on{background:var(--pri-l);border-color:var(--pri);color:var(--pri-d)}
+.icon{border:1px solid var(--border);background:#fff;border-radius:9px;padding:7px 10px;font-size:1rem;flex:0 0 auto}
+.big{width:100%;padding:14px;border:none;border-radius:12px;background:var(--pri);color:#fff;font-size:1.05rem;font-weight:800}
+.big.secondary{background:#e2e8f0;color:var(--ink)}
+.btn{padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:#fff;font-weight:700;font-size:.88rem}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.btn.danger{color:var(--err);border-color:#fca5a5}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--pri);background:#fff;color:var(--pri);font-size:1.2rem;font-weight:800}
+.stepper b{min-width:22px;text-align:center;font-size:1.1rem}
+.chk{display:flex;gap:9px;align-items:flex-start;font-size:.9rem;padding:7px 0;cursor:pointer}
+.chk input{width:20px;height:20px;margin:0;flex:0 0 auto;accent-color:var(--pri)}
+.boardwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:6px}
+.boardwrap svg{width:100%;max-height:250px;display:block;user-select:none;-webkit-user-select:none}
+/* sesión */
+.sbar{display:flex;align-items:center;gap:12px;font-weight:800;font-size:.95rem;margin-bottom:8px;padding:0 2px}
+.sbar .ok{color:var(--ok)}.sbar .err{color:var(--err)}
+.sbar .grow{flex:1}
+.sbar .stop{padding:6px 10px;border-radius:9px;border:1px solid #fca5a5;background:#fff;color:var(--err);font-weight:800;font-size:.82rem}
+#staff{width:100%;height:auto;max-height:250px;display:block}
+.fb{min-height:40px;font-weight:700;font-size:.92rem;text-align:center;padding:6px 8px;border-radius:9px;background:#f8fafc;display:flex;align-items:center;justify-content:center;line-height:1.3}
+.fb.ok{background:var(--ok-l);color:#166534}.fb.err{background:var(--err-l);color:#991b1b}.fb.warn{background:#fef3c7;color:var(--warn)}
+.accrow{display:flex;gap:6px;margin-bottom:8px;justify-content:center}
+.accrow button{width:62px;padding:6px 0;border-radius:9px;border:1.5px solid var(--border);background:#fff;font-size:1.25rem;font-weight:700;color:var(--muted)}
+.accrow button.on{border-color:var(--pri);background:var(--pri-l);color:var(--pri-d)}
+.notes{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+@media (max-width:480px){.notes{grid-template-columns:repeat(4,1fr)}}
+.nb{padding:15px 2px;border-radius:11px;border:2px solid var(--border);background:#fff;font-size:1.05rem;font-weight:800;color:var(--ink)}
+.nb:active{transform:scale(.96)}
+.nb.ok{background:var(--ok);border-color:var(--ok);color:#fff}.nb.err{background:var(--err);border-color:var(--err);color:#fff}
+.pill{font-size:.75rem;padding:4px 9px;border-radius:99px;border:1px solid var(--border);background:#f8fafc;color:var(--muted);font-weight:700;margin-left:4px}
+.pill.on{border-color:var(--pri);background:var(--pri-l);color:var(--pri-d)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.target{animation:pulse 1.1s infinite}
+/* resumen */
+.pct{font-size:3rem;font-weight:900;text-align:center;line-height:1.1}
+.center{text-align:center}
+.tag{display:inline-block;padding:4px 9px;border-radius:99px;background:var(--err-l);color:#991b1b;font-weight:700;font-size:.85rem;margin:3px}
+/* progreso */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.kpis b{display:block;font-size:1.4rem}
+.kpis span{font-size:.75rem;color:var(--muted);font-weight:700}
+.list .it{padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+.list .it:last-child{border-bottom:none}
+.list .sub{color:var(--muted);font-size:.8rem}
+.bar{height:7px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%}
+/* ideas */
+.idea{border:1px solid var(--line);border-radius:10px;padding:9px;margin-top:8px}
+.idea.done .txt{text-decoration:line-through;color:var(--muted)}
+.idea .txt{white-space:pre-wrap;font-size:.92rem;margin:6px 0}
+.banner{background:#fef3c7;border:1px solid #fcd34d;border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:.88rem}
+.banner .row{margin-top:8px}
+nav.tabs{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav.tabs button{flex:1;border:none;background:none;padding:9px 0 10px;font-size:.75rem;font-weight:700;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px}
+nav.tabs button span{font-size:1.25rem}
+nav.tabs button.on{color:var(--pri)}
+.toast{position:fixed;left:50%;bottom:85px;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:10px;font-size:.88rem;font-weight:600;z-index:20;max-width:90%;text-align:center;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+details.help summary{font-weight:700;cursor:pointer;padding:4px 0}
+details.help p,details.help li{font-size:.88rem;line-height:1.45}
+.back{border:none;background:none;color:var(--pri);font-weight:800;font-size:.95rem;padding:4px 0 10px}
+</style>
+</head>
+<body>
+<header class="top"><h1>🎼 Solfeo · Guitarra</h1><small id="verTxt"></small></header>
 
+<main>
+<!-- ============ PRACTICAR ============ -->
+<section id="v-practica" class="view">
+  <div id="bkBanner" class="banner hidden"></div>
+
+  <div id="setup">
+    <div class="card">
+      <div class="lbl">Modo</div>
+      <div class="seg" id="segMode">
+        <button data-v="leer">📖 Leer</button>
+        <button data-v="localizar">🎯 Localizar</button>
+        <button data-v="reves">🔄 Al revés</button>
+      </div>
+      <p class="hint" id="modeHint"></p>
+
+      <div class="lbl">Zona del mástil</div>
+      <div class="row"><select id="selZone"></select><button class="icon" id="btnZoneEdit" title="Crear o editar zona">✏️</button></div>
+      <div class="lbl">Cuerdas</div>
+      <div class="chips" id="chipsStr"></div>
+      <div class="boardwrap"><svg id="boardPrev"></svg></div>
+
+      <div class="grid2">
+        <label>Alteraciones
+          <select id="selAcc">
+            <option value="none">Solo notas naturales</option>
+            <option value="sharp">Con sostenidos (♯)</option>
+            <option value="flat">Con bemoles (♭)</option>
+            <option value="both">Con ♯ y ♭</option>
+          </select>
+        </label>
+        <label>Terminar tras
+          <select id="selEnd">
+            <option value="n10">10 notas</option><option value="n20">20 notas</option>
+            <option value="n30">30 notas</option><option value="n50">50 notas</option>
+            <option value="t2">2 minutos</option><option value="t5">5 minutos</option>
+            <option value="t10">10 minutos</option><option value="inf">Sin límite</option>
+          </select>
+        </label>
+      </div>
+      <div class="row between" style="margin-top:12px">
+        <span class="lbl" style="margin:0">Notas por grupo</span>
+        <div class="stepper"><button id="gMinus">−</button><b id="gVal">4</b><button id="gPlus">+</button></div>
+      </div>
+      <label class="chk" id="rowStrict"><input type="checkbox" id="chkStrict"> Solo vale tocarla dentro de la zona marcada</label>
+    </div>
+    <button class="big" id="btnStart">▶ Empezar</button>
+  </div>
+
+  <div id="session" class="hidden">
+    <div class="sbar">
+      <span class="ok">✓ <span id="sOk">0</span></span>
+      <span class="err">✗ <span id="sErr">0</span></span>
+      <span id="sProg" class="grow"></span>
+      <span id="sClock">0:00</span>
+      <button class="stop" id="btnStop">■ Terminar</button>
+    </div>
+    <div class="card" style="padding:8px 8px 10px">
+      <svg id="staff" viewBox="0 0 600 192"></svg>
+      <div class="fb" id="fb"></div>
+    </div>
+    <div class="card" id="answerCard">
+      <div class="accrow" id="accRow">
+        <button data-a="-1">♭</button><button data-a="0" class="on">♮</button><button data-a="1">♯</button>
+      </div>
+      <div class="notes" id="noteBtns"></div>
+    </div>
+    <div class="card" id="boardCard">
+      <div class="row between">
+        <span class="lbl" style="margin:0" id="boardTitle">Mástil</span>
+        <div><button class="pill" id="pillHl">Zona</button><button class="pill" id="pillFull">Completo</button></div>
+      </div>
+      <div class="boardwrap"><svg id="board"></svg></div>
+    </div>
+  </div>
+
+  <div id="summary" class="hidden">
+    <div class="card center">
+      <div class="lbl">Resultado</div>
+      <div class="pct" id="sumPct"></div>
+      <p id="sumTxt" style="font-weight:700;margin:6px 0"></p>
+      <div id="sumFails"></div>
+    </div>
+    <div class="row">
+      <button class="big" id="btnAgain">↻ Otra vez</button>
+      <button class="big secondary" id="btnSetup">⚙ Cambiar</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRESO ============ -->
+<section id="v-progreso" class="view hidden">
+  <div class="card"><div class="kpis" id="kpis"></div></div>
+  <div class="card">
+    <h3>Mapa del mástil</h3>
+    <p class="hint">Cuánto aciertas en cada casilla (modos Localizar y Al revés). Verde: la dominas · rojo: te cuesta · gris: aún sin datos. Toca una casilla para ver el detalle.</p>
+    <div class="boardwrap"><svg id="heat"></svg></div>
+    <p class="hint" id="heatInfo"></p>
+  </div>
+  <div class="card"><h3>Notas que más te cuestan</h3><div class="list" id="worst"></div></div>
+  <div class="card"><h3>Últimas sesiones</h3><div class="list" id="sessList"></div></div>
+</section>
+
+<!-- ============ AJUSTES ============ -->
+<section id="v-ajustes" class="view hidden">
+  <div class="card">
+    <h3>Práctica</h3>
+    <label class="chk"><input type="checkbox" data-cfg="sound"> Sonido de la nota al responder</label>
+    <label class="chk"><input type="checkbox" data-cfg="boardRead"> En modo Leer, mostrar el mástil con la solución</label>
+    <label class="chk"><input type="checkbox" data-cfg="names"> Escribir el nombre de la nota en el mástil al responder</label>
+    <label class="chk"><input type="checkbox" data-cfg="hl"> Resaltar la zona de estudio en el mástil</label>
+    <label class="chk"><input type="checkbox" data-cfg="full"> Mostrar siempre el mástil completo</label>
+  </div>
+  <div class="card">
+    <h3>Mis zonas</h3>
+    <div class="list" id="zonesList"></div>
+    <button class="btn" id="btnNewZone" style="margin-top:8px">➕ Nueva zona</button>
+  </div>
+  <div class="card">
+    <h3>Copia de seguridad</h3>
+    <p class="hint" id="bkInfo"></p>
+    <div class="row" style="margin-top:8px;flex-wrap:wrap">
+      <button class="btn pri" id="btnExport">⬇ Exportar copia</button>
+      <button class="btn" id="btnImport">⬆ Restaurar copia</button>
+      <input type="file" id="fileImport" accept=".json,application/json" class="hidden">
+    </div>
+    <div class="grid2">
+      <label>Avisar si pasan (días)<input type="number" min="1" max="365" id="bkDays"></label>
+      <label>…o hay datos nuevos (nº)<input type="number" min="0" max="999" id="bkNew"></label>
+    </div>
+    <p class="hint">Copias a Drive: llegarán en la fase 2.</p>
+  </div>
+  <div class="card">
+    <button class="btn" id="btnIdeas" style="width:100%">💡 Ideas de mejora</button>
+  </div>
+  <div class="card">
+    <details class="help"><summary>❓ Ayuda</summary>
+      <p><b>Modos</b></p>
+      <ul>
+        <li><b>Leer:</b> ves notas en el pentagrama y dices su nombre. Después el mástil te enseña dónde está cada una dentro de la zona.</li>
+        <li><b>Localizar:</b> ves la nota y la tocas en el mástil. Vale cualquier casilla donde esté esa nota (dentro de la zona, si lo exiges).</li>
+        <li><b>Al revés:</b> se enciende un punto azul en el mástil; dices qué nota es y aparece escrita en el pentagrama.</li>
+      </ul>
+      <p><b>Zonas.</b> Posición clásica N = el dedo 1 en el traste N, abarca 4 trastes (la I incluye las cuerdas al aire). Las formas CAGED están calculadas para Do Mayor y son aproximadas. Puedes copiar cualquier zona con ✏️ y ajustarla a tu gusto, y filtrar cuerdas con los botones 1ª…6ª.</p>
+      <p><b>Octavas.</b> El número pequeño (Mi₃, Do₄, Mi₅…) indica la octava escrita: Do₄ es el Do de la línea adicional de debajo del pentagrama. La guitarra suena una octava más grave de lo que se escribe; el sonido de la app ya lo tiene en cuenta.</p>
+      <p><b>Alteraciones.</b> Si las activas, marca ♭ o ♯ antes de pulsar la nota (vuelve a ♮ solo). Cada nota lleva su propia alteración.</p>
+      <p><b>Teclado (ordenador):</b> 1–7 o C D E F G A B para Do…Si; «-» bemol, «+» sostenido, «0» natural.</p>
+    </details>
+  </div>
+  <div class="card"><p class="hint" id="aboutTxt"></p></div>
+</section>
+
+<!-- ============ IDEAS ============ -->
+<section id="v-ideas" class="view hidden">
+  <button class="back" data-go="ajustes">← Ajustes</button>
+  <div class="card">
+    <h3>💡 Ideas de mejora</h3>
+    <textarea id="ideaTxt" rows="3" placeholder="Escribe una idea (admite varias líneas)…"></textarea>
+    <button class="btn pri" id="btnAddIdea" style="margin-top:8px">Añadir idea</button>
+    <div id="ideasList"></div>
+  </div>
+</section>
+
+<!-- ============ EDITOR DE ZONA ============ -->
+<section id="v-zona" class="view hidden">
+  <button class="back" id="zBack">← Volver</button>
+  <div class="card">
+    <h3>Zona personalizada</h3>
+    <input type="text" id="zName" maxlength="40" placeholder="Nombre de la zona">
+    <p class="hint">Toca las casillas para añadirlas o quitarlas, o usa el rango rápido.</p>
+    <div class="boardwrap"><svg id="zBoard"></svg></div>
+    <div class="lbl">Rango rápido</div>
+    <div class="row" style="flex-wrap:wrap">
+      <span class="hint" style="margin:0">Cuerdas</span><select id="zS1" style="width:auto"></select><select id="zS2" style="width:auto"></select>
+      <span class="hint" style="margin:0">Trastes</span><select id="zF1" style="width:auto"></select><select id="zF2" style="width:auto"></select>
+    </div>
+    <div class="row" style="margin-top:8px;flex-wrap:wrap">
+      <button class="btn" id="zAdd">＋ Añadir rango</button><button class="btn" id="zDel">－ Quitar rango</button><button class="btn" id="zClear">Vaciar</button>
+    </div>
+  </div>
+  <div class="row">
+    <button class="big" id="zSave">💾 Guardar zona</button>
+  </div>
+  <button class="btn danger hidden" id="zRemove" style="margin-top:10px;width:100%">🗑 Eliminar esta zona</button>
+</section>
+</main>
+
+<nav class="tabs">
+  <button data-go="practica" class="on"><span>🎸</span>Practicar</button>
+  <button data-go="progreso"><span>📈</span>Progreso</button>
+  <button data-go="ajustes"><span>⚙️</span>Ajustes</button>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+'use strict';
+const VER='1.0.0';
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rand=n=>Math.floor(Math.random()*n);
+
+/* ---------- Glifos (FreeSerif, licencia GPL con excepción de fuentes) ---------- */
+const G_CLEF="M434 2Q464 -103 464 -170Q464 -223 427.0 -257.0Q390 -291 337 -291Q287 -291 250.0 -261.5Q213 -232 213 -190Q213 -160 233.5 -133.5Q254 -107 283.5 -107.0Q313 -107 331.5 -128.5Q350 -150 350 -178Q350 -240 280 -240Q298 -268 338 -268Q353 -268 368.5 -263.5Q384 -259 401.0 -248.0Q418 -237 428.5 -213.5Q439 -190 439 -157Q439 -136 411 -6Q389 -12 356 -12Q259 -12 189.5 60.0Q120 132 120 232Q120 267 131.5 303.0Q143 339 157.5 366.5Q172 394 200.5 428.5Q229 463 248.5 483.5Q268 504 303 539Q280 621 280 689Q280 779 313.0 839.5Q346 900 379 900Q389 900 401.5 887.0Q414 874 426.0 851.0Q438 828 446.5 790.5Q455 753 455 710Q455 551 342 447L368 329Q384 332 397 332Q458 332 500.0 282.5Q542 233 542 162Q542 44 434 2ZM426 746Q426 801 394 801Q358 801 333.0 748.0Q308 695 308 630Q308 588 321 557Q359 580 392.5 639.5Q426 699 426 746ZM498 128Q498 183 466.0 216.0Q434 249 383 249L428 23Q498 52 498 128ZM407 17 361 247Q334 241 311.5 214.0Q289 187 289 158Q289 143 295.0 128.5Q301 114 309.5 104.0Q318 94 327.0 86.0Q336 78 342.0 74.5Q348 71 348 71L340 66Q307 75 277.5 106.0Q248 137 248 184Q248 231 277.5 270.5Q307 310 343 323L325 430Q168 299 168 177Q168 104 223.0 55.0Q278 6 348 6Q365 6 407 17Z";
+const G_SHARP="M365 24 319 6V-193L275 -209V-10L138 -63V-262L94 -279V-80L50 -96V0L94 17V262L50 245V341L94 358V589L138 606V376L275 429V659L319 675V446L365 464V366L319 348V104L365 122ZM275 88V332L138 279V34Z";
+const G_FLAT="M222 441Q275 441 302.0 408.0Q329 375 329 317Q329 273 299.5 234.0Q270 195 192.5 117.0Q115 39 56 -34V783L99 802V402Q148 441 222 441ZM232 308Q232 373 183 373Q159 373 134.5 358.5Q110 344 99 319V87Q159 155 195.5 214.5Q232 274 232 308Z";
+
+/* ---------- Teoría ---------- */
+// step 0 = Mi3 escrito (6ª al aire). Altura escrita de la guitarra.
+const LET=['Mi','Fa','Sol','La','Si','Do','Re'];
+const SEMI=[1,2,2,2,1,2,2];
+const NAT=[],NAT2STEP={};
+(()=>{let m=52;for(let s=0;s<=27;s++){NAT[s]=m;NAT2STEP[m]=s;m+=SEMI[s%7];}})();
+const OPEN=[76,71,67,62,57,52];   // índice 0 = 1ª cuerda
+const MAXF=15;
+const SNAME=['1ª','2ª','3ª','4ª','5ª','6ª'];
+const SUB='₀₁₂₃₄₅₆₇₈₉';
+const isNat=m=>m in NAT2STEP;
+const midiAt=(s,f)=>OPEN[s]+f;
+const ck=(s,f)=>s+'-'+f;
+const pc=c=>c.split('-').map(Number);
+function spell(m){return isNat(m)?[{step:NAT2STEP[m],acc:0,midi:m}]:[{step:NAT2STEP[m-1],acc:1,midi:m},{step:NAT2STEP[m+1],acc:-1,midi:m}];}
+const accSym=a=>a===1?'♯':a===-1?'♭':'';
+const lab=n=>LET[n.step%7]+accSym(n.acc);
+const octOf=n=>Math.floor(NAT[n.step]/12)-1;
+const labO=n=>lab(n)+String(octOf(n)).split('').map(d=>SUB[d]).join('');
+const nkey=n=>n.step+':'+n.acc;
+const keyNote=k=>{const[s,a]=k.split(':').map(Number);return{step:s,acc:a,midi:NAT[s]+a};};
+const fretTxt=f=>f===0?'al aire':'traste '+f;
+
+/* ---------- Zonas ---------- */
+const ALL=[0,1,2,3,4,5];
+function rc(strs,a,b){const o=[];for(const s of strs)for(let f=a;f<=b;f++)o.push(ck(s,f));return o;}
+const ALLCELLS=new Set(rc(ALL,0,MAXF));
+const ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const PRESETS=[];
+PRESETS.push({id:'b_open',g:'Básicas',name:'Cuerdas al aire',cells:rc(ALL,0,0)});
+PRESETS.push({id:'b_65',g:'Básicas',name:'Cuerdas 6ª y 5ª (trastes 0-12)',cells:rc([4,5],0,12)});
+PRESETS.push({id:'b_14',g:'Básicas',name:'Cuerdas 1ª a 4ª (trastes 0-3)',cells:rc([0,1,2,3],0,3)});
+PRESETS.push({id:'b_all',g:'Básicas',name:'Todo el mástil (trastes 0-12)',cells:rc(ALL,0,12)});
+for(let p=1;p<=12;p++)PRESETS.push({id:'p'+p,g:'Posiciones clásicas',name:`Posición ${ROM[p]} (trastes ${p===1?0:p}-${p+3})`,cells:rc(ALL,p===1?0:p,p+3)});
+[['C','Do',0,3],['A','La',2,5],['G','Sol',4,8],['E','Mi',7,10],['D','Re',9,13]]
+  .forEach(([l,n,a,b])=>PRESETS.push({id:'c_'+l,g:'CAGED en Do Mayor',name:`Forma ${l} (${n}) · trastes ${a}-${b}`,cells:rc(ALL,a,b)}));
+
+/* ---------- Estado ---------- */
+const DEF={mode:'leer',zone:'p1',strings:[1,1,1,1,1,1],acc:'none',group:4,end:'n20',strict:true,
+  boardRead:true,names:true,hl:true,full:false,sound:true,bkDays:30,bkNew:1};
+let CFG={...DEF},META={lastBackup:null,newSince:0},ZONES=[];
+let S=null,timer=null;
+
+/* ---------- IndexedDB (solo base propia: solfeoDB) ---------- */
+const DBN='solfeoDB';let db;
+function openDB(){return new Promise((res,rej)=>{const r=indexedDB.open(DBN,1);
+  r.onupgradeneeded=()=>{const d=r.result;
+    if(!d.objectStoreNames.contains('kv'))d.createObjectStore('kv');
+    ['sessions','answers','ideas'].forEach(n=>{if(!d.objectStoreNames.contains(n))d.createObjectStore(n,{keyPath:'id',autoIncrement:true});});};
+  r.onsuccess=()=>{db=r.result;res();};r.onerror=()=>rej(r.error);});}
+function rq(store,mode,fn){return new Promise((res,rej)=>{const t=db.transaction(store,mode);const r=fn(t.objectStore(store));
+  t.oncomplete=()=>res(r?r.result:undefined);t.onerror=()=>rej(t.error);t.onabort=()=>rej(t.error);});}
+const kvGet=k=>rq('kv','readonly',s=>s.get(k));
+const kvSet=(k,v)=>rq('kv','readwrite',s=>s.put(v,k));
+const getAll=n=>rq(n,'readonly',s=>s.getAll());
+const putRec=(n,o)=>rq(n,'readwrite',s=>s.put(o));
+const delRec=(n,id)=>rq(n,'readwrite',s=>s.delete(id));
+let cfgT=null;
+function saveCfg(){clearTimeout(cfgT);cfgT=setTimeout(()=>kvSet('config',CFG).catch(()=>{}),250);}
+const saveMeta=()=>kvSet('meta',META).catch(()=>{});
+function bumpNew(){META.newSince=(META.newSince||0)+1;saveMeta();}
+
+/* ---------- Utilidades UI ---------- */
+let toastT=null;
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('show'),2300);}
+function go(v){
+  $$('.view').forEach(x=>x.classList.add('hidden'));$('#v-'+v).classList.remove('hidden');
+  $$('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.go===v||(v==='ideas'&&b.dataset.go==='ajustes')));
+  if(v==='progreso')renderProgress();
+  if(v==='ajustes')renderSettings();
+  if(v==='ideas')renderIdeas();
+  window.scrollTo(0,0);
+}
+$$('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+const fmtTime=ms=>{const s=Math.max(0,Math.round(ms/1000));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+const fmtDate=t=>new Date(t).toLocaleString('es-ES',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+
+/* ---------- Audio (cuerda pulsada, Karplus-Strong) ---------- */
+let AC=null;const bufs={};
+function ac(){if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return AC;}
+function pluck(writtenMidi){
+  if(!CFG.sound)return;
+  try{const a=ac();const real=writtenMidi-12;let b=bufs[real];
+    if(!b){const sr=a.sampleRate,len=Math.floor(sr*1.5),fq=440*Math.pow(2,(real-69)/12),N=Math.max(2,Math.round(sr/fq));
+      b=a.createBuffer(1,len,sr);const d=b.getChannelData(0),ring=new Float32Array(N);
+      for(let i=0;i<N;i++)ring[i]=Math.random()*2-1;
+      let p=0;for(let i=0;i<len;i++){const nx=(p+1)%N,v=ring[p];ring[p]=0.4985*(ring[p]+ring[nx]);d[i]=v;p=nx;}
+      for(let i=len-2000;i<len;i++)d[i]*=(len-i)/2000;bufs[real]=b;}
+    const src=a.createBufferSource(),g=a.createGain();src.buffer=b;g.gain.value=0.4;src.connect(g).connect(a.destination);src.start();
+  }catch(e){}
+}
+
+/* ---------- Zonas: utilidades ---------- */
+function zoneById(id){return PRESETS.find(z=>z.id===id)||ZONES.find(z=>z.id===id);}
+function curZone(){return zoneById(CFG.zone)||PRESETS.find(z=>z.id==='p1');}
+function activeCells(){return new Set(curZone().cells.filter(c=>CFG.strings[pc(c)[0]]));}
+function allowed(m){const sp=spell(m);if(sp.length===1)return sp;
+  if(CFG.acc==='none')return[];if(CFG.acc==='sharp')return[sp[0]];if(CFG.acc==='flat')return[sp[1]];return sp;}
+function notePool(cells){const seen=new Set(),out=[];for(const c of cells){const[s,f]=pc(c),m=midiAt(s,f);if(seen.has(m))continue;seen.add(m);out.push(...allowed(m));}return out;}
+function cellPool(cells){return[...cells].filter(c=>{const[s,f]=pc(c);return allowed(midiAt(s,f)).length>0;});}
+function positionsIn(m,set){const o=[];for(const c of set){const[s,f]=pc(c);if(midiAt(s,f)===m)o.push([s,f]);}return o.sort((a,b)=>a[1]-b[1]||a[0]-b[0]);}
+const posText=l=>l.map(([s,f])=>`${SNAME[s]} ${f===0?'al aire':'tr. '+f}`).join(' · ');
+function windowOf(cells,full){
+  const fs=[...cells].map(c=>pc(c)[1]);if(!fs.length)return[0,12];
+  const mn=Math.min(...fs),mx=Math.max(...fs);
+  if(full)return[0,Math.max(12,mx)];
+  const f0=mn<=1?0:mn-1;return[f0,Math.min(MAXF,Math.max(mx+1,f0+5))];
+}
+
+/* ---------- Dibujo del mástil ---------- */
+function renderBoard(svg,o){
+  const{f0,f1}=o,LW=24,OW=f0===0?46:0,CW=52,top=17,GAP=26;
+  const first=Math.max(1,f0),nCols=f1>=first?f1-first+1:0,nutX=LW+OW,W=nutX+nCols*CW+6,H=top+5*GAP+36;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.minWidth=(OW+nCols*34+LW)+'px';
+  const cx=f=>f===0?LW+OW/2-2:nutX+(f-first)*CW+CW/2,sy=s=>top+s*GAP,inR=f=>(f===0&&f0===0)||(f>=first&&f<=f1);
+  const cellBox=f=>f===0?[LW,OW-6]:[nutX+(f-first)*CW+2,CW-4];
+  let h='';
+  if(OW)h+=`<rect x="${LW}" y="${top-12}" width="${OW-6}" height="${5*GAP+24}" rx="6" fill="#e2e8f0"/>`;
+  h+=`<rect x="${nutX}" y="${top-12}" width="${nCols*CW}" height="${5*GAP+24}" rx="3" fill="#5d4037"/>`;
+  [3,5,7,9,15].forEach(f=>{if(f>=first&&f<=f1)h+=`<circle cx="${cx(f)}" cy="${top+2.5*GAP}" r="5.5" fill="#d7ccc8" opacity=".55"/>`;});
+  if(12>=first&&12<=f1)[1.5,3.5].forEach(k=>h+=`<circle cx="${cx(12)}" cy="${top+k*GAP}" r="5.5" fill="#d7ccc8" opacity=".55"/>`);
+  if(o.heat)for(const c of ALLCELLS){const[s,f]=pc(c);if(!inR(f))continue;const st=o.heat[c],[bx,bw]=cellBox(f);
+    if(st&&st.n){const r=st.ok/st.n;h+=`<rect x="${bx}" y="${sy(s)-11}" width="${bw}" height="22" rx="5" fill="hsl(${Math.round(r*120)},70%,48%)" opacity="${Math.min(.95,.45+st.n*.05)}"/>`;}
+    else h+=`<rect x="${bx}" y="${sy(s)-11}" width="${bw}" height="22" rx="5" fill="#94a3b8" opacity=".25"/>`;}
+  if(o.hl&&o.zone)for(const c of o.zone){const[s,f]=pc(c);if(!inR(f))continue;const[bx,bw]=cellBox(f);
+    h+=`<rect x="${bx}" y="${sy(s)-11}" width="${bw}" height="22" rx="5" fill="${o.edit?'#22c55e':'#60a5fa'}" opacity="${o.edit?.7:.5}"/>`;}
+  for(let k=0;k<=nCols;k++){const x=nutX+k*CW;
+    if(k===0&&f0===0)h+=`<rect x="${x-3}" y="${top-12}" width="6" height="${5*GAP+24}" fill="#f8fafc" stroke="#94a3b8"/>`;
+    else h+=`<line x1="${x}" y1="${top-12}" x2="${x}" y2="${top+5*GAP+12}" stroke="#cfd8dc" stroke-width="2.4"/>`;}
+  for(let f=first;f<=f1;f++)h+=`<text x="${cx(f)}" y="${H-5}" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">${f}</text>`;
+  if(OW)h+=`<text x="${cx(0)}" y="${H-5}" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">aire</text>`;
+  for(let s=0;s<6;s++){const y=sy(s),w=(1+s*.42).toFixed(2);
+    if(OW)h+=`<line x1="${LW}" y1="${y}" x2="${nutX}" y2="${y}" stroke="#94a3b8" stroke-width="${w}"/>`;
+    h+=`<line x1="${nutX}" y1="${y}" x2="${W-6}" y2="${y}" stroke="#eceff1" stroke-width="${w}"/>`;
+    h+=`<text x="2" y="${y+4}" font-size="11" font-weight="800" fill="#334155">${SNAME[s]}</text>`;}
+  const COL={hint:'#16a34a',ok:'#16a34a',err:'#dc2626',target:'#2563eb'};
+  for(const m of(o.marks||[])){if(!inR(m.f))continue;const x=cx(m.f),y=sy(m.s);
+    h+=`<g class="${m.cls==='target'?'target':''}"><circle cx="${x}" cy="${y}" r="${m.cls==='target'?11:10.5}" fill="${COL[m.cls]}" stroke="#fff" stroke-width="2"/>`;
+    if(m.label)h+=`<text x="${x}" y="${y+3.5}" text-anchor="middle" font-size="${m.label.length>2?8.5:10}" font-weight="800" fill="#fff">${m.label}</text>`;h+='</g>';}
+  if(o.click)for(let s=0;s<6;s++)for(let f=f0;f<=f1;f++){if(!inR(f))continue;const[bx,bw]=cellBox(f);
+    h+=`<rect data-s="${s}" data-f="${f}" x="${bx-1}" y="${sy(s)-13}" width="${bw+2}" height="26" fill="transparent" style="cursor:pointer"/>`;}
+  svg.innerHTML=h;svg.onclick=o.click?(e=>{const r=e.target.closest('[data-s]');if(r)o.click(+r.dataset.s,+r.dataset.f);}):null;
+}
+
+/* ---------- Dibujo del pentagrama ---------- */
+const STY=st=>110-(st-7)*5;   // 1ª línea (Mi4, step 7) en y=110
+function noteSvg(n,x,col){
+  const y=STY(n.step);let h='';
+  for(let s=5;s>=n.step;s-=2)h+=`<line x1="${x-12}" y1="${STY(s)}" x2="${x+12}" y2="${STY(s)}" stroke="#334155" stroke-width="1.4"/>`;
+  for(let s=17;s<=n.step;s+=2)h+=`<line x1="${x-12}" y1="${STY(s)}" x2="${x+12}" y2="${STY(s)}" stroke="#334155" stroke-width="1.4"/>`;
+  const a=.028;
+  if(n.acc===1)h+=`<path transform="translate(${x-25},${y+195*a}) scale(${a},${-a})" d="${G_SHARP}" fill="${col}"/>`;
+  if(n.acc===-1)h+=`<path transform="translate(${x-23},${y+150*a}) scale(${a},${-a})" d="${G_FLAT}" fill="${col}"/>`;
+  h+=`<ellipse cx="${x}" cy="${y}" rx="7.4" ry="5.1" fill="${col}"/><ellipse cx="${x}" cy="${y}" rx="3.6" ry="2.5" transform="rotate(-38 ${x} ${y})" fill="#fff"/>`;
+  return h;
+}
+function renderStaff(){
+  const n=S.items.length,W=Math.max(330,96+n*78),svg=$('#staff');svg.setAttribute('viewBox',`0 0 ${W} 192`);let h='';
+  for(let i=0;i<5;i++){const y=70+i*10;h+=`<line x1="6" y1="${y}" x2="${W-6}" y2="${y}" stroke="#334155" stroke-width="1.3"/>`;}
+  h+=`<line x1="6" y1="70" x2="6" y2="110" stroke="#334155" stroke-width="1.3"/>`;
+  const c=.065;h+=`<path transform="translate(10,${100+187*c}) scale(${c},${-c})" d="${G_CLEF}" fill="#0f172a"/>`;
+  h+=`<line x1="${W-12}" y1="70" x2="${W-12}" y2="110" stroke="#334155" stroke-width="1.3"/><line x1="${W-7}" y1="70" x2="${W-7}" y2="110" stroke="#334155" stroke-width="3.5"/>`;
+  const x0=78,x1=W-26,sw=(x1-x0)/Math.max(1,n);
+  S.items.forEach((it,i)=>{
+    const x=x0+sw*(i+.5),cur=i===S.idx&&!S.lock;
+    if(cur)h+=`<rect x="${x-24}" y="8" width="48" height="160" rx="9" fill="rgba(37,99,235,.09)" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4,3"/>`;
+    const col=it.status==='ok'?'#16a34a':it.status==='err'?'#dc2626':cur?'#1d4ed8':'#0f172a';
+    if(S.mode==='reves'&&it.status==='pending'){if(cur)h+=`<text x="${x}" y="98" text-anchor="middle" font-size="30" font-weight="800" fill="#2563eb">?</text>`;return;}
+    h+=noteSvg(it.note,x,col);
+    if(it.status!=='pending'){
+      h+=`<text x="${x}" y="186" text-anchor="middle" font-size="15" font-weight="800" fill="${col}">${labO(it.note)}</text>`;
+      h+=`<text x="${x}" y="22" text-anchor="middle" font-size="16" font-weight="900" fill="${col}">${it.status==='ok'?'✓':'✗'}</text>`;}
+  });
+  svg.innerHTML=h;
+}
+
+/* ---------- Pantalla de preparación ---------- */
+const HINTS={
+  leer:'Ves notas en el pentagrama y dices su nombre. Después el mástil te enseña dónde está cada una dentro de la zona.',
+  localizar:'Ves la nota en el pentagrama y la tocas en el mástil. Vale cualquier casilla donde esté esa nota.',
+  reves:'Se enciende un punto en el mástil: di qué nota es y aparecerá escrita en el pentagrama.'};
+function buildZoneSelect(){
+  const g={};PRESETS.forEach(z=>(g[z.g]=g[z.g]||[]).push(z));
+  let h='';for(const k in g)h+=`<optgroup label="${k}">`+g[k].map(z=>`<option value="${z.id}">${esc(z.name)}</option>`).join('')+'</optgroup>';
+  if(ZONES.length)h+='<optgroup label="Mis zonas">'+ZONES.map(z=>`<option value="${z.id}">${esc(z.name)}</option>`).join('')+'</optgroup>';
+  $('#selZone').innerHTML=h;if(!zoneById(CFG.zone))CFG.zone='p1';$('#selZone').value=CFG.zone;
+}
+function refreshSetup(){
+  $$('#segMode button').forEach(b=>b.classList.toggle('on',b.dataset.v===CFG.mode));
+  $('#modeHint').textContent=HINTS[CFG.mode];
+  $('#chipsStr').innerHTML=ALL.map(s=>`<button class="chip ${CFG.strings[s]?'on':''}" data-s="${s}">${SNAME[s]}</button>`).join('');
+  $('#selAcc').value=CFG.acc;$('#selEnd').value=CFG.end;$('#gVal').textContent=CFG.group;
+  $('#chkStrict').checked=CFG.strict;$('#rowStrict').classList.toggle('hidden',CFG.mode!=='localizar');
+  const cells=activeCells(),[f0,f1]=windowOf(cells,false);
+  renderBoard($('#boardPrev'),{f0,f1,zone:cells,hl:true});
+}
+$('#segMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;CFG.mode=b.dataset.v;saveCfg();refreshSetup();});
+$('#selZone').addEventListener('change',e=>{CFG.zone=e.target.value;saveCfg();refreshSetup();});
+$('#chipsStr').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const s=+b.dataset.s;
+  CFG.strings[s]=CFG.strings[s]?0:1;if(!CFG.strings.some(Boolean)){CFG.strings[s]=1;toast('Deja al menos una cuerda');}saveCfg();refreshSetup();});
+$('#selAcc').addEventListener('change',e=>{CFG.acc=e.target.value;saveCfg();});
+$('#selEnd').addEventListener('change',e=>{CFG.end=e.target.value;saveCfg();});
+$('#gMinus').addEventListener('click',()=>{CFG.group=Math.max(1,CFG.group-1);saveCfg();refreshSetup();});
+$('#gPlus').addEventListener('click',()=>{CFG.group=Math.min(8,CFG.group+1);saveCfg();refreshSetup();});
+$('#chkStrict').addEventListener('change',e=>{CFG.strict=e.target.checked;saveCfg();});
+$('#btnZoneEdit').addEventListener('click',()=>{const z=curZone();
+  if(ZONES.some(x=>x.id===z.id))openEditor(z.id);else openEditor(null,z.cells,'Mi '+z.name.replace(/\s*[·(].*$/,'').toLowerCase());});
+$('#btnStart').addEventListener('click',startSession);
+$('#btnAgain').addEventListener('click',startSession);
+$('#btnSetup').addEventListener('click',showSetup);
+function showSetup(){$('#setup').classList.remove('hidden');$('#session').classList.add('hidden');$('#summary').classList.add('hidden');refreshSetup();}
+
+/* ---------- Sesión ---------- */
+const NAMES=['Do','Re','Mi','Fa','Sol','La','Si'];
+$('#noteBtns').innerHTML=NAMES.map(n=>`<button class="nb" data-n="${n}">${n}</button>`).join('');
+$('#noteBtns').addEventListener('click',e=>{const b=e.target.closest('.nb');if(b)answerName(b.dataset.n,b);});
+$('#accRow').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!S)return;S.accSel=+b.dataset.a;paintAcc();});
+function paintAcc(){$$('#accRow button').forEach(b=>b.classList.toggle('on',+b.dataset.a===S.accSel));}
+$('#btnStop').addEventListener('click',()=>endSession());
+$('#pillHl').addEventListener('click',()=>{CFG.hl=!CFG.hl;saveCfg();render();});
+$('#pillFull').addEventListener('click',()=>{CFG.full=!CFG.full;saveCfg();render();});
+
+function limit(){const e=CFG.end;if(e==='inf')return{t:'inf'};return e[0]==='n'?{t:'n',v:+e.slice(1)}:{t:'t',v:+e.slice(1)*60000};}
+async function startSession(){
+  ac();
+  const cells=activeCells(),np=notePool(cells),cp=cellPool(cells);
+  if((CFG.mode==='reves'?cp.length:np.length)===0){toast('Esta zona no tiene notas con esa configuración de alteraciones');return;}
+  S={mode:CFG.mode,cells,np,cp,items:[],idx:0,done:0,ok:0,err:0,ms:0,t0:Date.now(),tItem:Date.now(),lim:limit(),lock:false,
+     marks:[],last:null,fails:{},accSel:0,zoneName:curZone().name,sid:null};
+  try{S.sid=await putRec('sessions',{date:S.t0,mode:S.mode,zone:S.zoneName,acc:CFG.acc,total:0,ok:0,err:0,dur:0});}catch(e){}
+  $('#setup').classList.add('hidden');$('#summary').classList.add('hidden');$('#session').classList.remove('hidden');
+  $('#accRow').classList.toggle('hidden',CFG.acc==='none');
+  setFb(S.mode==='localizar'?'Toca en el mástil la nota señalada':S.mode==='reves'?'¿Qué nota marca el punto azul?':'¿Qué nota es la señalada?','');
+  newGroup();clearInterval(timer);timer=setInterval(tick,250);tick();
+}
+function remaining(){return S.lim.t==='n'?S.lim.v-S.done:Infinity;}
+function pick(){
+  let it,tries=0;const many=(S.mode==='reves'?S.cp.length:S.np.length)>1;
+  do{if(S.mode==='reves'){const[s,f]=pc(S.cp[rand(S.cp.length)]),sp=allowed(midiAt(s,f));it={note:sp[rand(sp.length)],cell:[s,f],alts:sp};}
+     else{const n=S.np[rand(S.np.length)];it={note:n,cell:null,alts:[n]};}tries++;}
+  while(many&&tries<15&&(S.mode==='reves'?(S.last===ck(...it.cell)):(S.last===it.note.midi)));
+  S.last=S.mode==='reves'?ck(...it.cell):it.note.midi;it.status='pending';return it;
+}
+function newGroup(){
+  const n=Math.min(CFG.group,remaining());S.items=[];for(let i=0;i<n;i++)S.items.push(pick());
+  S.idx=0;S.tItem=Date.now();if(S.mode==='reves')S.marks=[];render();
+}
+function isOver(){return(S.lim.t==='n'&&S.done>=S.lim.v)||(S.lim.t==='t'&&Date.now()-S.t0>=S.lim.v);}
+function tick(){if(!S)return;const el=Date.now()-S.t0;
+  $('#sClock').textContent=S.lim.t==='t'?'⏱ '+fmtTime(S.lim.v-el):fmtTime(el);
+  if(S.lim.t==='t'&&el>=S.lim.v&&!S.lock)endSession();}
+function updateBar(){$('#sOk').textContent=S.ok;$('#sErr').textContent=S.err;
+  $('#sProg').textContent=S.lim.t==='n'?`${S.done} / ${S.lim.v}`:`${S.done} notas`;}
+function setFb(t,c){const e=$('#fb');e.textContent=t;e.className='fb '+(c||'');}
+function render(){if(!S)return;renderStaff();drawSessionBoard();updateBar();
+  $('#answerCard').classList.toggle('hidden',S.mode==='localizar');
+  $('#pillHl').classList.toggle('on',CFG.hl);$('#pillFull').classList.toggle('on',CFG.full);}
+function drawSessionBoard(){
+  const show=S.mode!=='leer'||CFG.boardRead;$('#boardCard').classList.toggle('hidden',!show);if(!show)return;
+  const[f0,f1]=windowOf(S.cells,CFG.full||(S.mode==='localizar'&&!CFG.strict));
+  const marks=[...S.marks];
+  if(S.mode==='reves'&&!S.lock){const it=S.items[S.idx];if(it&&it.status==='pending')marks.push({s:it.cell[0],f:it.cell[1],cls:'target',label:''});}
+  renderBoard($('#board'),{f0,f1,zone:S.cells,hl:CFG.hl,marks,click:S.mode==='localizar'?answerCell:null});
+  $('#boardTitle').textContent=S.mode==='localizar'?'Toca la nota':S.mode==='reves'?'Punto azul':'Dónde está';
+}
+function flash(btn,ok){if(!btn)return;btn.classList.add(ok?'ok':'err');setTimeout(()=>btn.classList.remove('ok','err'),280);}
+
+function answerName(name,btn){
+  if(!S||S.lock||S.mode==='localizar')return;const it=S.items[S.idx];if(!it||it.status!=='pending')return;
+  const acc=CFG.acc==='none'?0:S.accSel,match=it.alts.find(n=>LET[n.step%7]===name&&n.acc===acc),ok=!!match;
+  if(match)it.note=match;
+  const given=name+accSym(acc);flash(btn,ok);pluck(it.note.midi);
+  if(S.mode==='reves'){
+    const[s,f]=it.cell;
+    finish(it,ok,given,[[s,f]],[{s,f,cls:ok?'ok':'err',label:CFG.names?lab(it.note):''}],[[s,f]]);
+    const alt=it.alts.length>1?` (también ${lab(it.alts.find(n=>n!==it.note))})`:'';
+    setFb(ok?`✓ ${labO(it.note)}${alt} · ${SNAME[s]} cuerda, ${fretTxt(f)}`:`✗ Era ${labO(it.note)}${alt}, no ${given}`,ok?'ok':'err');
+  }else{
+    const pos=positionsIn(it.note.midi,S.cells);
+    finish(it,ok,given,[],null,pos);
+    setFb(ok?`✓ ${labO(it.note)} · en el mástil: ${posText(pos)}`:`✗ Era ${labO(it.note)} (pulsaste ${given}) · está en: ${posText(pos)}`,ok?'ok':'err');
+  }
+  S.accSel=0;paintAcc();
+}
+function answerCell(s,f){
+  if(!S||S.lock)return;const it=S.items[S.idx];if(!it||it.status!=='pending')return;
+  const m=midiAt(s,f);pluck(m);const inZone=S.cells.has(ck(s,f));
+  if(m===it.note.midi){
+    if(CFG.strict&&!inZone){setFb('Esa es la nota, pero búscala dentro de la zona marcada','warn');return;}
+    const others=positionsIn(m,CFG.strict?S.cells:ALLCELLS).filter(([a,b])=>a!==s||b!==f);
+    finish(it,true,'',[[s,f]],[{s,f,cls:'ok',label:CFG.names?lab(it.note):''}],others);
+    setFb(`✓ ${labO(it.note)} en ${SNAME[s]} cuerda, ${fretTxt(f)}${others.length?' · también: '+posText(others):''}`,'ok');
+  }else{
+    const sp=spell(m),cl=CFG.acc==='flat'?sp[sp.length-1]:sp[0];
+    const pos=positionsIn(it.note.midi,CFG.strict?S.cells:ALLCELLS);
+    finish(it,false,labO(cl),positionsIn(it.note.midi,S.cells),[{s,f,cls:'err',label:CFG.names?lab(cl):''}],pos);
+    setFb(`✗ Pulsaste ${labO(cl)} · ${labO(it.note)} está en: ${posText(pos)}`,'err');
+  }
+}
+function finish(it,ok,given,credit,extra,hintPos){
+  const now=Date.now(),ms=now-S.tItem;
+  it.status=ok?'ok':'err';it.given=given;S.done++;S.ms+=ms;
+  if(ok)S.ok++;else{S.err++;const k=nkey(it.note);S.fails[k]=(S.fails[k]||0)+1;}
+  S.marks=(hintPos||[]).map(([s,f])=>({s,f,cls:'hint',label:CFG.names?lab(it.note):''}));
+  if(extra)S.marks=S.marks.filter(m=>!extra.some(e=>e.s===m.s&&e.f===m.f)).concat(extra);
+  if(S.sid!=null)putRec('answers',{sid:S.sid,t:now,mode:S.mode,step:it.note.step,acc:it.note.acc,midi:it.note.midi,ok,ms,cells:credit}).catch(()=>{});
+  S.idx++;
+  const groupDone=S.idx>=S.items.length,over=isOver();
+  const delay=S.mode==='reves'?(ok?750:1700):(groupDone?(ok?650:1300):0);
+  if(delay){S.lock=true;render();
+    setTimeout(()=>{if(!S)return;S.lock=false;
+      if(over){endSession();return;}
+      if(groupDone)newGroup();else{S.marks=[];S.tItem=Date.now();render();}},delay);}
+  else{S.tItem=Date.now();render();if(over)endSession();}
+}
+async function endSession(){
+  if(!S)return;clearInterval(timer);const s=S;S=null;
+  const dur=Date.now()-s.t0;
+  if(s.done===0){if(s.sid!=null)delRec('sessions',s.sid).catch(()=>{});showSetup();return;}
+  try{await putRec('sessions',{id:s.sid,date:s.t0,mode:s.mode,zone:s.zoneName,acc:CFG.acc,total:s.done,ok:s.ok,err:s.err,dur,avg:s.ms/s.done});bumpNew();}catch(e){}
+  const pct=Math.round(s.ok*100/s.done);
+  $('#sumPct').textContent=pct+'%';$('#sumPct').style.color=pct>=85?'var(--ok)':pct>=60?'#d97706':'var(--err)';
+  $('#sumTxt').textContent=`${s.ok} de ${s.done} · ${fmtTime(dur)} · ${(s.ms/s.done/1000).toFixed(1).replace('.',',')} s por nota`;
+  const f=Object.entries(s.fails).sort((a,b)=>b[1]-a[1]);
+  $('#sumFails').innerHTML=f.length?'<div class="hint" style="margin-bottom:4px">Para repasar:</div>'+f.map(([k,n])=>`<span class="tag">${labO(keyNote(k))}${n>1?' ×'+n:''}</span>`).join(''):'<p class="hint">¡Sin fallos! 🎉</p>';
+  $('#session').classList.add('hidden');$('#summary').classList.remove('hidden');
+}
+document.addEventListener('keydown',e=>{
+  if(!S||e.target.matches('input,textarea,select'))return;const k=e.key.toLowerCase();
+  const map={'1':'Do','2':'Re','3':'Mi','4':'Fa','5':'Sol','6':'La','7':'Si',c:'Do',d:'Re',e:'Mi',f:'Fa',g:'Sol',a:'La',b:'Si'};
+  if(k==='-'){S.accSel=-1;paintAcc();}else if(k==='+'||k==='#'){S.accSel=1;paintAcc();}else if(k==='0'){S.accSel=0;paintAcc();}
+  else if(map[k]){answerName(map[k],$(`.nb[data-n="${map[k]}"]`));e.preventDefault();}
+});
+
+/* ---------- Progreso ---------- */
+async function renderProgress(){
+  const[sess,ans]=await Promise.all([getAll('sessions'),getAll('answers')]);
+  const done=sess.filter(s=>s.total>0),tot=ans.length,ok=ans.filter(a=>a.ok).length;
+  $('#kpis').innerHTML=`<div><b>${tot}</b><span>notas</span></div><div><b>${tot?Math.round(ok*100/tot)+'%':'–'}</b><span>aciertos</span></div><div><b>${done.length}</b><span>sesiones</span></div>`;
+  const heat={};let maxF=12;
+  ans.forEach(a=>(a.cells||[]).forEach(([s,f])=>{const k=ck(s,f);(heat[k]=heat[k]||{ok:0,n:0}).n++;if(a.ok)heat[k].ok++;if(f>maxF)maxF=f;}));
+  renderBoard($('#heat'),{f0:0,f1:maxF,heat,click:(s,f)=>{const st=heat[ck(s,f)],n=spell(midiAt(s,f)).map(labO).join(' / ');
+    $('#heatInfo').textContent=`${SNAME[s]} cuerda, ${fretTxt(f)} (${n}): `+(st?`${st.ok} de ${st.n} aciertos (${Math.round(st.ok*100/st.n)}%)`:'sin datos todavía');}});
+  $('#heatInfo').textContent='';
+  const by={};ans.forEach(a=>{const k=a.step+':'+a.acc;(by[k]=by[k]||{ok:0,n:0,ms:0}).n++;if(a.ok)by[k].ok++;by[k].ms+=a.ms||0;});
+  const worst=Object.entries(by).filter(([,v])=>v.n>=3&&v.ok<v.n).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n||b[1].n-a[1].n).slice(0,8);
+  $('#worst').innerHTML=worst.length?worst.map(([k,v])=>{const p=Math.round(v.ok*100/v.n);
+    return`<div class="it"><b>${labO(keyNote(k))}</b> <span class="sub">· ${v.ok}/${v.n} aciertos · ${(v.ms/v.n/1000).toFixed(1).replace('.',',')} s de media</span><div class="bar"><i style="width:${p}%;background:hsl(${p*1.2},70%,45%)"></i></div></div>`;}).join(''):'<p class="hint">Aparecerán cuando hayas practicado cada nota al menos 3 veces.</p>';
+  const MN={leer:'📖 Leer',localizar:'🎯 Localizar',reves:'🔄 Al revés'};
+  $('#sessList').innerHTML=done.length?done.slice(-25).reverse().map(s=>`<div class="it"><b>${MN[s.mode]||s.mode}</b> · ${Math.round(s.ok*100/s.total)}% (${s.ok}/${s.total})<div class="sub">${fmtDate(s.date)} · ${esc(s.zone)} · ${fmtTime(s.dur)}</div></div>`).join(''):'<p class="hint">Todavía no hay sesiones.</p>';
+}
+
+/* ---------- Ajustes ---------- */
+function renderSettings(){
+  $$('[data-cfg]').forEach(i=>i.checked=!!CFG[i.dataset.cfg]);
+  $('#bkDays').value=CFG.bkDays;$('#bkNew').value=CFG.bkNew;
+  $('#bkInfo').textContent=META.lastBackup?`Última copia: ${fmtDate(META.lastBackup)} · datos nuevos desde entonces: ${META.newSince||0}`:'Aún no has hecho ninguna copia.';
+  $('#zonesList').innerHTML=ZONES.length?ZONES.map(z=>`<div class="it row between"><span><b>${esc(z.name)}</b> <span class="sub">· ${z.cells.length} casillas</span></span><button class="btn" data-ez="${z.id}">✏️ Editar</button></div>`).join(''):'<p class="hint">Aún no tienes zonas propias. Créalas aquí o con ✏️ junto al selector de zona.</p>';
+  $('#aboutTxt').textContent=`Solfeo · Guitarra v${VER}. Tus datos se guardan solo en este navegador (base IndexedDB «solfeoDB»), sin tocar los de tus otras apps.`;
+}
+$$('[data-cfg]').forEach(i=>i.addEventListener('change',()=>{CFG[i.dataset.cfg]=i.checked;saveCfg();}));
+$('#bkDays').addEventListener('change',e=>{CFG.bkDays=Math.max(1,+e.target.value||30);saveCfg();});
+$('#bkNew').addEventListener('change',e=>{CFG.bkNew=Math.max(0,+e.target.value||0);saveCfg();});
+$('#zonesList').addEventListener('click',e=>{const b=e.target.closest('[data-ez]');if(b)openEditor(b.dataset.ez);});
+$('#btnNewZone').addEventListener('click',()=>openEditor(null,[],'Mi zona '+(ZONES.length+1)));
+$('#btnIdeas').addEventListener('click',()=>go('ideas'));
+
+/* ---------- Editor de zonas ---------- */
+let ED=null;
+function openEditor(id,cells,name){
+  const z=id?ZONES.find(x=>x.id===id):null;
+  ED={id,cells:new Set(z?z.cells:cells||[]),from:$('#v-ajustes').classList.contains('hidden')?'practica':'ajustes'};
+  $('#zName').value=z?z.name:(name||'Mi zona');$('#zRemove').classList.toggle('hidden',!z);
+  const so=ALL.map(s=>`<option value="${s}">${SNAME[s]}</option>`).join(''),fo=[...Array(MAXF+1).keys()].map(f=>`<option value="${f}">${f}</option>`).join('');
+  $('#zS1').innerHTML=so;$('#zS2').innerHTML=so;$('#zS2').value=5;$('#zF1').innerHTML=fo;$('#zF2').innerHTML=fo;$('#zF2').value=4;
+  go('zona');drawEditor();
+}
+function drawEditor(){renderBoard($('#zBoard'),{f0:0,f1:MAXF,zone:ED.cells,hl:true,edit:true,
+  click:(s,f)=>{const k=ck(s,f);ED.cells.has(k)?ED.cells.delete(k):ED.cells.add(k);drawEditor();}});}
+function edRange(add){const s1=+$('#zS1').value,s2=+$('#zS2').value,f1=+$('#zF1').value,f2=+$('#zF2').value;
+  for(let s=Math.min(s1,s2);s<=Math.max(s1,s2);s++)for(let f=Math.min(f1,f2);f<=Math.max(f1,f2);f++)add?ED.cells.add(ck(s,f)):ED.cells.delete(ck(s,f));drawEditor();}
+$('#zAdd').addEventListener('click',()=>edRange(true));
+$('#zDel').addEventListener('click',()=>edRange(false));
+$('#zClear').addEventListener('click',()=>{ED.cells.clear();drawEditor();});
+$('#zBack').addEventListener('click',()=>go(ED&&ED.from==='ajustes'?'ajustes':'practica'));
+$('#zSave').addEventListener('click',async()=>{
+  const name=$('#zName').value.trim()||'Mi zona';if(!ED.cells.size){toast('Marca al menos una casilla');return;}
+  const cells=[...ED.cells].sort((a,b)=>{const[x,y]=pc(a),[u,v]=pc(b);return y-v||x-u;});
+  if(ED.id){const z=ZONES.find(x=>x.id===ED.id);z.name=name;z.cells=cells;}
+  else{ED.id='u'+Date.now();ZONES.push({id:ED.id,name,cells});}
+  await kvSet('zones',ZONES);bumpNew();CFG.zone=ED.id;saveCfg();buildZoneSelect();toast('Zona guardada');
+  showSetup();go('practica');
+});
+$('#zRemove').addEventListener('click',async()=>{
+  if(!ED.id||!confirm('¿Eliminar esta zona? Tus resultados no se borran.'))return;
+  ZONES=ZONES.filter(z=>z.id!==ED.id);await kvSet('zones',ZONES);bumpNew();
+  if(CFG.zone===ED.id){CFG.zone='p1';saveCfg();}buildZoneSelect();toast('Zona eliminada');go('ajustes');
+});
+
+/* ---------- Ideas de mejora ---------- */
+async function renderIdeas(){
+  const ideas=(await getAll('ideas')).sort((a,b)=>(a.done-b.done)||b.date-a.date);
+  $('#ideasList').innerHTML=ideas.length?ideas.map(i=>`<div class="idea ${i.done?'done':''}" data-id="${i.id}">
+    <label class="chk" style="padding:0"><input type="checkbox" data-act="done" ${i.done?'checked':''}> <span class="hint" style="margin:0">${i.done?'Implementada':'Pendiente'} · ${fmtDate(i.date)}</span></label>
+    <div class="txt">${esc(i.text)}</div>
+    <div class="row"><button class="btn" data-act="edit">✏️ Editar</button><button class="btn danger" data-act="del">🗑 Borrar</button></div></div>`).join(''):'<p class="hint">Aún no hay ideas.</p>';
+}
+$('#btnAddIdea').addEventListener('click',async()=>{const t=$('#ideaTxt').value.trim();if(!t)return;
+  await putRec('ideas',{text:t,done:false,date:Date.now()});bumpNew();$('#ideaTxt').value='';renderIdeas();});
+$('#ideasList').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-act]');if(!b)return;const box=b.closest('.idea'),id=+box.dataset.id;
+  const all=await getAll('ideas'),idea=all.find(x=>x.id===id);if(!idea)return;
+  if(b.dataset.act==='done'){idea.done=b.checked;await putRec('ideas',idea);bumpNew();renderIdeas();}
+  else if(b.dataset.act==='del'){if(confirm('¿Borrar esta idea?')){await delRec('ideas',id);bumpNew();renderIdeas();}}
+  else if(b.dataset.act==='edit'){const txt=box.querySelector('.txt');
+    txt.innerHTML=`<textarea rows="4">${esc(idea.text)}</textarea><button class="btn pri" data-act="save" style="margin-top:6px">Guardar</button>`;}
+  else if(b.dataset.act==='save'){const v=box.querySelector('textarea').value.trim();if(v){idea.text=v;await putRec('ideas',idea);bumpNew();}renderIdeas();}
+});
+
+/* ---------- Copias de seguridad ---------- */
+async function snapshot(){return{app:'solfeo',ver:VER,date:new Date().toISOString(),config:CFG,zones:ZONES,
+  sessions:await getAll('sessions'),answers:await getAll('answers'),ideas:await getAll('ideas')};}
+async function exportData(){
+  const data=await snapshot(),blob=new Blob([JSON.stringify(data)],{type:'application/json'});
+  const d=new Date(),name=`solfeo-copia-${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}.json`;
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500);
+  META.lastBackup=Date.now();META.newSince=0;saveMeta();$('#bkBanner').classList.add('hidden');
+  if(!$('#v-ajustes').classList.contains('hidden'))renderSettings();toast('Copia descargada: '+name);
+}
+$('#btnExport').addEventListener('click',exportData);
+$('#btnImport').addEventListener('click',()=>$('#fileImport').click());
+$('#fileImport').addEventListener('change',async e=>{
+  const file=e.target.files[0];e.target.value='';if(!file)return;
+  let data;try{data=JSON.parse(await file.text());}catch(x){toast('El archivo no es una copia válida');return;}
+  if(!data||data.app!=='solfeo'||!Array.isArray(data.sessions)||!Array.isArray(data.answers)){toast('Ese archivo no es una copia de Solfeo');return;}
+  if(!confirm(`Copia del ${fmtDate(data.date)} con ${data.answers.length} respuestas y ${(data.ideas||[]).length} ideas.\n\nSe sustituirán los datos actuales (antes se guarda una copia de rescate interna). ¿Continuar?`))return;
+  try{await kvSet('rescate',await snapshot());
+    await new Promise((res,rej)=>{const t=db.transaction(['kv','sessions','answers','ideas'],'readwrite');
+      ['sessions','answers','ideas'].forEach(n=>{const s=t.objectStore(n);s.clear();(data[n]||[]).forEach(o=>s.put(o));});
+      const kv=t.objectStore('kv');kv.put(Object.assign({},DEF,data.config||{}),'config');kv.put(Array.isArray(data.zones)?data.zones:[],'zones');
+      kv.put({lastBackup:Date.now(),newSince:0},'meta');t.oncomplete=res;t.onerror=()=>rej(t.error);});
+    await loadState();buildZoneSelect();refreshSetup();renderSettings();toast('Copia restaurada');
+  }catch(x){toast('No se pudo restaurar: '+x.message);}
+});
+async function checkBackup(){
+  const[ss,ii]=await Promise.all([getAll('sessions'),getAll('ideas')]);
+  if(!ss.some(s=>s.total>0)&&!ii.length)return;
+  const days=META.lastBackup?(Date.now()-META.lastBackup)/864e5:Infinity;
+  const byNew=CFG.bkNew>0&&(META.newSince||0)>=CFG.bkNew;
+  if(!(byNew||days>=CFG.bkDays))return;
+  const b=$('#bkBanner');
+  b.innerHTML=`💾 ${META.lastBackup?`Tu última copia es de hace ${Math.floor(days)} días`:'Aún no has hecho ninguna copia'}${META.newSince?` y hay ${META.newSince} datos nuevos`:''}.
+    <div class="row"><button class="btn pri" id="bkNow">Hacer copia ahora</button><button class="btn" id="bkLater">Más tarde</button></div>`;
+  b.classList.remove('hidden');
+  $('#bkNow').onclick=exportData;$('#bkLater').onclick=()=>b.classList.add('hidden');
+}
+
+/* ---------- Arranque ---------- */
+async function loadState(){
+  const c=await kvGet('config');CFG=Object.assign({},DEF,c||{});
+  if(!Array.isArray(CFG.strings)||CFG.strings.length!==6)CFG.strings=[1,1,1,1,1,1];
+  META=Object.assign({lastBackup:null,newSince:0},await kvGet('meta')||{});
+  ZONES=(await kvGet('zones'))||[];
+}
+(async function init(){
+  $('#verTxt').textContent='v'+VER;
+  try{await openDB();await loadState();}catch(e){toast('No se pudo abrir la base de datos local');}
+  buildZoneSelect();refreshSetup();
+  if(db)checkBackup().catch(()=>{});
+  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+  if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body>
+</html>
