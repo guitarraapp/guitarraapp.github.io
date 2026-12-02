@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#2a1510"/><g transform="translate(256 256) scale(0.92) translate(-256 -256)">
+<circle cx="256" cy="256" r="232" fill="#3a2019" stroke="#d9ac58" stroke-width="6"/>
+<circle cx="256" cy="256" r="196" fill="none" stroke="#d9ac58" stroke-width="26" stroke-dasharray="11 11"/>
+<circle cx="256" cy="256" r="166" fill="none" stroke="#e07a4f" stroke-width="12" stroke-dasharray="24 14"/>
+<circle cx="256" cy="256" r="214" fill="none" stroke="#f0cf8a" stroke-width="4" opacity=".7"/>
+<circle cx="256" cy="256" r="150" fill="none" stroke="#f0cf8a" stroke-width="4" opacity=".8"/>
+<circle cx="256" cy="256" r="136" fill="#120806"/>
+<g stroke="#efe3cc" stroke-linecap="round">
+<line x1="196" y1="40" x2="196" y2="472" stroke-width="4"/><line x1="220" y1="40" x2="220" y2="472" stroke-width="5"/>
+<line x1="244" y1="40" x2="244" y2="472" stroke-width="6"/><line x1="268" y1="40" x2="268" y2="472" stroke-width="7"/>
+<line x1="292" y1="40" x2="292" y2="472" stroke-width="8.5"/><line x1="316" y1="40" x2="316" y2="472" stroke-width="10"/></g></g></svg>
