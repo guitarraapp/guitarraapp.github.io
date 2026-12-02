@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f0f0b">
-<meta name="description" content="Metrónomo, afinador, ritmos, teoría, bucles y partituras: todas tus herramientas de guitarra en un solo sitio.">
+<meta name="description" content="Metrónomo, afinador, ritmos, teoría, solfeo, bucles y partituras: todas tus herramientas de guitarra en un solo sitio.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'">
 <title>Guitarra</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -216,7 +216,7 @@ label.ln{display:flex;align-items:center;gap:10px;justify-content:space-between;
 
 <script>
 'use strict';
-const VER='3.0.0';
+const VER='3.1.0';
 const APP='guitarra-home';
 
 /* ============================================================
@@ -229,6 +229,7 @@ const IC={
  ritmo:'<path d="M7 17V5l10-2v12"/><circle cx="5" cy="17" r="2.2" fill="currentColor"/><circle cx="15" cy="15" r="2.2" fill="currentColor"/><path d="M7 9l10-2"/>',
  teoria:'<path d="M4 6c2-1.5 5-1.5 8 0v14c-3-1.5-6-1.5-8 0V6Z"/><path d="M12 6c3-1.5 6-1.5 8 0v14c-2-1.5-5-1.5-8 0"/>',
  loop:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',
+ solfeo:'<path d="M3 7h18M3 11h18M3 15h18" opacity=".45"/><ellipse cx="9.5" cy="15" rx="2.8" ry="2" fill="currentColor" transform="rotate(-20 9.5 15)"/><path d="M12.1 14.2V4.5"/>',
  score:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 11h7M9 14h7M9 17h7"/><circle cx="10.5" cy="17" r="1.1" fill="currentColor"/>'
 };
 const GROUPS=[
@@ -238,6 +239,7 @@ const GROUPS=[
   {id:'ritmos',href:'../ritmos/',n:'Ritmos',d:'Lee y toca ritmos al azar con las figuras que elijas.',c:'#e07a4f',i:'ritmo'}]},
  {t:'Aprender',apps:[
   {id:'teoria',href:'../teoria/',n:'Teoría',d:'Escalas, acordes, CAGED y tu itinerario de estudio.',c:'#e8c37a',i:'teoria'},
+  {id:'solfeo',href:'../solfeo/',n:'Solfeo',d:'Lee notas en clave de Sol y encuéntralas en el mástil.',c:'#b7a3e3',i:'solfeo'},
   {id:'loop',href:'../loop/',n:'Bucles',d:'Repite un trozo de vídeo, compás a compás.',c:'#86b6cc',i:'loop'}]},
  {t:'Repertorio',apps:[
   {id:'partituras',href:'../editorpartituras/',n:'Partituras',d:'Edita, anota y practica tus piezas con acompañamiento.',c:'#e3a385',i:'score'}]}
