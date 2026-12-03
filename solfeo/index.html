@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1e3a8a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' data: blob: https://script.google.com https://*.googleusercontent.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Solfeo · Guitarra</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -118,6 +118,13 @@ details.help summary{font-weight:700;cursor:pointer;padding:4px 0}
 details.help p,details.help li{font-size:.88rem;line-height:1.45}
 .back{border:none;background:none;color:var(--pri);font-weight:800;font-size:.95rem;padding:4px 0 10px}
 #segDir{display:grid;grid-template-columns:1fr 1fr}
+.ovl{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:40;display:flex;align-items:center;justify-content:center;padding:14px}
+.dlg{width:100%;max-width:460px;max-height:90vh;overflow:auto;margin:0}
+.dlg input{margin-top:4px}
+.pbar{height:5px;border-radius:9px;background:var(--line);overflow:hidden;margin:2px 0 5px}
+.pbar i{display:block;height:100%;width:100%;background:var(--pri)}
+#btnMic.on{background:#fee2e2;border-color:var(--err)!important}
+.mict{font-size:.78rem;color:var(--muted);font-weight:700;min-width:44px;text-align:center}
 .scbar{display:flex;gap:6px;align-items:center;margin-top:6px;flex-wrap:wrap}
 </style>
 </head>
@@ -130,21 +137,19 @@ details.help p,details.help li{font-size:.88rem;line-height:1.45}
   <div id="bkBanner" class="banner hidden"></div>
 
   <div id="setup">
+    <div class="seg" id="segTab" style="margin-bottom:10px"><button data-v="lv">🧭 Itinerario</button><button data-v="free">🎛 Práctica libre</button></div>
     <!-- Itinerario -->
     <div class="card" id="lvCard">
       <div class="row between"><h3 style="margin:0">🧭 Itinerario</h3><span class="hint" style="margin:0" id="lvCount"></span></div>
       <div class="prog"><i id="lvBar"></i></div>
       <div class="lvcur" id="lvCur"></div>
       <p class="hint" style="margin-top:0">Se supera con un 90 % de aciertos en 20 notas.</p>
-      <div class="row" style="margin-top:8px">
-        <button class="big green" id="btnLevel" style="padding:11px">▶ Practicar este nivel</button>
-        <button class="icon" id="btnLvList" title="Ver todos los niveles">☰</button>
-      </div>
+      <button class="btn" id="btnLvList" style="margin-top:8px">☰ Ver todos los niveles</button>
       <div id="lvList" class="hidden"></div>
     </div>
 
     <!-- Práctica libre -->
-    <div class="card">
+    <div class="card" id="freeCard">
       <h3>🎛 Práctica libre</h3>
       <div class="seg" id="segMode">
         <button data-v="leer">📖 Leer</button>
@@ -178,6 +183,14 @@ details.help p,details.help li{font-size:.88rem;line-height:1.45}
               <option value="n30">30 notas</option><option value="n50">50 notas</option>
               <option value="t2">2 minutos</option><option value="t5">5 minutos</option>
               <option value="t10">10 minutos</option><option value="inf">Sin límite</option>
+            </select>
+          </label>
+          <label>Tiempo por nota
+            <select id="selPulse">
+              <option value="0">Libre (sin prisa)</option><option value="30">Con pulso · 30 por minuto</option>
+              <option value="40">Con pulso · 40 por minuto</option><option value="50">Con pulso · 50 por minuto</option>
+              <option value="60">Con pulso · 60 por minuto</option><option value="80">Con pulso · 80 por minuto</option>
+              <option value="100">Con pulso · 100 por minuto</option>
             </select>
           </label>
           <label>Notas por grupo
@@ -214,11 +227,14 @@ details.help p,details.help li{font-size:.88rem;line-height:1.45}
       <span class="ok">✓ <span id="sOk">0</span></span>
       <span class="err">✗ <span id="sErr">0</span></span>
       <span id="sProg" class="grow"></span>
+      <button class="stop hidden" id="btnMic" style="color:var(--ink);border-color:var(--border)" title="Responder tocando la guitarra">🎤</button>
+      <span class="mict hidden" id="micTxt"></span>
       <span id="sClock">0:00</span>
       <button class="stop" id="btnStop">■ Terminar</button>
     </div>
     <div class="card">
       <svg id="staff" viewBox="0 0 600 160"></svg>
+      <div class="pbar hidden" id="pbarW"><i id="pbar"></i></div>
       <div class="fb" id="fb"></div>
     </div>
     <div class="card" id="answerCard">
@@ -293,16 +309,25 @@ details.help p,details.help li{font-size:.88rem;line-height:1.45}
     <div class="row" style="margin-top:8px;flex-wrap:wrap">
       <button class="btn pri" id="btnExport">⬇ Exportar copia</button>
       <button class="btn" id="btnImport">⬆ Restaurar copia</button>
-      <input type="file" id="fileImport" accept=".json,application/json" class="hidden">
+      <input type="file" id="fileImport" accept=".json,.sfc,application/json,application/octet-stream" class="hidden">
     </div>
     <div class="grid2">
       <label>Avisar si pasan (días)<input type="number" min="1" max="365" id="bkDays"></label>
       <label>…o hay datos nuevos (nº)<input type="number" min="0" max="999" id="bkNew"></label>
     </div>
-    <p class="hint">Copias a Drive: pendiente del puente (manual, tú decides cuándo subir o traer).</p>
+    <p class="hint">«Restaurar copia» acepta copias normales (.json) y cifradas de Drive (.sfc).</p>
+  </div>
+  <div class="card">
+    <h3>☁️ Copia en Drive (cifrada)</h3>
+    <div id="drvBox"></div>
   </div>
   <div class="card">
     <button class="btn" id="btnIdeas" style="width:100%">💡 Ideas de mejora</button>
+  </div>
+  <div class="card">
+    <h3>🎸 Otras apps de guitarra</h3>
+    <p class="hint">Para el ritmo, practica en Ritmos y vuelve aquí con «Tiempo por nota: con pulso».</p>
+    <div class="row" style="margin-top:8px;flex-wrap:wrap"><a class="btn" href="../ritmos/">🥁 Ritmos</a><a class="btn" href="../home/">🏠 Mi guitarra</a></div>
   </div>
   <div class="card">
     <details class="help"><summary>❓ Ayuda</summary>
@@ -314,10 +339,13 @@ details.help p,details.help li{font-size:.88rem;line-height:1.45}
         <li><b>Al revés:</b> se enciende un punto azul en el mástil; dices qué nota es y aparece escrita en el pentagrama.</li>
         <li><b>Escalas:</b> escalas de una y dos octavas con su digitación. «Ver y escuchar» las recorre sola; «Tocar en el mástil» te pide cada nota en su casilla. Fíjate en el aviso naranja: entre la 3ª y la 2ª cuerda hay solo 4 semitonos (entre las demás hay 5), por eso al cruzar ese par de cuerdas el dibujo se corre un traste.</li>
       </ul>
+      <p><b>🎤 Micrófono.</b> En Leer, Localizar y Escalas (tocar) pulsa 🎤 y responde tocando la nota en la guitarra. Se reconoce la altura del sonido, así que en Localizar vale cualquier cuerda donde suene esa nota. Si suena una octava por encima o por debajo te avisa sin contar fallo. Con el micrófono activo la app no hace sonar las notas (para no oírse a sí misma). Toca nota a nota, dejando que cada una suene claro; si coge ruidos, acércate o aléjate del móvil.</p>
+      <p><b>⏱ Con pulso.</b> En Práctica libre, «Tiempo por nota» marca un clic por nota: si no respondes antes del siguiente, cuenta como fallo y pasa a la siguiente. Obliga a leer y localizar con agilidad, como al tocar una partitura.</p>
       <p><b>Armaduras.</b> Las alteraciones de la armadura no se escriben junto a la nota, pero cuentan: con Sol Mayor, la nota en la línea de Fa es Fa♯ y debes responder ♯ + Fa. Si una nota lleva ♮ delante, anula la armadura. Cada nota va en su propio compás, así que su alteración no afecta a las demás.</p>
       <p><b>Repaso inteligente.</b> Si está activado, las notas (y casillas) que más fallas salen más a menudo.</p>
       <p><b>Zonas.</b> Posición clásica N = el dedo 1 en el traste N, abarca 4 trastes (la I incluye las cuerdas al aire). Las formas CAGED están calculadas para Do Mayor y son aproximadas.</p>
       <p><b>Octavas.</b> El número pequeño (Mi₃, Do₄, Mi₅…) indica la octava escrita: Do₄ es el Do de la línea adicional de debajo del pentagrama. La guitarra suena una octava más grave de lo que se escribe; el sonido de la app ya lo tiene en cuenta.</p>
+      <p><b>Copia en Drive.</b> Usa el mismo puente de Apps Script que tus otras apps (carpeta Apps/Backups/solfeo). Nada se sube solo: «Subir a Drive» guarda la copia de este aparato y «Traer de Drive» sustituye los datos de aquí por la copia que elijas. Si en Drive hay una copia más reciente hecha desde otro aparato, la app te avisa antes de subir. Pon un nombre distinto a cada aparato (por ejemplo «movil» y «pc») para distinguirlas.</p>
       <p><b>Teclado (ordenador):</b> 1–7 o C D E F G A B para Do…Si; «-» bemol, «+» sostenido, «0» natural.</p>
     </details>
   </div>
@@ -366,7 +394,7 @@ details.help p,details.help li{font-size:.88rem;line-height:1.45}
 
 <script>
 'use strict';
-const VER='2.0.0';
+const VER='3.0.0';
 const $=s=>document.querySelector(s);
 const $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -463,7 +491,7 @@ const scNote=([s,f])=>cands(midiAt(s,f),'C','none')[0];
 /* ---------- Estado ---------- */
 const DEF={mode:'leer',zone:'p1',strings:[1,1,1,1,1,1],acc:'none',key:'C',group:4,end:'n20',strict:true,
   boardRead:true,names:true,hl:true,full:false,sound:true,adapt:true,bkDays:30,bkNew:1,
-  scale:'C2a',scDir:'updown',scHow:'ver',scBpm:60,scShow:true};
+  scale:'C2a',scDir:'updown',scHow:'ver',scBpm:60,scShow:true,tab:'lv',pulse:0,mic:false};
 let CFG={...DEF},META={lastBackup:null,newSince:0},ZONES=[],LVP={};
 let S=null,timer=null,lvOpen=false;
 
@@ -488,7 +516,7 @@ function bumpNew(){META.newSince=(META.newSince||0)+1;saveMeta();}
 
 /* ---------- Utilidades UI ---------- */
 let toastT=null;
-function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('show'),2300);}
+function toast(t,ms){const e=$('#toast');clearTimeout(toastT);if(!t){e.classList.remove('show');return;}e.textContent=t;e.classList.add('show');toastT=setTimeout(()=>e.classList.remove('show'),ms||2300);}
 function go(v){
   $$('.view').forEach(x=>x.classList.add('hidden'));$('#v-'+v).classList.remove('hidden');
   $$('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.go===v||(v==='ideas'&&b.dataset.go==='ajustes')));
@@ -515,7 +543,7 @@ function loadSound(){
   return SND.loading;
 }
 function pluck(writtenMidi,dur){
-  if(!CFG.sound)return;const real=writtenMidi-12;dur=dur||1.4;
+  if(!CFG.sound||MIC.on)return;const real=writtenMidi-12;dur=dur||1.4;
   try{const a=ac(),t=a.currentTime+0.01;
     if(SND.buf){
       const z=SND.zones.find(z=>real>=z.lo&&real<=z.hi)||SND.zones[0],sr=SND.sr;
@@ -555,9 +583,9 @@ function windowOf(cells,full){
 
 /* ---------- Dibujo del mástil ---------- */
 function renderBoard(svg,o){
-  const{f0,f1}=o,LW=24,OW=f0===0?44:0,CW=50,top=14,GAP=22;
+  const{f0,f1}=o,B=!!o.big,LW=24,OW=f0===0?(B?50:44):0,CW=B?58:50,top=B?19:14,GAP=B?32:22,MR=B?12.5:9.5;
   const first=Math.max(1,f0),nCols=f1>=first?f1-first+1:0,nutX=LW+OW,W=nutX+nCols*CW+6,H=top+5*GAP+30;
-  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.minWidth=(OW+nCols*32+LW)+'px';
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.minWidth=(OW+nCols*(B?44:32)+LW)+'px';svg.style.maxHeight=B?'300px':'';
   const cx=f=>f===0?LW+OW/2-2:nutX+(f-first)*CW+CW/2,sy=s=>top+s*GAP,inR=f=>(f===0&&f0===0)||(f>=first&&f<=f1);
   const cellBox=f=>f===0?[LW,OW-6]:[nutX+(f-first)*CW+2,CW-4];
   let h='';
@@ -581,10 +609,11 @@ function renderBoard(svg,o){
     h+=`<text x="2" y="${y+4}" font-size="11" font-weight="800" fill="#334155">${SNAME[s]}</text>`;}
   const COL={hint:'#16a34a',ok:'#16a34a',err:'#dc2626',target:'#2563eb',scale:'#f8fafc',done:'#86efac'};
   for(const m of(o.marks||[])){if(!inR(m.f))continue;const x=cx(m.f),y=sy(m.s),light=m.cls==='scale'||m.cls==='done';
-    h+=`<g class="${m.cls==='target'?'target':''}"><circle cx="${x}" cy="${y}" r="9.5" fill="${COL[m.cls]}" stroke="${m.ring?'#f59e0b':light?'#475569':'#fff'}" stroke-width="${m.ring?3:light?1.2:2}"/>`;
-    if(m.label)h+=`<text x="${x}" y="${y+3.3}" text-anchor="middle" font-size="${m.label.length>2?8:9.5}" font-weight="800" fill="${light?'#0f172a':'#fff'}">${m.label}</text>`;h+='</g>';}
+    h+=`<g class="${m.cls==='target'?'target':''}"><circle cx="${x}" cy="${y}" r="${MR}" fill="${COL[m.cls]}" stroke="${m.ring?'#f59e0b':light?'#475569':'#fff'}" stroke-width="${m.ring?3:light?1.2:2}"/>`;
+    if(m.label)h+=`<text x="${x}" y="${y+3.3}" text-anchor="middle" font-size="${(m.label.length>2?8:9.5)*(B?1.2:1)}" font-weight="800" fill="${light?'#0f172a':'#fff'}">${m.label}</text>`;h+='</g>';}
   if(o.click)for(let s=0;s<6;s++)for(let f=f0;f<=f1;f++){if(!inR(f))continue;const[bx,bw]=cellBox(f);
-    h+=`<rect data-s="${s}" data-f="${f}" x="${bx-1}" y="${sy(s)-11}" width="${bw+2}" height="22" fill="transparent" style="cursor:pointer"/>`;}
+    const hx=f===0?0:nutX+(f-first)*CW,hw=f===0?nutX:CW,y0=s===0?0:sy(s)-GAP/2,y1=s===5?H-16:sy(s)+GAP/2;
+    h+=`<rect data-s="${s}" data-f="${f}" x="${hx}" y="${y0}" width="${hw}" height="${y1-y0}" fill="transparent" style="cursor:pointer"/>`;}
   svg.innerHTML=h;svg.onclick=o.click?(e=>{const r=e.target.closest('[data-s]');if(r)o.click(+r.dataset.s,+r.dataset.f);}):null;
 }
 
@@ -645,6 +674,11 @@ function buildZoneSelect(){
 $('#selKey').innerHTML=Object.entries(KEYS).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('');
 $('#selScale').innerHTML=SCALES.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('');
 function refreshSetup(){
+  $$('#segTab button').forEach(b=>b.classList.toggle('on',b.dataset.v===CFG.tab));
+  $('#lvCard').classList.toggle('hidden',CFG.tab!=='lv');$('#freeCard').classList.toggle('hidden',CFG.tab==='lv');
+  if(CFG.tab==='lv'){const n=nextLevel();$('#btnStart').textContent=n?`▶ Empezar nivel ${LEVELS.indexOf(n)+1} · ${MN[n.mode]}`:'🎉 Itinerario completado';}
+  else{const z=CFG.mode==='escalas'?scaleById(CFG.scale).name.split(' · ')[0]:curZone().name.replace(/\s*\(.*$/,'');$('#btnStart').textContent=`▶ Empezar · ${MN[CFG.mode]} · ${z}`;}
+  $('#selPulse').value=String(CFG.pulse||0);
   $$('#segMode button').forEach(b=>b.classList.toggle('on',b.dataset.v===CFG.mode));
   $('#modeHint').textContent=HINTS[CFG.mode];
   const sc=CFG.mode==='escalas';$('#cfgNotes').classList.toggle('hidden',sc);$('#cfgScales').classList.toggle('hidden',!sc);
@@ -664,6 +698,8 @@ function refreshSetup(){
   renderLevels();
 }
 const scaleById=id=>SCALES.find(s=>s.id===id)||SCALES[0];
+$('#segTab').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;CFG.tab=b.dataset.v;saveCfg();refreshSetup();});
+$('#selPulse').addEventListener('change',e=>{CFG.pulse=+e.target.value;saveCfg();});
 $('#segMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;CFG.mode=b.dataset.v;saveCfg();refreshSetup();});
 $('#selZone').addEventListener('change',e=>{CFG.zone=e.target.value;saveCfg();refreshSetup();});
 $('#chipsStr').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const s=+b.dataset.s;
@@ -681,7 +717,7 @@ $('#scBpm').addEventListener('change',e=>{CFG.scBpm=Math.min(200,Math.max(20,+e.
 $('#scShow').addEventListener('change',e=>{CFG.scShow=e.target.checked;saveCfg();});
 $('#btnZoneEdit').addEventListener('click',()=>{const z=curZone();
   if(ZONES.some(x=>x.id===z.id))openEditor(z.id);else openEditor(null,z.cells,'Mi '+z.name.replace(/\s*[·(].*$/,'').toLowerCase());});
-$('#btnStart').addEventListener('click',()=>CFG.mode==='escalas'?startScale():startSession(freeParams()));
+$('#btnStart').addEventListener('click',()=>{if(CFG.tab==='lv'){const n=nextLevel();if(n)startSession(levelParams(n.id));else{lvOpen=true;renderLevels();toast('Elige un nivel de la lista para repetirlo');}return;}CFG.mode==='escalas'?startScale():startSession(freeParams());});
 $('#btnAgain').addEventListener('click',()=>{if(!LASTP)return showSetup();LASTP.kind==='scale'?startScale():startSession(LASTP.levelId?levelParams(LASTP.levelId):LASTP);});
 $('#btnSetup').addEventListener('click',showSetup);
 $('#btnNextLv').addEventListener('click',()=>{const n=nextLevel();if(n)startSession(levelParams(n.id));else showSetup();});
@@ -693,20 +729,18 @@ function renderLevels(){
   const passed=LEVELS.filter(l=>LVP[l.id]&&LVP[l.id].passed).length,n=nextLevel();
   $('#lvCount').textContent=`${passed} de ${LEVELS.length}`;$('#lvBar').style.width=(passed*100/LEVELS.length)+'%';
   $('#lvCur').textContent=n?`Nivel ${LEVELS.indexOf(n)+1} · ${n.name} · ${MN[n.mode]}`:'🎉 ¡Itinerario completado! Repite el nivel que quieras desde ☰';
-  $('#btnLevel').classList.toggle('hidden',!n);
   $('#lvList').classList.toggle('hidden',!lvOpen);
   if(lvOpen)$('#lvList').innerHTML=LEVELS.map((l,i)=>{const p=LVP[l.id];
     return`<div class="lvl ${n&&n.id===l.id?'cur':''}" data-lv="${l.id}"><span class="st">${p&&p.passed?'✅':i+1}</span><span>${esc(l.name)} · ${MN[l.mode]}</span><span class="bs">${p?'mejor '+p.best+'%':''}</span></div>`;}).join('');
 }
-$('#btnLevel').addEventListener('click',()=>{const n=nextLevel();if(n)startSession(levelParams(n.id));});
 $('#btnLvList').addEventListener('click',()=>{lvOpen=!lvOpen;renderLevels();});
 $('#lvList').addEventListener('click',e=>{const r=e.target.closest('[data-lv]');if(r)startSession(levelParams(r.dataset.lv));});
 
 /* ---------- Parámetros de sesión ---------- */
 let LASTP=null;
-function freeParams(){return{kind:'notes',mode:CFG.mode,cells:freeCells(),key:CFG.key,acc:CFG.acc,group:CFG.group,end:CFG.end,strict:CFG.strict,zoneName:curZone().name};}
+function freeParams(){return{kind:'notes',mode:CFG.mode,cells:freeCells(),key:CFG.key,acc:CFG.acc,group:CFG.group,end:CFG.end,strict:CFG.strict,zoneName:curZone().name,pulse:CFG.pulse||0};}
 function levelParams(id){const l=LEVELS.find(x=>x.id===id);
-  return{kind:'notes',mode:l.mode,cells:new Set(l.cells),key:'C',acc:l.acc,group:4,end:'n20',strict:true,zoneName:`Nivel ${LEVELS.indexOf(l)+1} · ${l.name}`,levelId:id};}
+  return{kind:'notes',mode:l.mode,cells:new Set(l.cells),key:'C',acc:l.acc,group:4,end:'n20',strict:true,zoneName:`Nivel ${LEVELS.indexOf(l)+1} · ${l.name}`,levelId:id,pulse:0};}
 
 /* ---------- Repaso inteligente: pesos por fallos ---------- */
 async function weightsFor(mode){
@@ -748,7 +782,9 @@ async function startSession(P){
   $('#accRow').classList.toggle('hidden',P.acc==='none'&&P.key==='C');
   $('#boardPills').classList.remove('hidden');$('#scaleCtl').classList.add('hidden');
   setFb(S.mode==='localizar'?'Toca en el mástil la nota señalada':S.mode==='reves'?'¿Qué nota marca el punto azul?':'¿Qué nota es la señalada?','');
+  micButton(S.mode!=='reves');$('#pbarW').classList.toggle('hidden',!P.pulse);
   newGroup();clearInterval(timer);timer=setInterval(tick,250);tick();
+  if(CFG.mic&&S.mode!=='reves')micStart();
 }
 function remaining(){return S.lim.t==='n'?S.lim.v-S.done:Infinity;}
 function pick(){
@@ -761,7 +797,7 @@ function pick(){
 }
 function newGroup(){
   const n=Math.min(S.P.group,remaining());S.items=[];for(let i=0;i<n;i++)S.items.push(pick());
-  S.idx=0;S.tItem=Date.now();if(S.mode==='reves')S.marks=[];render();
+  S.idx=0;S.tItem=Date.now();if(S.mode==='reves')S.marks=[];render();armPulse();
 }
 function isOver(){return(S.lim.t==='n'&&S.done>=S.lim.v)||(S.lim.t==='t'&&Date.now()-S.t0>=S.lim.v);}
 function tick(){if(!S)return;const el=Date.now()-S.t0;
@@ -769,7 +805,7 @@ function tick(){if(!S)return;const el=Date.now()-S.t0;
   if(S.kind==='notes'&&S.lim.t==='t'&&el>=S.lim.v&&!S.lock)endSession();}
 function updateBar(){$('#sOk').textContent=S.ok;$('#sErr').textContent=S.err;
   if(S.kind==='scale'){$('#sProg').textContent=`${Math.min(S.pos,S.seq.length)} / ${S.seq.length}`;return;}
-  $('#sProg').textContent=(S.lim.t==='n'?`${S.done} / ${S.lim.v}`:`${S.done} notas`)+(S.P.levelId?' · nivel '+(LEVELS.findIndex(l=>l.id===S.P.levelId)+1):'');}
+  $('#sProg').textContent=MN[S.mode].split(' ')[0]+' '+(S.lim.t==='n'?`${S.done} / ${S.lim.v}`:`${S.done} notas`)+(S.P.levelId?' · nivel '+(LEVELS.findIndex(l=>l.id===S.P.levelId)+1):'');}
 function setFb(t,c){const e=$('#fb');e.textContent=t;e.className='fb '+(c||'');}
 function render(){if(!S)return;
   if(S.kind==='scale')return renderScale();
@@ -783,7 +819,7 @@ function drawSessionBoard(){
   const[f0,f1]=windowOf(S.cells,CFG.full||(S.mode==='localizar'&&!S.P.strict));
   const marks=[...S.marks];
   if(S.mode==='reves'&&!S.lock){const it=S.items[S.idx];if(it&&it.status==='pending')marks.push({s:it.cell[0],f:it.cell[1],cls:'target',label:''});}
-  renderBoard($('#board'),{f0,f1,zone:S.cells,hl:CFG.hl,marks,click:S.mode==='localizar'?answerCell:null});
+  renderBoard($('#board'),{f0,f1,zone:S.cells,hl:CFG.hl,marks,big:S.mode==='localizar',click:S.mode==='localizar'?answerCell:null});
   $('#boardTitle').textContent=S.mode==='localizar'?'Toca la nota':S.mode==='reves'?'Punto azul':'Dónde está';
 }
 function flash(btn,ok){if(!btn)return;btn.classList.add(ok?'ok':'err');setTimeout(()=>btn.classList.remove('ok','err'),280);}
@@ -822,7 +858,7 @@ function answerCell(s,f){
   }
 }
 function finish(it,ok,given,credit,extra,hintPos){
-  const now=Date.now(),ms=now-S.tItem;
+  clearTimeout(S.pt);const now=Date.now(),ms=now-S.tItem;
   it.status=ok?'ok':'err';it.given=given;S.done++;S.ms+=ms;
   if(ok)S.ok++;else{S.err++;const k=nkey(it.note);S.fails[k]=(S.fails[k]||0)+1;}
   S.marks=(hintPos||[]).map(([s,f])=>({s,f,cls:'hint',label:CFG.names?lab(it.note):''}));
@@ -834,11 +870,11 @@ function finish(it,ok,given,credit,extra,hintPos){
   if(delay){S.lock=true;render();
     setTimeout(()=>{if(!S||S.kind!=='notes')return;S.lock=false;
       if(over){endSession();return;}
-      if(groupDone)newGroup();else{S.marks=[];S.tItem=Date.now();render();}},delay);}
-  else{S.tItem=Date.now();render();if(over)endSession();}
+      if(groupDone)newGroup();else{S.marks=[];S.tItem=Date.now();render();armPulse();}},delay);}
+  else{S.tItem=Date.now();render();if(over)endSession();else armPulse();}
 }
 async function endSession(){
-  if(!S||S.kind!=='notes')return;clearInterval(timer);const s=S;S=null;
+  if(!S||S.kind!=='notes')return;clearInterval(timer);clearTimeout(S.pt);micStop();const s=S;S=null;
   const dur=Date.now()-s.t0;
   if(s.done===0){if(s.sid!=null)delRec('sessions',s.sid).catch(()=>{});showSetup();return;}
   try{await putRec('sessions',{id:s.sid,date:s.t0,mode:s.mode,zone:s.P.zoneName,acc:s.P.acc,key:s.P.key,total:s.done,ok:s.ok,err:s.err,dur,avg:s.ms/s.done,level:s.P.levelId||null});bumpNew();}catch(e){}
@@ -869,6 +905,67 @@ document.addEventListener('keydown',e=>{
   else if(map[k]){answerName(map[k],$(`.nb[data-n="${map[k]}"]`));e.preventDefault();}
 });
 
+/* ---------- Pulso (tiempo por nota con clic) ---------- */
+function clickSnd(hi){try{const a=ac(),t=a.currentTime+0.005,o=a.createOscillator(),g=a.createGain();o.frequency.value=hi?1500:1100;g.gain.setValueAtTime(0.25,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.05);o.connect(g).connect(a.destination);o.start(t);o.stop(t+0.06);}catch(e){}}
+function armPulse(){if(!S||S.kind!=='notes')return;clearTimeout(S.pt);const bpm=S.P.pulse;if(!bpm||S.lock)return;
+  const it=S.items[S.idx];if(!it||it.status!=='pending')return;const ms=60000/bpm;S.tItem=Date.now();clickSnd(S.idx===0);
+  const b=$('#pbar');b.style.transition='none';b.style.width='100%';void b.offsetWidth;b.style.transition=`width ${ms}ms linear`;b.style.width='0%';
+  S.pt=setTimeout(()=>{if(!S||S.kind!=='notes'||S.lock)return;const cur=S.items[S.idx];if(cur!==it||it.status!=='pending')return;
+    const pos=positionsIn(it.note.midi,S.cells);finish(it,false,'⏱',S.mode==='reves'?[it.cell]:[],null,S.mode==='reves'?[it.cell]:pos);
+    setFb(`⏱ Tiempo · era ${labO(it.note)}${S.mode!=='reves'?' · está en: '+posText(pos):''}`,'err');},ms);}
+
+/* ---------- Micrófono: reconocer la nota tocada (YIN) ---------- */
+const MIC={on:false,stream:null,an:null,buf:null,t:null,cand:null,cnt:0,armed:true,lastAcc:null};
+function micButton(show){$('#btnMic').classList.toggle('hidden',!show);$('#micTxt').classList.toggle('hidden',!show||!MIC.on);$('#btnMic').classList.toggle('on',MIC.on);}
+$('#btnMic').addEventListener('click',async()=>{if(MIC.on){micStop();CFG.mic=false;}else{CFG.mic=await micStart();}saveCfg();});
+async function micStart(){
+  if(MIC.on)return true;
+  try{const a=ac();MIC.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+    const src=a.createMediaStreamSource(MIC.stream);MIC.an=a.createAnalyser();MIC.an.fftSize=2048;src.connect(MIC.an);MIC.buf=new Float32Array(MIC.an.fftSize);
+    MIC.on=true;MIC.armed=true;MIC.lastAcc=null;MIC.cand=null;MIC.cnt=0;$('#btnMic').classList.add('on');$('#micTxt').classList.remove('hidden');$('#micTxt').textContent='🎤 …';
+    toast('🎤 Escuchando: toca la nota en la guitarra');micLoop();return true;
+  }catch(e){toast('No se pudo usar el micrófono: revisa el permiso del navegador',3500);micStop();return false;}
+}
+function micStop(){MIC.on=false;clearTimeout(MIC.t);if(MIC.stream)MIC.stream.getTracks().forEach(t=>t.stop());MIC.stream=null;MIC.an=null;
+  $('#btnMic').classList.remove('on');$('#micTxt').classList.add('hidden');}
+function yin(buf,sr){
+  let rms=0;for(let i=0;i<buf.length;i++)rms+=buf[i]*buf[i];rms=Math.sqrt(rms/buf.length);if(rms<0.012)return{f:0,rms};
+  const minT=Math.floor(sr/1100),maxT=Math.min(Math.floor(sr/75),Math.floor(buf.length/2)),N=buf.length-maxT,d=new Float32Array(maxT+1);
+  for(let t=1;t<=maxT;t++){let s=0;for(let i=0;i<N;i++){const x=buf[i]-buf[i+t];s+=x*x;}d[t]=s;}
+  let run=0,tau=-1;const c=new Float32Array(maxT+1);c[0]=1;
+  for(let t=1;t<=maxT;t++){run+=d[t];c[t]=run?d[t]*t/run:1;}
+  for(let t=minT;t<=maxT;t++){if(c[t]<0.15){while(t+1<=maxT&&c[t+1]<c[t])t++;tau=t;break;}}
+  if(tau<0)return{f:0,rms};
+  const x0=tau>1?c[tau-1]:c[tau],x2=tau<maxT?c[tau+1]:c[tau],den=x0+x2-2*c[tau],bt=den?tau+(x0-x2)/(2*den):tau;
+  return{f:sr/bt,rms};
+}
+function micLoop(){
+  if(!MIC.on||!MIC.an)return;
+  MIC.an.getFloatTimeDomainData(MIC.buf);const r=yin(MIC.buf,AC.sampleRate);let m=null;
+  if(r.f){const real=69+12*Math.log2(r.f/440),rm=Math.round(real);if(Math.abs(real-rm)<0.4&&rm>=38&&rm<=86)m=rm+12;}
+  if(m==null){if(r.rms<0.008){MIC.armed=true;MIC.lastAcc=null;}MIC.cand=null;MIC.cnt=0;$('#micTxt').textContent='🎤 …';}
+  else{if(m===MIC.cand)MIC.cnt++;else{MIC.cand=m;MIC.cnt=1;}
+    if(m!==MIC.lastAcc)MIC.armed=true;
+    const cs=cands(m,S&&S.P?S.P.key:'C','both');$('#micTxt').textContent='🎤 '+labO(cs.find(n=>n.sign===null)||cs[0]);
+    if(MIC.armed&&MIC.cnt>=3&&micHit(m,MIC.cnt)){MIC.armed=false;MIC.lastAcc=m;MIC.cnt=0;}}
+  MIC.t=setTimeout(micLoop,45);
+}
+function micHit(m,frames){
+  if(!S)return false;
+  const nameOf=x=>{const cs=cands(x,S.P?S.P.key:'C','both');return labO(cs.find(n=>n.sign===null)||cs[0]);};
+  if(S.kind==='scale'){if(S.how!=='tocar'||S.pos>=S.seq.length)return false;const i=curIdx(),[ts,tf]=S.sc.cells[i],t=S.notes[i].midi;
+    if(m===t){scaleTap(ts,tf,true);return true;}
+    if((m-t)%12===0){if(frames===3)setFb(`Casi: suena ${nameOf(m)}, una octava ${m>t?'más aguda':'más grave'}. Buscamos ${labO(S.notes[i])}`,'warn');return false;}
+    if(frames>=6){S.err++;updateBar();setFb(`✗ Suena ${nameOf(m)}. Buscamos ${labO(S.notes[i])} (${SNAME[ts]} cuerda, ${fretTxt(tf)})`,'err');return true;}
+    return false;}
+  if(S.kind!=='notes'||S.lock||S.mode==='reves')return false;
+  const it=S.items[S.idx];if(!it||it.status!=='pending')return false;const t=it.note.midi,pos=positionsIn(t,S.cells);
+  if(m===t){finish(it,true,'🎤',[],null,pos);setFb(`✓ ${labO(it.note)} 🎤 · en el mástil: ${posText(pos)}`,'ok');return true;}
+  if((m-t)%12===0){if(frames===3)setFb(`Casi: suena ${nameOf(m)}, una octava ${m>t?'más aguda':'más grave'} que ${labO(it.note)}`,'warn');return false;}
+  if(frames>=6){finish(it,false,nameOf(m),[],null,pos);setFb(`✗ Suena ${nameOf(m)} · era ${labO(it.note)} · está en: ${posText(pos)}`,'err');return true;}
+  return false;
+}
+
 /* ---------- Escalas ---------- */
 function scaleSeq(n,dir){const up=[...Array(n).keys()],dn=[...up].reverse();
   return dir==='up'?up:dir==='down'?dn:dir==='updown'?up.concat(dn.slice(1)):dn.concat(up.slice(1));}
@@ -883,7 +980,7 @@ async function startScale(){
   $('#setup').classList.add('hidden');$('#summary').classList.add('hidden');$('#session').classList.remove('hidden');
   $('#answerCard').classList.add('hidden');$('#boardCard').classList.remove('hidden');
   $('#boardPills').classList.add('hidden');$('#scaleCtl').classList.toggle('hidden',S.how!=='ver');
-  $('#scPlay').textContent='⏸ Pausa';
+  $('#scPlay').textContent='⏸ Pausa';$('#pbarW').classList.add('hidden');micButton(S.how==='tocar');if(CFG.mic&&S.how==='tocar')micStart();
   setFb(S.how==='ver'?'Escucha y mira el recorrido. Fíjate en el aviso naranja de la 2ª cuerda.':'Toca en el mástil la nota señalada, en su casilla de la digitación.','');
   clearInterval(timer);timer=setInterval(tick,250);tick();
   renderScale();
@@ -919,19 +1016,19 @@ function renderScale(){
     if(!CFG.scShow&&!isCur&&!S.played.has(i))return;
     marks.push({s,f,cls:isCur?'target':S.played.has(i)?'done':'scale',label:(CFG.names||S.how==='ver'||S.played.has(i))&&!(isCur&&S.how==='tocar')?lab(S.notes[i]):'',ring:s===1});});
   if(S.flash)marks.push(S.flash);
-  renderBoard($('#board'),{f0,f1,marks,click:S.how==='tocar'?scaleTap:null});
+  renderBoard($('#board'),{f0,f1,marks,big:S.how==='tocar',click:S.how==='tocar'?scaleTap:null});
   $('#boardTitle').textContent=S.how==='tocar'?'Toca la nota':'Recorrido';
   updateBar();
 }
-function scaleTap(s,f){
+function scaleTap(s,f,fromMic){
   if(!S||S.kind!=='scale'||S.pos>=S.seq.length)return;
-  const i=curIdx(),[ts,tf]=S.sc.cells[i],n=S.notes[i],m=midiAt(s,f),now=Date.now();pluck(m);
+  const i=curIdx(),[ts,tf]=S.sc.cells[i],n=S.notes[i],m=midiAt(s,f),now=Date.now();if(!fromMic)pluck(m);
   if(s===ts&&f===tf){
     S.ok++;S.played.add(i);S.flash=null;
     if(S.sid!=null)putRec('answers',{sid:S.sid,t:now,mode:'escalas',step:n.step,acc:n.acc,midi:n.midi,ok:true,ms:now-S.tItem,cells:[[s,f]]}).catch(()=>{});
     const prev=S.pos>0?S.seq[S.pos-1]:null;S.pos++;S.tItem=now;
     const nxt=S.pos<S.seq.length?S.seq[S.pos]:null,msg=nxt!=null?shiftMsg(i,nxt):'';
-    setFb(`✓ ${labO(n)}${msg}`,msg.includes('⚠')?'warn':'ok');
+    setFb(`✓ ${labO(n)}${fromMic?' 🎤':''}${msg}`,msg.includes('⚠')?'warn':'ok');
     renderScale();if(S.pos>=S.seq.length)setTimeout(endScale,700);
   }else if(m===n.midi){setFb(`Es ${labO(n)}, pero en esta digitación va en la ${SNAME[ts]} cuerda, ${fretTxt(tf)}`,'warn');}
   else{S.err++;S.flash={s,f,cls:'err',label:lab(cands(m,'C','both')[0])};
@@ -940,7 +1037,7 @@ function scaleTap(s,f){
     setTimeout(()=>{if(S&&S.kind==='scale'){S.flash=null;renderScale();}},900);}
 }
 async function endScale(){
-  if(!S||S.kind!=='scale')return;clearInterval(timer);clearTimeout(S.tm);const s=S;S=null;
+  if(!S||S.kind!=='scale')return;clearInterval(timer);clearTimeout(S.tm);micStop();const s=S;S=null;
   const dur=Date.now()-s.t0;
   if(s.how==='ver'){showSummary(100,`Escala recorrida en ${fmtTime(dur)}. Ahora prueba «Tocar en el mástil».`,null,'',false,s.sc.name);$('#sumPct').textContent='🎼';return;}
   const tot=s.ok+s.err;
@@ -975,6 +1072,7 @@ function renderSettings(){
   $('#zonesList').innerHTML=ZONES.length?ZONES.map(z=>`<div class="it row between"><span><b>${esc(z.name)}</b> <span class="sub">· ${z.cells.length} casillas</span></span><button class="btn" data-ez="${z.id}">✏️ Editar</button></div>`).join(''):'<p class="hint">Aún no tienes zonas propias. Créalas aquí o con ✏️ junto al selector de zona.</p>';
   const lvp=LEVELS.filter(l=>LVP[l.id]&&LVP[l.id].passed).length;
   $('#lvInfo').textContent=`Has superado ${lvp} de ${LEVELS.length} niveles. Volver a empezar borra solo las marcas del itinerario; tus resultados y estadísticas se conservan.`;
+  drvUI();
   $('#aboutTxt').innerHTML=`Solfeo · Guitarra v${VER}. Tus datos se guardan solo en este navegador (base IndexedDB «solfeoDB»), sin tocar los de tus otras apps.<br>Sonido de guitarra de nailon: muestras de MuseScore_General (Frank Wen, Michael Cowgill, S. Christian Collins), licencia MIT; ver sonidos/LICENCIA.txt.`;
 }
 $$('[data-cfg]').forEach(i=>i.addEventListener('change',()=>{CFG[i.dataset.cfg]=i.checked;saveCfg();}));
@@ -1053,18 +1151,27 @@ $('#btnExport').addEventListener('click',exportData);
 $('#btnImport').addEventListener('click',()=>$('#fileImport').click());
 $('#fileImport').addEventListener('change',async e=>{
   const file=e.target.files[0];e.target.value='';if(!file)return;
-  let data;try{data=JSON.parse(await file.text());}catch(x){toast('El archivo no es una copia válida');return;}
-  if(!data||data.app!=='solfeo'||!Array.isArray(data.sessions)||!Array.isArray(data.answers)){toast('Ese archivo no es una copia de Solfeo');return;}
-  if(!confirm(`Copia del ${fmtDate(data.date)} con ${data.answers.length} respuestas y ${(data.ideas||[]).length} ideas.\n\nSe sustituirán los datos actuales (antes se guarda una copia de rescate interna). ¿Continuar?`))return;
+  let data;
+  try{if(await isEnc(file)){const c=pteOn()?await pteGet():null;let raw;
+      try{raw=await decFile(file,c&&c.p?async()=>c.p:()=>askPw('Contraseña de copias de este archivo'));}
+      catch(er){if(er==='pw'&&c&&c.p)raw=await decFile(file,()=>askPw('La contraseña guardada no abre esta copia. Escribe la contraseña con la que se hizo'));else throw er;}
+      if(!raw)return;data=JSON.parse(await raw.text());}
+    else data=JSON.parse(await file.text());}
+  catch(x){alert(x==='pw'?'Contraseña incorrecta o copia dañada. No se ha tocado nada.':x==='trunc'?'La copia está incompleta. No se ha tocado nada.':'El archivo no es una copia válida. No se ha tocado nada.');return;}
+  await restoreData(data,false);
+});
+async function restoreData(data,asked){
+  if(!data||data.app!=='solfeo'||!Array.isArray(data.sessions)||!Array.isArray(data.answers)){alert('Ese archivo no es una copia de Solfeo. No se ha tocado nada.');return false;}
+  if(!asked&&!confirm(`Copia del ${fmtDate(data.date)} con ${data.answers.length} respuestas y ${(data.ideas||[]).length} ideas.\n\nSe sustituirán los datos actuales (antes se guarda una copia de rescate interna). ¿Continuar?`))return false;
   try{await kvSet('rescate',await snapshot());
     await new Promise((res,rej)=>{const t=db.transaction(['kv','sessions','answers','ideas'],'readwrite');
       ['sessions','answers','ideas'].forEach(n=>{const s=t.objectStore(n);s.clear();(data[n]||[]).forEach(o=>s.put(o));});
       const kv=t.objectStore('kv');kv.put(Object.assign({},DEF,data.config||{}),'config');kv.put(Array.isArray(data.zones)?data.zones:[],'zones');
       kv.put(data.levels&&typeof data.levels==='object'?data.levels:{},'levels');
       kv.put({lastBackup:Date.now(),newSince:0},'meta');t.oncomplete=res;t.onerror=()=>rej(t.error);});
-    await loadState();buildZoneSelect();refreshSetup();renderSettings();toast('Copia restaurada');
-  }catch(x){toast('No se pudo restaurar: '+x.message);}
-});
+    await loadState();buildZoneSelect();refreshSetup();if(!$('#v-ajustes').classList.contains('hidden'))renderSettings();toast('Copia restaurada ✓');return true;
+  }catch(x){alert('No se pudo restaurar: '+x.message);return false;}
+}
 async function checkBackup(){
   const[ss,ii]=await Promise.all([getAll('sessions'),getAll('ideas')]);
   if(!ss.some(s=>s.total>0)&&!ii.length)return;
@@ -1072,11 +1179,174 @@ async function checkBackup(){
   const byNew=CFG.bkNew>0&&(META.newSince||0)>=CFG.bkNew;
   if(!(byNew||days>=CFG.bkDays))return;
   const b=$('#bkBanner');
+  if(pteOn()&&PTE.auto){drvUp();return;}
   b.innerHTML=`💾 ${META.lastBackup?`Tu última copia es de hace ${Math.floor(days)} días`:'Aún no has hecho ninguna copia'}${META.newSince?` y hay ${META.newSince} datos nuevos`:''}.
-    <div class="row"><button class="btn pri" id="bkNow">Hacer copia ahora</button><button class="btn" id="bkLater">Más tarde</button></div>`;
+    <div class="row" style="flex-wrap:wrap">${pteOn()?'<button class="btn pri" id="bkDrv">☁️ Subir a Drive</button><button class="btn" id="bkNow">Descargar</button>':'<button class="btn pri" id="bkNow">Hacer copia ahora</button>'}<button class="btn" id="bkLater">Más tarde</button></div>`;
   b.classList.remove('hidden');
-  $('#bkNow').onclick=exportData;$('#bkLater').onclick=()=>b.classList.add('hidden');
+  $('#bkNow').onclick=exportData;$('#bkLater').onclick=()=>b.classList.add('hidden');if($('#bkDrv'))$('#bkDrv').onclick=drvUp;
 }
+
+/* ===== SP:inicio · Copia cifrada en Drive mediante el puente de Apps Script (VERSION 1) =====
+   Variante «solo puente» (sin contraseña maestra ni bloqueo):
+   - La dirección y la clave del puente y la contraseña de copias se guardan cifradas (AES-GCM, aad=2)
+     con una clave de ESTE aparato, no extraíble, en la IndexedDB propia «sf_pte_db».
+   - Subir no pide nada. Huella o contraseña de copias solo para ver/cambiar el puente, borrar copias y desconectar.
+   - Copias SIEMPRE manuales por defecto (el usuario decide cuándo subir y cuándo traer).
+   - Formato de copia y parámetros criptográficos idénticos a la Fase 1/2 (PBKDF2 250000, AES-GCM, trozos 4 MiB, partes 3 MiB, GD-FIN). */
+const APPN='Solfeo · Guitarra',DAPP='solfeo',SPX='sf',MG='SFENC1\n',CH=4194304,IT=250000,PART=3145728;
+const PUV=/^https:\/\/script\.google\.com\/(a\/macros\/[\w.-]+\/|macros\/)s\/[\w-]+\/exec$/;
+const te=new TextEncoder(),td=new TextDecoder();
+const b64=u=>{let s='';u=new Uint8Array(u);for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)},ub64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),rnd=n=>crypto.getRandomValues(new Uint8Array(n)),u32=n=>{const a=new Uint8Array(4);new DataView(a.buffer).setUint32(0,n);return a},rd32=u=>new DataView(u.buffer,u.byteOffset).getUint32(0);
+const hex=u=>[...new Uint8Array(u)].map(b=>b.toString(16).padStart(2,'0')).join(''),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const sha=async s=>hex(await crypto.subtle.digest('SHA-256',te.encode(s)));
+const kdf=async(p,s,it)=>crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:s,iterations:it},await crypto.subtle.importKey('raw',te.encode(p),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+const enc=async(k,d,n)=>{const iv=rnd(12);return{iv,ct:new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:u32(n)},k,d))}},dcr=(k,iv,ct,n)=>crypto.subtle.decrypt({name:'AES-GCM',iv,additionalData:u32(n)},k,ct);
+/* copias cifradas: trozos de 4 MB, AES-GCM, clave PBKDF2 con sal en la cabecera (formato común a todas las apps) */
+async function encBlob(bl,p,meta){const s=rnd(16),k=await kdf(p,s,IT),h=te.encode(JSON.stringify({app:APPN,ver:VER,salt:b64(s),it:IT,ch:CH,date:new Date().toISOString(),...meta})),parts=[te.encode(MG),u32(h.length),h];let n=0;const w=async d=>{const{iv,ct}=await enc(k,d,n++);parts.push(u32(ct.length),iv,ct)};for(let i=0;i<bl.size;i+=CH)await w(new Uint8Array(await bl.slice(i,i+CH).arrayBuffer()));await w(te.encode('GD-FIN'));return new Blob(parts)}
+async function decFile(f,ask){let o=MG.length;const rd=async n=>{const u=new Uint8Array(await f.slice(o,o+n).arrayBuffer());if(u.length<n)throw'trunc';o+=n;return u},h=JSON.parse(td.decode(await rd(rd32(await rd(4)))));const p=await ask();if(p==null)return null;const k=await kdf(p,ub64(h.salt),h.it),out=[];let n=0;for(;;){const l=rd32(await rd(4)),iv=await rd(12),ct=await rd(l);let d;try{d=new Uint8Array(await dcr(k,iv,ct,n++))}catch(e){throw'pw'}if(o>=f.size){if(td.decode(d)!='GD-FIN')throw'trunc';break}out.push(d)}return new Blob(out)}
+const isEnc=async f=>td.decode(new Uint8Array(await f.slice(0,MG.length).arrayBuffer()))===MG;
+
+/* ventanas de diálogo */
+function modal(html){const d=document.createElement('div');d.className='ovl';d.innerHTML=`<div class="card dlg">${html}</div>`;document.body.appendChild(d);return d;}
+const askPw=(t,two)=>new Promise(r=>{const d=modal(`<b>${t}</b><input type="password" autocomplete="off" id="p1" placeholder="Contraseña" style="margin-top:8px">${two?'<input type="password" autocomplete="off" id="p2" placeholder="Repite la contraseña" style="margin-top:8px">':''}<div class="row" style="margin-top:10px"><button class="btn pri" id="ok">Aceptar</button><button class="btn" id="no">Cancelar</button></div>`);
+  const f=d.querySelector('#p1'),x=v=>{d.remove();r(v)};f.focus();d.querySelector('#no').onclick=()=>x(null);
+  const ok=()=>{const v=f.value;if(!v)return;if(two&&v.length<8)return alert('Mínimo 8 caracteres.');if(two&&d.querySelector('#p2').value!==v)return alert('Las contraseñas no coinciden.');x(v)};
+  d.querySelector('#ok').onclick=ok;f.onkeydown=e=>{if(e.key==='Enter'&&!two)ok();};});
+async function copyTxt(t){try{await navigator.clipboard.writeText(t);toast('Copiado');}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Copiado');}catch(x){alert('No se pudo copiar.');}a.remove();}}
+
+/* clave de este aparato (no extraíble) en la IndexedDB propia sf_pte_db */
+function pdb(){return new Promise((res,rej)=>{const r=indexedDB.open(SPX+'_pte_db',1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains('k'))r.result.createObjectStore('k');};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function devKey(create){const d=await pdb();try{
+  let k=await new Promise((res,rej)=>{const q=d.transaction('k','readonly').objectStore('k').get('dk');q.onsuccess=()=>res(q.result||null);q.onerror=()=>rej(q.error);});
+  if(!k&&create){k=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+    await new Promise((res,rej)=>{const t=d.transaction('k','readwrite');t.objectStore('k').put(k,'dk');t.oncomplete=res;t.onerror=()=>rej(t.error);});}
+  return k;}finally{d.close();}}
+
+/* conexión guardada: localStorage[sf_pte] = { iv, ct (puente+contraseña cifrados con la clave del aparato), salt, vf, keep, last, sync, dev, cid, auto } */
+let PTE=(()=>{try{return JSON.parse(localStorage.getItem(SPX+'_pte'))||null}catch(e){return null}})(),DL=[],DX=null,DUP=0,DM='';
+const pteOn=()=>!!(PTE&&PTE.ct);
+const pteSave=o=>{PTE={...(PTE||{}),...o};localStorage.setItem(SPX+'_pte',JSON.stringify(PTE));};
+async function pteSet(c){const k=await devKey(true),iv=rnd(12),ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:u32(2)},k,te.encode(JSON.stringify(c))));
+  const s=rnd(16),v=await enc(await kdf(c.p,s,IT),te.encode('GD-OK'),0);
+  pteSave({iv:b64(iv),ct:b64(ct),salt:b64(s),vf:{iv:b64(v.iv),ct:b64(v.ct)},keep:(PTE&&PTE.keep)||10,dev:(PTE&&PTE.dev)||defDev()});}
+async function pteGet(){if(!pteOn())return null;try{const k=await devKey(false);if(!k)return null;return JSON.parse(td.decode(await dcr(k,ub64(PTE.iv),ub64(PTE.ct),2)));}catch(e){return null}}
+async function chkCopyPw(p){try{await dcr(await kdf(p,ub64(PTE.salt),IT),ub64(PTE.vf.iv),ub64(PTE.vf.ct),0);return true}catch(e){return false}}
+const defDev=()=>/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)?'movil':'pc';
+const myDev=()=>(PTE&&PTE.dev)||defDev();
+const cleanDev=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9-]+/g,'-').replace(/^-+|-+$/g,'').slice(0,20)||defDev();
+const ymd=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+const devOf=it=>{const m=/_([a-z0-9-]+)_\d{4}-\d{2}-\d{2}\.sfc$/.exec(it.n||'');return m?m[1]:'otro aparato';};
+
+/* huella (solo como confirmación de identidad) o contraseña de copias para acciones delicadas */
+async function gate(why){
+  if(PTE&&PTE.cid&&window.PublicKeyCredential){try{await navigator.credentials.get({publicKey:{challenge:rnd(32),rpId:location.hostname,allowCredentials:[{type:'public-key',id:ub64(PTE.cid)}],userVerification:'required',timeout:60000}});return true;}catch(e){toast('Huella no disponible: usa la contraseña de copias');}}
+  const p=await askPw(why+'. Escribe la contraseña de copias');if(p==null)return false;if(await chkCopyPw(p))return true;alert('Contraseña incorrecta.');return false;}
+async function drvHuella(){if(!await gate('Para activar la huella'))return;
+  try{const c=await navigator.credentials.create({publicKey:{challenge:rnd(32),rp:{name:APPN,id:location.hostname},user:{id:rnd(16),name:'solfeo',displayName:APPN},pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{authenticatorAttachment:'platform',residentKey:'preferred',userVerification:'required'},timeout:60000}});
+    pteSave({cid:b64(c.rawId)});drvUI();toast('Huella activada');}catch(e){toast('No se pudo activar la huella: seguirá pidiendo la contraseña de copias');}}
+
+/* protocolo: POST (cuerpo JSON, nunca en la URL) con firma HMAC-SHA256; la clave solo firma, no se envía */
+const hmac=async(k,m)=>hex(await crypto.subtle.sign('HMAC',await crypto.subtle.importKey('raw',te.encode(k),{name:'HMAC',hash:'SHA-256'},false,['sign']),te.encode(m)));
+async function drvCall(c,a,pr,d){if(!PUV.test(c.u))throw'url';const ts=Date.now(),n=hex(rnd(16)),ps=JSON.stringify(pr||{}),dh=d?await sha(d):'',s=await hmac(c.k,['1',a,DAPP,ts,n,ps,dh].join('|'));let r,j;
+  try{r=await fetch(c.u,{method:'POST',body:JSON.stringify({v:1,a,app:DAPP,ts,n,ps,d:d||'',s}),redirect:'follow',credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'})}catch(e){throw'net'}
+  try{j=await r.json()}catch(e){throw'resp'}if(!j||!j.ok){DM=(j&&j.m)||'';throw(j&&j.e)||'int'}return j}
+async function drvTry(c,a,pr,d){for(let t=0;;t++){try{return await drvCall(c,a,pr,d)}catch(e){if((e=='net'||e=='resp'||e=='busy')&&t<2){await sleep(1500*(t+1));continue}throw e}}}
+const drvErr=e=>typeof e!='string'?'Error: '+((e&&e.message)||e):({url:'La dirección del puente no es válida (debe ser https://script.google.com/…/exec).',net:'Sin conexión, o la dirección del puente no responde.',resp:'El puente no devolvió una respuesta válida. Revisa que la dirección termina en /exec y que la implementación es para «Cualquier usuario».',auth:'La clave del puente no coincide con la propiedad SECRET de Apps Script.',ts:'La hora de este aparato no coincide con la de Google: activa la fecha y hora automáticas.',rep:'Petición repetida: inténtalo otra vez.',nosecret:'Al puente le falta la propiedad SECRET (o tiene menos de 16 caracteres).',busy:'El puente está ocupado: inténtalo en un minuto.',big:'Trozo demasiado grande para el puente.',app:'Nombre de carpeta no válido.',nf:'No se encontró esa copia en Drive.',sz:'Un trozo llegó incompleto: inténtalo otra vez.',miss:'La copia en Drive está incompleta: inténtalo otra vez.',pw:'Contraseña de copias incorrecta o copia dañada.',trunc:'La copia está incompleta.'}[e]||'Error del puente ('+e+(DM?': '+DM:'')+')');
+async function drvPutBlob(c,bl,name,now,keep){const t=new Date(now),z=n=>String(n).padStart(2,'0'),id=`${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}_${z(t.getHours())}-${z(t.getMinutes())}-${z(t.getSeconds())}_v${VER.replace(/\./g,'-')}_${myDev()}`,tot=Math.max(1,Math.ceil(bl.size/PART));
+  for(let i=0;i<tot;i++){toast(`Subiendo a Drive… ${i+1} de ${tot}`,6e4);const pt=bl.slice(i*PART,(i+1)*PART);await drvTry(c,'put',{id,i:i+1,sz:pt.size},b64(new Uint8Array(await pt.arrayBuffer())))}
+  await drvTry(c,'fin',{id,total:tot,size:bl.size,name,keep:keep||(PTE&&PTE.keep)||10});return id}
+async function drvGetBlob(c,it){const ps=[];for(let i=1;i<=it.t;i++){toast(`Descargando de Drive… ${i} de ${it.t}`,6e4);ps.push(ub64((await drvTry(c,'get',{id:it.id,i})).d))}const bl=new Blob(ps);if(bl.size!==it.s)throw'miss';return bl}
+
+/* SUBIR (manual). Antes mira si en Drive hay una copia más reciente de OTRO aparato y lo avisa. */
+async function drvUp(){
+  if(!pteOn())return drvConn();if(DUP)return toast('Ya hay una copia en curso');
+  const c=await pteGet();if(!c){alert('No se pudo leer la conexión guardada en este aparato. Vuelve a conectar con Drive.');return;}
+  DUP=1;let wl=null;try{wl=navigator.wakeLock?await navigator.wakeLock.request('screen'):null}catch(e){}
+  try{
+    toast('Comprobando Drive…',6e4);const l=(await drvTry(c,'list')).l||[],top=l[0];
+    if(top){const tt=Date.parse(top.d),dv=devOf(top);
+      if(dv!==myDev()&&tt>((PTE&&PTE.sync)||0)){toast('');
+        if(!confirm(`⚠ La copia más reciente en Drive es de «${dv}» (${fmtDate(tt)}) y es posterior a la última vez que este aparato («${myDev()}») subió o trajo datos.\n\nSi subes ahora, la copia de este aparato pasará a ser la más reciente (la otra se conserva en Drive y puedes traerla después).\n\n¿Subir igualmente?`))return;}}
+    toast('Cifrando copia…',6e4);
+    const now=new Date().toISOString(),bl=await encBlob(new Blob([JSON.stringify(await snapshot())],{type:'application/json'}),c.p,{dev:myDev()});
+    await drvPutBlob(c,bl,`solfeo_v${VER}_${myDev()}_${ymd(new Date(now))}.sfc`,now);
+    META.lastBackup=Date.now();META.newSince=0;saveMeta();pteSave({last:now,sync:Date.now()});
+    $('#bkBanner').classList.add('hidden');drvUI();toast('Copia subida a Drive ✓');
+  }catch(e){toast('');alert('No se pudo subir la copia. Tus datos no han cambiado.\n'+drvErr(e))}
+  finally{DUP=0;try{wl&&wl.release()}catch(e){}}
+}
+
+/* TRAER: lista de copias (también en un aparato nuevo, sin conexión guardada) */
+const drvAsk=()=>new Promise(r=>{const d=modal(`<b>Datos del puente de Drive</b><input id="a_u" inputmode="url" autocomplete="off" placeholder="Dirección del puente (termina en /exec)" style="margin-top:8px"><input id="a_k" type="password" autocomplete="off" placeholder="Clave del puente" style="margin-top:8px"><div class="row" style="margin-top:10px"><button class="btn pri" id="ok">Continuar</button><button class="btn" id="no">Cancelar</button></div>`);
+  const x=v=>{d.remove();r(v)};d.querySelector('#no').onclick=()=>x(null);d.querySelector('#ok').onclick=()=>{const u=d.querySelector('#a_u').value.trim(),k=d.querySelector('#a_k').value.trim();if(!PUV.test(u))return alert('La dirección debe empezar por https://script.google.com/ y terminar en /exec.');if(k.length<16)return alert('La clave del puente tiene al menos 16 caracteres.');x({u,k})}});
+async function drvList(){let x;if(pteOn()){const c=await pteGet();if(!c){alert('No se pudo leer la conexión guardada. Vuelve a conectar.');return;}x={c}}else{const c=await drvAsk();if(!c)return;x={c}}
+  toast('Buscando copias…',6e4);try{const j=await drvTry(x.c,'list');DL=j.l||[];DX=x;toast('');drvShow()}catch(e){toast('');alert(drvErr(e))}}
+let DSH=null;
+function drvShow(){if(DSH)DSH.remove();const mb=b=>b<1048576?Math.max(1,Math.round(b/1024))+' KB':(b/1048576).toFixed(1).replace('.',',')+' MB';
+  const z=DL.map((it,i)=>`<div class="it row between" style="gap:6px"><span><b>${fmtDate(Date.parse(it.d))}</b><br><span class="sub">desde «${esc(devOf(it))}» · ${mb(it.s)}</span></span><span style="white-space:nowrap"><button class="btn pri" data-pk="${i}">Traer</button> <button class="btn danger" data-dl="${i}">🗑</button></span></div>`).join('');
+  DSH=modal(`<b>☁️ Copias en Drive</b><p class="hint">Apps/Backups/${DAPP} · las más recientes primero. Traer una copia sustituye los datos de este aparato («${esc(myDev())}»).</p><div class="list" style="max-height:55vh;overflow:auto">${z||'<p class="hint">No hay copias en Drive.</p>'}</div><div class="row" style="margin-top:10px"><button class="btn" id="dClose">Cerrar</button></div>`);
+  DSH.querySelector('#dClose').onclick=()=>{DSH.remove();DSH=null;DX=null;};
+  DSH.addEventListener('click',e=>{const p=e.target.closest('[data-pk]'),q=e.target.closest('[data-dl]');if(p)drvPick(+p.dataset.pk);if(q)drvDel(+q.dataset.dl);});}
+async function drvPick(i){const it=DL[i],x=DX;if(!it||!x||DUP)return;
+  const pend=META.newSince||0,msg=`¿Traer la copia de «${devOf(it)}» del ${fmtDate(Date.parse(it.d))}?\n\nSustituirá los datos de este aparato.`+(pend?`\n\n⚠ Aquí hay ${pend} cambio${pend>1?'s':''} sin subir que se perderán (queda una copia de rescate interna).`:'');
+  if(!confirm(msg))return;DUP=1;if(DSH){DSH.remove();DSH=null;}
+  try{const bl=await drvGetBlob(x.c,it);toast('Descifrando…',6e4);let used=null;
+    const ask=async t=>{used=await askPw(t);return used};
+    let raw;try{raw=await decFile(bl,x.c.p?async()=>{used=x.c.p;return x.c.p}:()=>ask('Contraseña de copias'))}
+    catch(er){if(er==='pw'&&x.c.p)raw=await decFile(bl,()=>ask('La contraseña guardada no abre esta copia. Escribe la contraseña con la que se hizo'));else throw er;}
+    if(!raw){toast('');return;}
+    const data=JSON.parse(await raw.text());toast('');
+    if(!await restoreData(data,true))return;
+    pteSave({sync:Date.now()});
+    if(!pteOn()&&used&&confirm('¿Guardar la conexión con Drive en este aparato (con esta contraseña de copias)?')){await pteSet({u:x.c.u,k:x.c.k,p:used});pteSave({sync:Date.now()});}
+    drvUI();
+  }catch(e){toast('');alert('No se pudo traer la copia. No se ha tocado nada.\n'+drvErr(e))}finally{DUP=0;DX=null}}
+async function drvDel(i){const it=DL[i],x=DX;if(!it||!x)return;if(!confirm(`¿Borrar de Drive la copia del ${fmtDate(Date.parse(it.d))}? Va a la papelera de Drive (se puede recuperar unos 30 días).`))return;
+  if(pteOn()&&!await gate('Para borrar copias de Drive'))return;
+  try{await drvTry(x.c,'del',{id:it.id});DL.splice(i,1);drvShow()}catch(e){alert(drvErr(e))}}
+
+/* conectar / cambiar datos */
+async function drvConn(){
+  let c={u:'',k:'',p:''};if(pteOn()){if(!await gate('Para ver o cambiar los datos del puente'))return;c=await pteGet()||c;}
+  const d=modal(`<b>☁️ Conectar con Drive</b><p class="hint">Crea el puente una sola vez («Cómo crear el puente»). Si ya lo tienes para otras apps, usa la misma dirección y la misma clave.</p>
+    <label class="hint">Dirección del puente (termina en /exec)</label><input id="dr_u" inputmode="url" autocomplete="off" value="${esc(c.u)}" placeholder="https://script.google.com/macros/s/…/exec">
+    <label class="hint">Clave del puente</label><input id="dr_k" type="password" autocomplete="off" value="${esc(c.k)}">
+    <div class="row" style="margin-top:6px"><button class="btn" id="dr_g">Generar una clave nueva</button></div>
+    <label class="hint">Contraseña de copias (cifra las copias; mínimo 8)</label><input id="dr_p" type="password" autocomplete="off" value="${esc(c.p)}"><input id="dr_p2" type="password" autocomplete="off" placeholder="Repite la contraseña de copias" value="${esc(c.p)}" style="margin-top:6px">
+    <p class="hint">La clave del puente nunca se envía: solo firma las peticiones. Todo se guarda cifrado con una clave propia de este aparato. Si pierdes la contraseña de copias, las copias de Drive no se pueden abrir: apúntala.</p>
+    <div class="row" style="margin-top:10px"><button class="btn pri" id="dr_s">Probar y guardar</button><button class="btn" id="dr_c">Cancelar</button></div>`);
+  d.querySelector('#dr_c').onclick=()=>d.remove();
+  d.querySelector('#dr_g').onclick=()=>{const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',k=[...rnd(32)].map(x=>A[x&31]).join(''),e=d.querySelector('#dr_k');e.type='text';e.value=k;copyTxt(k);alert('Clave generada y copiada.\n\nOjo: si ya tienes el puente funcionando con otras apps, NO la cambies (usa la de siempre). Si es un puente nuevo, pégala en Apps Script › Configuración del proyecto › Propiedades de la secuencia de comandos › SECRET.');};
+  d.querySelector('#dr_s').onclick=async()=>{const u=d.querySelector('#dr_u').value.trim(),k=d.querySelector('#dr_k').value.trim(),p=d.querySelector('#dr_p').value,p2=d.querySelector('#dr_p2').value;
+    if(!PUV.test(u))return alert('La dirección debe ser la de la aplicación web: https://script.google.com/macros/s/…/exec');
+    if(k.length<16)return alert('La clave debe tener al menos 16 caracteres.');
+    if(p.length<8)return alert('La contraseña de copias debe tener al menos 8 caracteres.');if(p!==p2)return alert('Las contraseñas de copias no coinciden.');
+    toast('Probando conexión…',6e4);try{const j=await drvTry({u,k},'ping');await pteSet({u,k,p});d.remove();drvUI();toast('Conectado · '+j.folder,3500)}catch(e){toast('');alert(drvErr(e))}};
+}
+async function drvTest(){const c=await pteGet();if(!c)return alert('No hay conexión guardada.');toast('Probando conexión…',6e4);try{const j=await drvTry(c,'ping');toast('');alert('Conexión correcta ✓\nCarpeta en Drive: '+j.folder)}catch(e){toast('');alert(drvErr(e))}}
+async function drvOff(){if(!confirm('¿Desconectar Drive de este aparato? Las copias que ya están en Drive no se borran.'))return;if(!await gate('Para desconectar'))return;localStorage.removeItem(SPX+'_pte');PTE=null;drvUI();toast('Desconectado');}
+const BRIDGE="/**\n * PUENTE DRIVE PARA COPIAS CIFRADAS \u00b7 versi\u00f3n 1\n *\n * Qu\u00e9 hace: recibe trozos de archivos YA CIFRADOS por la app y los guarda en\n *   Mi unidad / Apps / Backups / <carpeta de la app> / <copia> / 0001.part, 0002.part\u2026\n * Seguridad:\n *   - Todo va por HTTPS (script.google.com no admite HTTP).\n *   - La clave del puente (SECRET) NO viaja nunca, ni en la URL ni en el cuerpo:\n *     cada petici\u00f3n lleva una firma HMAC-SHA256 que se calcula con ella.\n *   - Hora y n\u00famero de un solo uso (nonce): una petici\u00f3n capturada no se puede repetir.\n *   - El contenido ya llega cifrado de extremo a extremo (AES-GCM con tu contrase\u00f1a maestra):\n *     ni el puente ni Google pueden leerlo.\n * Clave SECRET: Configuraci\u00f3n del proyecto (engranaje) > Propiedades de la secuencia de\n *   comandos > A\u00f1adir propiedad: nombre SECRET, valor = la clave que genera la app (m\u00edn. 16).\n * Implementaci\u00f3n: Implementar > Nueva implementaci\u00f3n > Aplicaci\u00f3n web >\n *   Ejecutar como: Yo \u00b7 Qui\u00e9n tiene acceso: Cualquier usuario.\n */\nconst VERSION = 1;\nconst ROOT = ['Apps', 'Backups'];\nconst SKEW = 600000;       // margen de hora: 10 min\nconst MAXD = 6000000;      // m\u00e1x. caracteres base64 por petici\u00f3n (~4,5 MB)\nconst SUB = '_subiendo_';  // prefijo de copias a medio subir\nconst ID = /^[0-9A-Za-z_-]{6,80}$/;\n\nfunction doGet() { return out_({ ok: 0, e: 'post' }); }\n\nfunction out_(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\nfunction hex_(b) {\n  return b.map(function (x) { return ('0' + (x & 255).toString(16)).slice(-2); }).join('');\n}\nfunction sha_(s) {\n  return hex_(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, s, Utilities.Charset.UTF_8));\n}\nfunction same_(a, b) {\n  if (a.length !== b.length) return false;\n  var r = 0;\n  for (var i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);\n  return r === 0;\n}\nfunction nm_(i) { return ('0000' + i).slice(-4) + '.part'; }\nfunction int_(x, a, b) { return typeof x === 'number' && (x | 0) === x && x >= a && x <= b; }\n\nfunction rootF_() {\n  var f = DriveApp.getRootFolder();\n  ROOT.forEach(function (n) {\n    var it = f.getFoldersByName(n);\n    f = it.hasNext() ? it.next() : f.createFolder(n);\n  });\n  return f;\n}\nfunction appF_(app) {\n  var r = rootF_(), it = r.getFoldersByName(app);\n  return it.hasNext() ? it.next() : r.createFolder(app);\n}\nfunction sub_(af, name, create) {\n  var it = af.getFoldersByName(name);\n  if (it.hasNext()) return it.next();\n  return create ? af.createFolder(name) : null;\n}\nfunction desc_(f) {\n  try { var d = JSON.parse(f.getDescription() || ''); return d && d.t ? d : null; } catch (x) { return null; }\n}\n\nfunction doPost(e) {\n  try {\n    var q;\n    try { q = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: 0, e: 'bad' }); }\n    if (!q || q.v !== 1 || typeof q.a !== 'string' || typeof q.app !== 'string' || typeof q.ts !== 'number' ||\n        typeof q.n !== 'string' || typeof q.ps !== 'string' || typeof q.s !== 'string') return out_({ ok: 0, e: 'bad' });\n    var sec = PropertiesService.getScriptProperties().getProperty('SECRET');\n    if (!sec || sec.length < 16) return out_({ ok: 0, e: 'nosecret' });\n    var d = typeof q.d === 'string' ? q.d : '';\n    if (d.length > MAXD) return out_({ ok: 0, e: 'big' });\n    // 1) firma (todo lo firmado es ASCII)\n    var msg = ['1', q.a, q.app, q.ts, q.n, q.ps, d ? sha_(d) : ''].join('|');\n    var sig = hex_(Utilities.computeHmacSha256Signature(msg, sec));\n    if (!same_(sig, q.s)) { Utilities.sleep(1500); return out_({ ok: 0, e: 'auth' }); }\n    // 2) hora y repetici\u00f3n\n    if (Math.abs(Date.now() - q.ts) > SKEW) return out_({ ok: 0, e: 'ts' });\n    var cache = CacheService.getScriptCache();\n    if (!/^[0-9a-f]{32}$/.test(q.n) || cache.get('n' + q.n)) return out_({ ok: 0, e: 'rep' });\n    cache.put('n' + q.n, '1', 1500);\n    if (!/^[a-z0-9_-]{2,40}$/.test(q.app)) return out_({ ok: 0, e: 'app' });\n    var p;\n    try { p = JSON.parse(q.ps); } catch (x) { return out_({ ok: 0, e: 'bad' }); }\n    if (!p || typeof p !== 'object') p = {};\n    // 3) acci\u00f3n (de una en una)\n    var lock = LockService.getScriptLock();\n    if (!lock.tryLock(25000)) return out_({ ok: 0, e: 'busy' });\n    try { return act_(q.a, q.app, p, d); } finally { try { lock.releaseLock(); } catch (x) { } }\n  } catch (err) {\n    return out_({ ok: 0, e: 'int', m: String(err && err.message || err).slice(0, 120) });\n  }\n}\n\nfunction act_(a, app, p, d) {\n  var af, sf, it, f, i;\n  switch (a) {\n    case 'ping':\n      appF_(app);\n      return out_({ ok: 1, v: VERSION, folder: ROOT.join('/') + '/' + app });\n\n    case 'put':\n      if (!ID.test(p.id || '') || !int_(p.i, 1, 9999) || !d) return out_({ ok: 0, e: 'bad' });\n      af = appF_(app);\n      sf = sub_(af, SUB + p.id, true);\n      it = sf.getFilesByName(nm_(p.i));\n      while (it.hasNext()) it.next().setTrashed(true);\n      f = sf.createFile(Utilities.newBlob(Utilities.base64Decode(d), 'application/octet-stream', nm_(p.i)));\n      if (typeof p.sz === 'number' && f.getSize() !== p.sz) { f.setTrashed(true); return out_({ ok: 0, e: 'sz' }); }\n      return out_({ ok: 1, i: p.i });\n\n    case 'fin': {\n      if (!ID.test(p.id || '') || !int_(p.total, 1, 9999) || typeof p.size !== 'number') return out_({ ok: 0, e: 'bad' });\n      af = appF_(app);\n      sf = sub_(af, SUB + p.id, false);\n      if (!sf) { // \u00bfya estaba terminada? (respuesta perdida en un reintento)\n        var fin = sub_(af, p.id, false), ds = fin && desc_(fin);\n        return ds && ds.t === p.total && ds.s === p.size ? out_({ ok: 1, again: 1 }) : out_({ ok: 0, e: 'nf' });\n      }\n      var n = 0, sum = 0, seen = {};\n      it = sf.getFiles();\n      while (it.hasNext()) {\n        f = it.next();\n        var nm = f.getName();\n        if (/^\\d{4}\\.part$/.test(nm)) { seen[nm] = 1; n++; sum += f.getSize(); }\n      }\n      for (i = 1; i <= p.total; i++) if (!seen[nm_(i)]) return out_({ ok: 0, e: 'miss', m: 'falta ' + nm_(i) });\n      if (n !== p.total || sum !== p.size) return out_({ ok: 0, e: 'miss', m: n + '/' + p.total + ' trozos \u00b7 ' + sum + '/' + p.size + ' bytes' });\n      sf.setDescription(JSON.stringify({ t: p.total, s: p.size, n: String(p.name || '').slice(0, 120), d: new Date().toISOString() }));\n      it = af.getFoldersByName(p.id);\n      while (it.hasNext()) { var old = it.next(); if (desc_(old)) old.setTrashed(true); }\n      sf.setName(p.id);\n      var tr = retain_(af, int_(p.keep, 2, 50) ? p.keep : 10);\n      clean_(af);\n      return out_({ ok: 1, trashed: tr });\n    }\n\n    case 'list': {\n      af = appF_(app);\n      var r = [];\n      it = af.getFolders();\n      while (it.hasNext()) {\n        f = it.next();\n        if (f.getName().indexOf(SUB) === 0) continue;\n        var dd = desc_(f);\n        if (dd) r.push({ id: f.getName(), t: dd.t, s: dd.s, n: dd.n, d: f.getDateCreated().toISOString() });\n      }\n      r.sort(function (x, y) { return x.d < y.d ? 1 : -1; });\n      return out_({ ok: 1, l: r });\n    }\n\n    case 'get':\n      if (!ID.test(p.id || '') || !int_(p.i, 1, 9999)) return out_({ ok: 0, e: 'bad' });\n      af = appF_(app);\n      sf = sub_(af, p.id, false);\n      if (!sf || !desc_(sf)) return out_({ ok: 0, e: 'nf' });\n      it = sf.getFilesByName(nm_(p.i));\n      if (!it.hasNext()) return out_({ ok: 0, e: 'nf' });\n      return out_({ ok: 1, i: p.i, d: Utilities.base64Encode(it.next().getBlob().getBytes()) });\n\n    case 'del':\n      if (!ID.test(p.id || '')) return out_({ ok: 0, e: 'bad' });\n      af = appF_(app);\n      sf = sub_(af, p.id, false);\n      if (!sf || !desc_(sf)) return out_({ ok: 0, e: 'nf' });\n      sf.setTrashed(true);\n      return out_({ ok: 1 });\n  }\n  return out_({ ok: 0, e: 'bad' });\n}\n\n// Solo toca copias creadas por este puente (las que llevan descripci\u00f3n propia).\nfunction retain_(af, keep) {\n  var a = [], it = af.getFolders(), f;\n  while (it.hasNext()) { f = it.next(); if (f.getName().indexOf(SUB) !== 0 && desc_(f)) a.push(f); }\n  a.sort(function (x, y) { return y.getDateCreated() - x.getDateCreated(); });\n  var k = 0;\n  for (var i = keep; i < a.length; i++) { a[i].setTrashed(true); k++; }\n  return k;\n}\n// Copias a medio subir de hace m\u00e1s de un d\u00eda: a la papelera.\nfunction clean_(af) {\n  var it = af.getFolders(), f;\n  while (it.hasNext()) {\n    f = it.next();\n    if (f.getName().indexOf(SUB) === 0 && Date.now() - f.getDateCreated().getTime() > 864e5) f.setTrashed(true);\n  }\n}\n";
+function drvHelp(){const d=modal(`<b>Cómo crear el puente (una sola vez para todas tus apps)</b><ol style="padding-left:18px;font-size:.88rem;line-height:1.45"><li>Si ya lo tienes funcionando con otras apps, <b>no hace falta nada más</b>: en «Conectar» usa la misma dirección y clave.</li><li>Si no: entra en <b>script.google.com</b> con la cuenta de Google que usas solo para copias › <b>Nuevo proyecto</b> › pega el código (botón de abajo).</li><li>Engranaje <b>Configuración del proyecto</b> › <b>Propiedades de la secuencia de comandos</b> › añade <b>SECRET</b> con la clave.</li><li><b>Implementar › Nueva implementación › Aplicación web</b>: ejecutar como <b>Yo</b>, acceso <b>Cualquier usuario</b>. Autoriza los permisos.</li><li>Copia la dirección que termina en <b>/exec</b>.</li></ol><div class="row"><button class="btn pri" id="h_c">Copiar código del puente</button><button class="btn" id="h_x">Cerrar</button></div>`);
+  d.querySelector('#h_c').onclick=()=>copyTxt(BRIDGE);d.querySelector('#h_x').onclick=()=>d.remove();}
+
+/* tarjeta en Ajustes */
+function drvUI(){const el=$('#drvBox');if(!el)return;
+  el.innerHTML=pteOn()?`<p class="hint">Conectado · carpeta Apps/Backups/${DAPP}<br>Este aparato: <b>${esc(myDev())}</b> · última subida desde aquí: ${PTE.last?fmtDate(Date.parse(PTE.last)):'nunca'}</p>
+    <div class="row" style="flex-wrap:wrap;margin-top:8px"><button class="btn pri" id="dv_up">☁️⬆ Subir a Drive</button><button class="btn" id="dv_ls">☁️⬇ Traer de Drive</button></div>
+    <div class="grid2"><label>Nombre de este aparato<input type="text" id="dv_dev" maxlength="20" value="${esc(myDev())}"></label><label>Conservar en Drive las últimas<input type="number" id="dv_keep" min="2" max="50" value="${PTE.keep||10}"></label></div>
+    <label class="chk"><input type="checkbox" id="dv_auto" ${PTE.auto?'checked':''}> Subir sola al entrar cuando toque el aviso de copia (no recomendado si usas la app en varios aparatos)</label>
+    <div class="row" style="flex-wrap:wrap"><button class="btn" id="dv_t">Probar conexión</button><button class="btn" id="dv_c">Cambiar datos</button><button class="btn" id="dv_h">${PTE.cid?'Volver a activar huella':'Activar huella'}</button><button class="btn danger" id="dv_o">Desconectar</button></div>
+    <div class="row" style="margin-top:6px"><button class="btn" id="dv_help">Cómo crear el puente</button></div>`
+  :`<p class="hint">Sube copias cifradas a tu Drive y tráelas cuando quieras (tú decides cuándo: nada se sube solo). Se cifran aquí con tu contraseña de copias antes de salir: Drive solo ve datos ilegibles.</p>
+    <div class="row" style="flex-wrap:wrap;margin-top:8px"><button class="btn pri" id="dv_c">Conectar con Drive</button><button class="btn" id="dv_ls">Traer de Drive (aparato nuevo)</button></div>
+    <div class="row" style="margin-top:6px"><button class="btn" id="dv_help">Cómo crear el puente</button></div>`;
+  const on=(id,f)=>{const b=el.querySelector('#'+id);if(b)b.onclick=f;};
+  on('dv_up',drvUp);on('dv_ls',drvList);on('dv_t',drvTest);on('dv_c',drvConn);on('dv_h',drvHuella);on('dv_o',drvOff);on('dv_help',drvHelp);
+  const dv=el.querySelector('#dv_dev');if(dv)dv.onchange=()=>{pteSave({dev:cleanDev(dv.value)});dv.value=myDev();toast('Guardado');};
+  const kp=el.querySelector('#dv_keep');if(kp)kp.onchange=()=>{pteSave({keep:Math.max(2,Math.min(50,Math.floor(+kp.value)||10))});toast('Guardado');};
+  const au=el.querySelector('#dv_auto');if(au)au.onchange=()=>{pteSave({auto:au.checked});};
+}
+/* SP:fin */
 
 /* ---------- Arranque ---------- */
 async function loadState(){
