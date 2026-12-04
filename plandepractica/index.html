@@ -1,1 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plan de práctica</title>
+<meta name="theme-color" content="#1f2a44">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root{
+    --bg:#f4f1ea; --card:#fff; --ink:#1f2a44; --muted:#6b7280;
+    --guit:#c8562d; --guit-soft:#fbe9e1;
+    --teo:#2f6f8f; --teo-soft:#e0eff6;
+    --ok:#2e7d4f; --line:#e5e0d6;
+    --acc:var(--guit); --acc-soft:var(--guit-soft);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+  body.teo{--acc:var(--teo);--acc-soft:var(--teo-soft)}
+  .wrap{max-width:560px;margin:0 auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}
+  header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 14px}
+  h1{font-size:1.25rem;margin:0}
+  .ver{font-size:.75rem;color:var(--muted)}
+  button{font:inherit;cursor:pointer;border:0;border-radius:14px}
+  .hidden{display:none!important}
 
+  /* Inicio */
+  .choice{display:block;width:100%;text-align:left;padding:22px 20px;margin-bottom:14px;
+    background:var(--card);border-left:8px solid var(--c);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .choice b{display:block;font-size:1.3rem;margin-bottom:4px;color:var(--c)}
+  .choice span{color:var(--muted);font-size:.95rem}
+  .banner{background:#e3f3e8;color:var(--ok);padding:12px 14px;border-radius:12px;margin-bottom:14px;font-weight:600}
+
+  /* Sesión */
+  .back{background:transparent;color:var(--muted);padding:8px 4px;font-size:.95rem}
+  .now{background:var(--card);border-radius:18px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.08);
+    border-top:6px solid var(--acc);text-align:center}
+  .now .tag{display:inline-block;background:var(--acc-soft);color:var(--acc);font-weight:600;
+    font-size:.8rem;padding:3px 10px;border-radius:99px}
+  .now h2{margin:10px 0 4px;font-size:1.35rem}
+  .now p{margin:0 0 6px;color:var(--muted)}
+  .clock{font-size:4.2rem;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:1px;margin:6px 0}
+  .clock.done{color:var(--ok)}
+  .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s linear}
+  .msg{min-height:1.4em;margin-top:10px;font-weight:600;color:var(--ok)}
+  .actions{display:flex;gap:10px;margin-top:14px}
+  .main{flex:1;background:var(--acc);color:#fff;font-size:1.2rem;font-weight:700;padding:16px}
+  .sec{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:16px 14px;font-weight:600}
+
+  .list{margin-top:18px}
+  .list h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+  .item{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);
+    padding:12px 14px;margin-bottom:8px;border:2px solid transparent}
+  .item .st{width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;
+    font-size:.9rem;font-weight:700;background:var(--line);color:var(--muted)}
+  .item .tx{flex:1;min-width:0}
+  .item .tx b{display:block}
+  .item .tx small{color:var(--muted)}
+  .item .min{font-weight:700;color:var(--muted);white-space:nowrap}
+  .item.next{border-color:var(--acc)}
+  .item.next .st{background:var(--acc);color:#fff}
+  .item.cur{background:var(--acc-soft);border-color:var(--acc)}
+  .item.cur .st{background:var(--acc);color:#fff}
+  .item.done{opacity:.6}
+  .item.done .st{background:var(--ok);color:#fff}
+  .hint{font-size:.85rem;color:var(--muted);margin:4px 2px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- INICIO -->
+  <section id="home">
+    <header><h1>🎸 Plan de práctica</h1><span class="ver">v1.0.0</span></header>
+    <div id="banner" class="banner hidden"></div>
+    <button class="choice" style="--c:var(--guit)" data-part="guit">
+      <b>Práctica con guitarra</b><span>5 bloques · 60 min</span>
+    </button>
+    <button class="choice" style="--c:var(--teo)" data-part="teo">
+      <b>Teoría</b><span>4 bloques · 40 min · móvil, sin guitarra</span>
+    </button>
+  </section>
+
+  <!-- SESIÓN -->
+  <section id="session" class="hidden">
+    <header>
+      <button class="back" id="btnBack">‹ Inicio</button>
+      <h1 id="partTitle"></h1>
+      <span class="ver">v1.0.0</span>
+    </header>
+
+    <div class="now">
+      <span class="tag" id="nowTag"></span>
+      <h2 id="nowName"></h2>
+      <p id="nowDesc"></p>
+      <div class="clock" id="clock">00:00</div>
+      <div class="bar"><i id="barFill"></i></div>
+      <div class="msg" id="msg"></div>
+      <div class="actions">
+        <button class="sec hidden" id="btnSkip">Terminar</button>
+        <button class="main" id="btnMain">Comenzar</button>
+      </div>
+    </div>
+
+    <div class="list">
+      <h3>Bloques</h3>
+      <div id="items"></div>
+      <p class="hint">Si quieres cambiar el orden, toca un bloque pendiente antes de continuar.</p>
+    </div>
+  </section>
+</div>
+
+<script>
+const PARTS = {
+  guit: { title: "Práctica con guitarra", blocks: [
+    { min: 2,  name: "Afinar",                    desc: "Afinar las 6 cuerdas", app: "Afinador" },
+    { min: 8,  name: "Calentamiento y técnica",   desc: "Ejercicios de dedos y mano derecha, sin prisa", app: "Gimnasio" },
+    { min: 10, name: "Cambios de acorde",         desc: "Los pares de acordes de la pieza del día", app: "Gimnasio / Metrónomo" },
+    { min: 30, name: "Pieza del día",             desc: "Trabajo a fondo, por trozos pequeños", app: "Editor / Bucles" },
+    { min: 10, name: "Repaso",                    desc: "Tocar de principio a fin otra pieza, sin parar aunque falle", app: "" }
+  ]},
+  teo: { title: "Teoría", blocks: [
+    { min: 10, name: "Solfeo",                    desc: "Leer notas en clave de Sol y ubicarlas en el mástil", app: "Solfeo" },
+    { min: 10, name: "Ritmos",                    desc: "Leer ritmos: dar palmas o decirlos en voz alta con el metrónomo", app: "Ritmos" },
+    { min: 10, name: "Estudio de la pieza del día", desc: "Estudiar la partitura de la pieza del día", app: "Editor / Teoría" },
+    { min: 10, name: "Curso de teoría",           desc: "Avanzar en el curso de teoría", app: "Teoría" }
+  ]}
+};
+
+const $ = id => document.getElementById(id);
+let S = null;          // estado de la sesión
+let tick = null, wakeLock = null, audio = null;
+
+/* ---------- Sonido ---------- */
+function initAudio(){
+  try{
+    if(!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+    if(audio.state === "suspended") audio.resume();
+  }catch(e){}
+}
+function beep(freq, start, dur){
+  const o = audio.createOscillator(), g = audio.createGain();
+  o.type = "sine"; o.frequency.value = freq;
+  g.gain.setValueAtTime(0.0001, start);
+  g.gain.exponentialRampToValueAtTime(0.6, start + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+  o.connect(g).connect(audio.destination);
+  o.start(start); o.stop(start + dur + 0.05);
+}
+function alarm(final){
+  try{
+    initAudio();
+    const t = audio.currentTime + 0.05;
+    const seq = final ? [660, 880, 1100, 1320] : [880, 880, 880];
+    seq.forEach((f, i) => beep(f, t + i * 0.35, 0.28));
+  }catch(e){}
+  if(navigator.vibrate) navigator.vibrate(final ? [300,150,300,150,600] : [300,150,300,150,300]);
+}
+
+/* ---------- Pantalla encendida mientras corre el tiempo ---------- */
+async function keepAwake(on){
+  try{
+    if(on && "wakeLock" in navigator && !wakeLock){
+      wakeLock = await navigator.wakeLock.request("screen");
+      wakeLock.addEventListener("release", () => { wakeLock = null; });
+    }else if(!on && wakeLock){ await wakeLock.release(); wakeLock = null; }
+  }catch(e){}
+}
+document.addEventListener("visibilitychange", () => {
+  if(document.visibilityState === "visible"){
+    if(S && S.status === "running") keepAwake(true);
+    update();
+  }
+});
+
+/* ---------- Utilidades ---------- */
+const fmt = ms => {
+  const s = Math.max(0, Math.ceil(ms / 1000));
+  return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+};
+const firstPending = () => S.blocks.findIndex((b, i) => !S.done[i]);
+
+/* ---------- Navegación ---------- */
+function openPart(key){
+  initAudio();
+  const p = PARTS[key];
+  S = { key, title: p.title, blocks: p.blocks, done: p.blocks.map(() => false),
+        cur: -1, next: 0, status: "idle", endAt: 0, left: 0 };
+  document.body.classList.toggle("teo", key === "teo");
+  $("partTitle").textContent = p.title;
+  $("home").classList.add("hidden");
+  $("session").classList.remove("hidden");
+  $("msg").textContent = "";
+  render();
+}
+function goHome(bannerText){
+  clearInterval(tick); tick = null; keepAwake(false);
+  S = null;
+  document.body.classList.remove("teo");
+  $("session").classList.add("hidden");
+  $("home").classList.remove("hidden");
+  const b = $("banner");
+  if(bannerText){ b.textContent = bannerText; b.classList.remove("hidden"); }
+  else b.classList.add("hidden");
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Temporizador ---------- */
+function startBlock(i){
+  initAudio();
+  S.cur = i; S.status = "running";
+  S.endAt = Date.now() + S.blocks[i].min * 60000;
+  $("msg").textContent = "";
+  runTick(); keepAwake(true); render();
+}
+function runTick(){
+  clearInterval(tick);
+  tick = setInterval(update, 250);
+}
+function pause(){
+  S.left = S.endAt - Date.now(); S.status = "paused";
+  clearInterval(tick); keepAwake(false); render();
+}
+function resume(){
+  S.endAt = Date.now() + S.left; S.status = "running";
+  runTick(); keepAwake(true); render();
+}
+function finishBlock(){
+  clearInterval(tick); tick = null; keepAwake(false);
+  S.done[S.cur] = true;
+  const nxt = firstPending();
+  if(nxt === -1){
+    alarm(true);
+    const t = S.title;
+    S.status = "end"; render();
+    $("msg").textContent = "¡Parte terminada!";
+    setTimeout(() => goHome("✓ " + t + " completada. ¡Bien hecho!"), 2500);
+    return;
+  }
+  alarm(false);
+  S.status = "waiting"; S.next = nxt;
+  $("msg").textContent = "¡Tiempo! Pulsa Continuar cuando estés listo.";
+  render();
+}
+function update(){
+  if(!S) return;
+  if(S.status === "running" && Date.now() >= S.endAt){ finishBlock(); return; }
+  renderClock();
+}
+
+/* ---------- Pintado ---------- */
+function renderClock(){
+  let ms, total;
+  const idx = S.status === "running" || S.status === "paused" ? S.cur
+            : (S.status === "waiting" || S.status === "end") ? S.cur : S.next;
+  total = S.blocks[idx].min * 60000;
+  if(S.status === "running") ms = S.endAt - Date.now();
+  else if(S.status === "paused") ms = S.left;
+  else if(S.status === "waiting" || S.status === "end") ms = 0;
+  else ms = total;
+  $("clock").textContent = fmt(ms);
+  $("clock").classList.toggle("done", S.status === "waiting" || S.status === "end");
+  $("barFill").style.width = (100 * (1 - ms / total)) + "%";
+}
+function render(){
+  // Bloque mostrado arriba: el que corre / el que acaba de terminar / el siguiente
+  const showIdx = (S.status === "running" || S.status === "paused") ? S.cur
+                : S.status === "end" ? S.cur : S.next;
+  const b = S.blocks[showIdx];
+  const tagIdx = (S.status === "waiting") ? S.next : showIdx;
+  const tb = S.blocks[tagIdx];
+
+  if(S.status === "waiting"){
+    // Termina un bloque: muestra el siguiente con el contador a 00:00
+    $("nowTag").textContent = "Siguiente: bloque " + (S.next + 1) + " · " + tb.min + " min" + (tb.app ? " · " + tb.app : "");
+    $("nowName").textContent = tb.name;
+    $("nowDesc").textContent = tb.desc;
+  }else{
+    $("nowTag").textContent = "Bloque " + (showIdx + 1) + " de " + S.blocks.length + " · " + b.min + " min" + (b.app ? " · " + b.app : "");
+    $("nowName").textContent = b.name;
+    $("nowDesc").textContent = b.desc;
+  }
+  renderClock();
+
+  const main = $("btnMain"), skip = $("btnSkip");
+  main.classList.remove("hidden");
+  switch(S.status){
+    case "idle":    main.textContent = "Comenzar"; break;
+    case "running": main.textContent = "Pausa"; break;
+    case "paused":  main.textContent = "Reanudar"; break;
+    case "waiting": main.textContent = "Continuar"; break;
+    case "end":     main.classList.add("hidden"); break;
+  }
+  skip.classList.toggle("hidden", !(S.status === "running" || S.status === "paused"));
+
+  // Lista
+  const box = $("items"); box.innerHTML = "";
+  S.blocks.forEach((bl, i) => {
+    const el = document.createElement("button");
+    el.className = "item";
+    let mark = i + 1;
+    if(S.done[i]){ el.classList.add("done"); mark = "✓"; }
+    else if(i === S.cur && (S.status === "running" || S.status === "paused")){ el.classList.add("cur"); mark = "▶"; }
+    else if(i === S.next && (S.status === "idle" || S.status === "waiting")) el.classList.add("next");
+    el.innerHTML = `<span class="st">${mark}</span>
+      <span class="tx"><b>${bl.name}</b><small>${bl.desc}</small></span>
+      <span class="min">${bl.min} min</span>`;
+    el.addEventListener("click", () => pickBlock(i));
+    box.appendChild(el);
+  });
+}
+function pickBlock(i){
+  if(!S || S.done[i]) return;
+  if(S.status === "idle" || S.status === "waiting"){
+    S.next = i; render();
+  }
+}
+
+/* ---------- Botones ---------- */
+$("btnMain").addEventListener("click", () => {
+  if(!S) return;
+  if(S.status === "idle" || S.status === "waiting") startBlock(S.next);
+  else if(S.status === "running") pause();
+  else if(S.status === "paused") resume();
+});
+$("btnSkip").addEventListener("click", () => {
+  if(S && (S.status === "running" || S.status === "paused")) finishBlock();
+});
+$("btnBack").addEventListener("click", () => {
+  const started = S && S.done.some(Boolean) || (S && (S.status === "running" || S.status === "paused"));
+  if(started && !confirm("¿Salir de esta parte? Se perderá el progreso de la sesión.")) return;
+  goHome();
+});
+document.querySelectorAll(".choice").forEach(btn =>
+  btn.addEventListener("click", () => openPart(btn.dataset.part)));
+
+/* ---------- PWA ---------- */
+if("serviceWorker" in navigator){
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+</script>
+</body>
+</html>
