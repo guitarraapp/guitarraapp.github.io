@@ -2,7 +2,7 @@
 
 Súbeme este archivo junto con la app cada vez que sigamos.
 
-- **Versión actual:** 2.0.0 · 5/12/2026
+- **Versión actual:** 2.0.1 · 5/12/2026 (2.0.1: el Entrenador auditivo ya está publicado)
 - **Dónde vive:** `guitarraapp.github.io/plandepractica/` (app instalable). También aparece en la home (`/home`), arriba del todo.
 - **Qué es:** el «director» de tus apps de guitarra. Te dice qué toca hoy, con qué canción y con qué app; controla el tiempo de cada bloque; anota lo que haces en un diario; y prepara el prompt para que la IA te haga un plan nuevo cuando lo necesites.
 
@@ -73,7 +73,7 @@ Súbeme este archivo junto con la app cada vez que sigamos.
 | `teoria` | Teoría | `/teoria/` |
 | `bucles` | Bucles | `/loop/` |
 | `partituras` | Partituras | `/editorpartituras/` (cambiar `u` en `CAT` cuando pase a `/partituras/`) |
-| `oido` | Entrenador auditivo | `/oido/` · **marcado `pend:1`**: se muestra como «aún no publicada». Cuando la publiques, quita `pend:1` en `CAT` |
+| `oido` | Entrenador auditivo | `/oido/` (publicado en la 2.0.1; su práctica del día: `/oido/#hoy`) |
 
 ## 4. Pruebas hechas (navegador automático, móvil 390 × 844): 48 de 48 bien
 
@@ -108,7 +108,6 @@ Súbeme este archivo junto con la app cada vez que sigamos.
 5. **Más › Conectar con Drive** con la dirección y clave de tu puente (las mismas de las demás apps) y sube una copia: debe aparecer `Apps/Backups/plandepractica`.
 
 ## 5. Pendiente / ideas
-- Cuando exista el **Entrenador auditivo**, quitar `pend:1` de `oido` en `CAT` (y en la home, `soon:1`).
 - Más adelante (si lo pides): enlaces que abran la otra app ya con el contenido cargado (requiere tocar cada app), gráfica de minutos por semana.
 
 ## 6. Parámetros que no cambian
@@ -116,7 +115,7 @@ Súbeme este archivo junto con la app cada vez que sigamos.
 | Qué | Valor |
 |---|---|
 | Base de datos | `planpracticaDB` versión 1 (almacenes `kv`, `songs`, `plans`, `log`, `ideas`). En `kv`: `prefs`, `bk`, `form`, `instr`, `live` (sesión a medias), `init` |
-| Caché | prefijo `planpractica-` (`planpractica-v2-0-0`). Borra la de la 1.0 (`planpractica-v1.0.0`) y nada más |
+| Caché | prefijo `planpractica-` (`planpractica-v2-0-1`). Borra la de la 1.0 (`planpractica-v1.0.0`) y nada más |
 | Copia | JSON `{app:"planpractica", ver, v:1, date, data:{songs, plans, log, ideas, prefs, form, instr}}`. El diario no cuenta como «cambio» para el aviso (si no, lo pediría cada día); el aviso por meses lo cubre |
 | Puente de Drive | Bloque SP literal de Ritmos 3.0 (solo cambia la línea de constantes) · carpeta `Apps/Backups/plandepractica` · prefijo `pp` · base `pp_pte_db` (clave del dispositivo `dev` y conexión cifrada `pp_pte`) · cabecera `PPENC1` · copias `planpractica_v<versión>_completa_cifrada_<fecha>.gdc` |
 | CSP | Solo la propia app y Google (`script.google.com`, `*.googleusercontent.com`) |

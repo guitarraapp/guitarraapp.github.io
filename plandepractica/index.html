@@ -172,7 +172,7 @@ input[type=range]{width:100%}
    diario + prompts para la IA + copia cifrada en Drive (puente).
    Datos: solo IndexedDB propia «planpracticaDB». Nada en localStorage.
    ====================================================================== */
-const VER='2.0.0',APP='planpractica',FN='planpractica',APPS=[APP];
+const VER='2.0.1',APP='planpractica',FN='planpractica',APPS=[APP];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let TT=0;function toast(m,ms=2200){const t=$('#toast');clearTimeout(TT);if(!m){t.hidden=true;return}t.textContent=m;t.hidden=false;TT=setTimeout(()=>t.hidden=true,ms)}
@@ -197,7 +197,7 @@ const CAT={
  teoria:{n:'Teoría',u:'../teoria/',d:'teoría de guitarra: escalas, acordes, CAGED y un itinerario de estudio'},
  bucles:{n:'Bucles',u:'../loop/',d:'repetir un fragmento de un vídeo de YouTube, más lento si hace falta'},
  partituras:{n:'Partituras',u:'../editorpartituras/',d:'ver y practicar las partituras y tablaturas de las piezas, con bucles y cursor de práctica'},
- oido:{n:'Entrenador auditivo',u:'../oido/',d:'entrenamiento auditivo: intervalos, acordes mayores y menores, grados y progresiones (en preparación; puedes incluirlo)',pend:1}
+ oido:{n:'Entrenador auditivo',u:'../oido/#hoy',d:'entrenamiento auditivo con itinerario: agudo/grave, acorde mayor o menor, intervalos ascendentes, descendentes y armónicos, afinar de oído, grados de la escala y tipos de acorde; tiene «práctica del día» de 5-20 min (enlace directo ../oido/#hoy)'}
 };
 const EST={aprendiendo:'Aprendiendo',puliendo:'Puliendo',mantenimiento:'Mantenimiento',pausa:'En pausa'};
 const ROL={estudio:{n:'Pieza del día',st:['aprendiendo','puliendo']},repaso:{n:'Pieza de repaso',st:['mantenimiento','puliendo']}};
