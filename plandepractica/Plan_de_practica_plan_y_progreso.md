@@ -2,7 +2,7 @@
 
 Súbeme este archivo junto con la app cada vez que sigamos.
 
-- **Versión actual:** 2.0.1 · 5/12/2026 (2.0.1: el Entrenador auditivo ya está publicado)
+- **Versión actual:** 2.0.2 · 5/12/2026 (2.0.1: el Entrenador auditivo ya está publicado; 2.0.2: la IA sabe que ese entrenador ya tiene progresiones, dictado y micrófono)
 - **Dónde vive:** `guitarraapp.github.io/plandepractica/` (app instalable). También aparece en la home (`/home`), arriba del todo.
 - **Qué es:** el «director» de tus apps de guitarra. Te dice qué toca hoy, con qué canción y con qué app; controla el tiempo de cada bloque; anota lo que haces en un diario; y prepara el prompt para que la IA te haga un plan nuevo cuando lo necesites.
 
@@ -115,7 +115,7 @@ Súbeme este archivo junto con la app cada vez que sigamos.
 | Qué | Valor |
 |---|---|
 | Base de datos | `planpracticaDB` versión 1 (almacenes `kv`, `songs`, `plans`, `log`, `ideas`). En `kv`: `prefs`, `bk`, `form`, `instr`, `live` (sesión a medias), `init` |
-| Caché | prefijo `planpractica-` (`planpractica-v2-0-1`). Borra la de la 1.0 (`planpractica-v1.0.0`) y nada más |
+| Caché | prefijo `planpractica-` (`planpractica-v2-0-2`). Borra la de la 1.0 (`planpractica-v1.0.0`) y nada más |
 | Copia | JSON `{app:"planpractica", ver, v:1, date, data:{songs, plans, log, ideas, prefs, form, instr}}`. El diario no cuenta como «cambio» para el aviso (si no, lo pediría cada día); el aviso por meses lo cubre |
 | Puente de Drive | Bloque SP literal de Ritmos 3.0 (solo cambia la línea de constantes) · carpeta `Apps/Backups/plandepractica` · prefijo `pp` · base `pp_pte_db` (clave del dispositivo `dev` y conexión cifrada `pp_pte`) · cabecera `PPENC1` · copias `planpractica_v<versión>_completa_cifrada_<fecha>.gdc` |
 | CSP | Solo la propia app y Google (`script.google.com`, `*.googleusercontent.com`) |
