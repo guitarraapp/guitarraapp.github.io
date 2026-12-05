@@ -1,1 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob: https://script.google.com https://*.googleusercontent.com; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<title>Entrenador auditivo</title>
+<meta name="theme-color" content="#3f3d8f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+:root{--bg:#f3f2f8;--card:#fff;--ink:#22223a;--muted:#6b6b85;--line:#e3e1ee;--acc:#4f4bc4;--acc2:#7b78e0;--soft:#ebeafc;--ok:#2e7d4f;--oks:#e2f4e8;--bad:#b42318;--bads:#fdecea;--warn:#a15c00}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent;line-height:1.45}
+.wrap{max-width:640px;margin:0 auto;padding:12px 14px calc(84px + env(safe-area-inset-bottom))}
+body.nonav .wrap{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+.hd{display:flex;align-items:center;gap:8px;margin:4px 0 12px}.hd h1{font-size:1.22rem;margin:0;flex:1;min-width:0}.ver{font-size:.75rem;color:var(--muted)}
+.back{color:var(--muted);text-decoration:none;font-size:1.4rem;padding:0 6px 0 0;background:none;border:0}
+h3.sub{font-size:.83rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:18px 0 8px}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+a{color:var(--acc)}
+.dim{color:var(--muted);font-size:.9rem;margin:4px 0}.mu{color:var(--muted);font-size:.85rem;line-height:1.4;margin:6px 0}
+.card,.sec{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(20,20,60,.07)}
+.sec>b{display:block;font-size:1.02rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:12px;min-height:42px;padding:0 14px;font-size:.95rem;font-weight:600;text-decoration:none;color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn.sm{min-height:34px;padding:0 10px;font-size:.85rem;border-radius:10px}.btn:disabled{opacity:.4}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+label{display:block;font-size:.86rem;color:var(--muted);margin:10px 0 3px}
+input[type=text],input[type=number],select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;font-size:16px}
+textarea{min-height:80px;resize:vertical}input[type=number]{max-width:9em}
+.chk{display:flex;align-items:flex-start;gap:8px;color:var(--ink);font-size:.95rem;margin:8px 0}.chk input{width:20px;height:20px;margin:1px 0 0;flex:none}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.seg button{flex:1;padding:9px 6px;font-size:.9rem}.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+.banner{background:var(--oks);color:var(--ok);padding:12px 14px;border-radius:12px;margin-bottom:12px;font-weight:600}
+/* inicio */
+.hero{display:block;width:100%;text-align:left;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border-radius:18px;padding:18px;margin-bottom:12px;box-shadow:0 4px 14px rgba(79,75,196,.3)}
+.hero b{display:block;font-size:1.35rem}.hero span{opacity:.92}
+.et{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border-radius:14px;padding:12px;margin-bottom:8px;box-shadow:0 1px 2px rgba(20,20,60,.06);text-decoration:none;color:inherit}
+.et .no{width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--line);color:var(--muted)}
+.et.cur .no{background:var(--acc);color:#fff}.et.done .no{background:var(--ok);color:#fff}.et.soon{opacity:.5}
+.et .tx{flex:1;min-width:0}.et .tx b{display:block}
+.pb{height:7px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:5px}.pb i{display:block;height:100%;background:var(--acc)}
+.pb.ok i{background:var(--ok)}
+/* ejercicio */
+.q{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 1px 3px rgba(20,20,60,.08);text-align:center}
+.q .ttl{font-weight:700;font-size:1.05rem}.q .ask{color:var(--muted);margin:4px 0 10px}
+.play{width:96px;height:96px;border-radius:50%;background:var(--acc);color:#fff;font-size:2.4rem;display:inline-grid;place-items:center;margin:6px 0 12px;box-shadow:0 4px 14px rgba(79,75,196,.35)}
+.play.on{animation:pulse 1s infinite}@keyframes pulse{50%{transform:scale(1.06)}}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opts.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opt{background:var(--soft);border:2px solid transparent;border-radius:14px;min-height:56px;padding:8px;font-weight:700;font-size:1rem;color:var(--ink)}
+.opt small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.opt.ok{background:var(--oks);border-color:var(--ok);color:var(--ok)}.opt.bad{background:var(--bads);border-color:var(--bad);color:var(--bad)}
+.opt:disabled{cursor:default}
+.fb{min-height:1.4em;margin:12px 0 4px;font-weight:600}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.fb small{display:block;font-weight:500;color:var(--muted);margin-top:3px}
+.ref{background:var(--soft);border-radius:10px;padding:6px 10px;margin:6px 0;font-size:.9rem;display:inline-block}
+.stline{display:flex;justify-content:space-between;color:var(--muted);font-size:.85rem;margin-top:10px}
+.lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.lv button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 11px;font-size:.85rem}.lv button.on{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}.lv button:disabled{opacity:.35}
+/* lección */
+.lec h3{font-size:1.05rem;margin:16px 0 4px}.lec p{margin:6px 0}
+.ex{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--acc);color:var(--acc);border-radius:99px;padding:3px 11px;margin:3px 4px 3px 0;font-weight:600;font-size:.88rem;background:#fff}
+.lt{width:100%;border-collapse:collapse;font-size:.9rem;margin:8px 0}.lt td,.lt th{border-top:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}.lt th{color:var(--muted);font-weight:600;font-size:.8rem}
+.tip{background:#fff7e6;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:.93rem}
+/* progreso */
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat div{background:var(--card);border-radius:14px;padding:10px;text-align:center;box-shadow:0 1px 2px rgba(20,20,60,.06)}.stat b{display:block;font-size:1.3rem}.stat span{font-size:.78rem;color:var(--muted)}
+.bars{display:flex;align-items:flex-end;gap:3px;height:70px;margin-top:8px}.bars div{flex:1;background:var(--acc2);border-radius:4px 4px 0 0;min-height:2px}
+.bl{display:flex;justify-content:space-between;color:var(--muted);font-size:.72rem;margin-top:3px}
+.it{display:flex;align-items:center;gap:8px;font-size:.9rem;margin-top:6px}.it span:first-child{width:9.5em;flex:none}.it .pb{flex:1;margin:0}.it b{width:3.2em;text-align:right;font-size:.85rem}
+.idea{background:var(--card);border-radius:14px;padding:10px 12px;margin-top:8px;box-shadow:0 1px 2px rgba(20,20,60,.06)}.idea .t{white-space:pre-wrap;word-break:break-word}.idea.done .t{color:var(--muted);text-decoration:line-through}.idea .m{display:flex;gap:6px;align-items:center;margin-top:6px;color:var(--muted);font-size:.8rem}.idea .m span{flex:1}
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:20}
+nav a{flex:1;max-width:140px;text-align:center;text-decoration:none;color:var(--muted);font-size:.75rem;padding:7px 0 8px;font-weight:600}nav a b{display:block;font-size:1.25rem;line-height:1.2;font-weight:400}nav a.on{color:var(--ink)}
+body.nonav nav{display:none}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 84px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 16px;border-radius:12px;font-weight:600;font-size:.92rem;z-index:90;max-width:90vw;text-align:center}
+#sh{position:fixed;inset:0;background:#000a;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px}
+.shb{background:var(--card);color:var(--ink);border-radius:16px;padding:16px;width:min(480px,94vw);max-height:88vh;overflow:auto}.shb h3{margin-top:0}
+.shb input{width:100%;height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:16px;padding:0 12px;margin-top:6px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.btns button{border:1px solid var(--line);background:var(--card);border-radius:12px;min-height:42px;padding:0 14px;font-size:.92rem}.btns button:first-child{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}
+.shb .card{margin-top:8px;border:1px solid var(--line);box-shadow:none}
+input[type=range]{width:100%}
+</style>
+</head>
+<body>
+<div class="wrap"><main id="main"></main></div>
+<nav id="nav"><a href="#" data-r=""><b>🏠</b>Inicio</a><a href="#prog" data-r="prog"><b>📈</b>Progreso</a><a href="#mas" data-r="mas"><b>⚙️</b>Más</a></nav>
+<div id="toast" hidden></div>
+<div id="sh" hidden><div class="shb" id="shBody"></div></div>
+<script>
+'use strict';
+/* ======================================================================
+   ENTRENADOR AUDITIVO · v1.0.0 (fase 1: etapas 0 a 6)
+   Itinerario desde cero con lección, ejercicios adaptativos y progreso.
+   Sonidos: biblioteca común ../sonidos/ (guitarra de nailon y piano).
+   Datos: solo IndexedDB propia «oidoDB». Nada en localStorage.
+   ====================================================================== */
+const VER='1.0.0',APP='oido',FN='oido',APPS=[APP];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let TT=0;function toast(m,ms=2200){const t=$('#toast');clearTimeout(TT);if(!m){t.hidden=true;return}t.textContent=m;t.hidden=false;TT=setTimeout(()=>t.hidden=true,ms)}
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const DAY=864e5,pad=n=>String(n).padStart(2,'0');
+const dayKey=t=>{const d=new Date(t);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const fmtMin=s=>{const m=Math.round((s||0)/60);return m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+(m%60)+' min':'')};
+const str=(v,m)=>typeof v==='string'?v.trim().slice(0,m):'';
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[Math.floor(Math.random()*a.length)];
+const pct=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
 
+/* ---------- Teoría: nombres ---------- */
+const NN=['Do','Do♯','Re','Re♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'],NA=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const nName=m=>`${NN[((m%12)+12)%12]} (${NA[((m%12)+12)%12]})`;
+const IV={1:'2.ª menor',2:'2.ª mayor',3:'3.ª menor',4:'3.ª mayor',5:'4.ª justa',6:'Tritono',7:'5.ª justa',8:'6.ª menor',9:'6.ª mayor',10:'7.ª menor',11:'7.ª mayor',12:'Octava'};
+const ACO={M:{n:'Mayor',s:[0,4,7],f:'alegre, luminoso, estable'},m:{n:'Menor',s:[0,3,7],f:'triste, oscuro, melancólico'},'7':{n:'Séptima',s:[0,4,7,10],f:'mayor con tensión que pide resolver; blues'},maj7:{n:'Séptima mayor',s:[0,4,7,11],f:'suave, soñador; jazz y bossa nova'},m7:{n:'Menor séptima',s:[0,3,7,10],f:'triste pero suave, relajado'},dim:{n:'Disminuido',s:[0,3,6],f:'tenso, inestable, de misterio'},sus4:{n:'Suspendido 4',s:[0,5,7],f:'sin 3.ª: queda «en el aire» y pide ir al mayor'},aug:{n:'Aumentado',s:[0,4,8],f:'inquieto, de sueño o de cuento'}};
+const DEG={1:{n:'1',l:'tónica',s:0},2:{n:'2',l:'supertónica',s:2},3:{n:'3',l:'mediante',s:4},4:{n:'4',l:'subdominante',s:5},5:{n:'5',l:'dominante',s:7},6:{n:'6',l:'superdominante',s:9},7:{n:'7',l:'sensible',s:11}};
+const SCALE=[0,2,4,5,7,9,11];
+
+/* ---------- Canciones de referencia (editables en Más › Referencias) ---------- */
+const REF_DEF={
+ a1:'Tiburón: las dos notas del tema',a2:'Cumpleaños feliz: 2.ª y 3.ª nota («-ple-a-»)',a3:'Smoke on the Water (Deep Purple): las dos primeras notas del riff',a4:'When the Saints Go Marching In: las dos primeras notas',
+ a5:'Marcha nupcial (Wagner): las dos primeras notas',a6:'Los Simpson (sintonía): las dos primeras notas',a7:'Star Wars (tema principal): el gran salto del principio',a8:'El golpe («The Entertainer», Scott Joplin): el salto hacia arriba del comienzo',
+ a9:'Brindis de La Traviata (Verdi): las dos primeras notas',a10:'Star Trek (serie original): las dos primeras notas',a11:'Take On Me (a-ha): el salto agudo del estribillo',a12:'El mago de Oz, «Over the Rainbow»: las dos primeras notas',
+ d1:'Para Elisa (Beethoven): las dos primeras notas',d2:'Yesterday (The Beatles): las dos primeras notas',d3:'Hey Jude (The Beatles): las dos primeras notas',d4:'5.ª sinfonía de Beethoven: «ta-ta-ta-tááán»',
+ d5:'',d6:'',d7:'Los Picapiedra (sintonía): las dos primeras notas',d8:'',d9:'',d10:'',d11:'',d12:''};
+
+/* ======================================================================
+   SONIDO: muestras reales de la biblioteca común ../sonidos/
+   (mismo formato que el acompañamiento del editor de partituras)
+   ====================================================================== */
+const SBASE=new URL('../sonidos/',document.baseURI).href;
+const TRIM={nylon:3,piano:18},INS={nylon:'Guitarra',piano:'Piano'};
+let AC=null,OUT=null,MAN=null,SMP={},LIVE=[];
+function ac(){try{if(!AC){AC=new(window.AudioContext||window.webkitAudioContext)();const c=AC.createDynamicsCompressor();c.threshold.value=-10;c.ratio.value=4;OUT=AC.createGain();OUT.connect(c);c.connect(AC.destination)}if(AC.state==='suspended')AC.resume();OUT.gain.value=Math.max(.1,Math.min(1.5,P.vol))}catch(e){AC=null}return AC}
+async function loadIns(id){if(SMP[id])return SMP[id];SMP[id]=(async()=>{
+ if(!MAN){const r=await fetch(SBASE+'sonidos.json',{cache:'no-cache'});if(!r.ok)throw'sinson';MAN=await r.json();if(!MAN||!Array.isArray(MAN.instruments)||!(MAN.sr>0))throw'sinson'}
+ const ins=MAN.instruments.find(i=>i.id===id);if(!ins||!/^[a-z0-9_]+\.wav$/.test(ins.file)||!Array.isArray(ins.zones))throw'sinson';
+ const r=await fetch(SBASE+ins.file+'?v='+(+MAN.version||1));if(!r.ok)throw'sinson';const ab=await r.arrayBuffer();
+ if(ab.byteLength>60e6||String.fromCharCode(...new Uint8Array(ab,0,4))!=='RIFF')throw'sinson';
+ const buf=await ac().decodeAudioData(ab);return{ins,buf,sr:MAN.sr,norm:10**((-ins.norm+(TRIM[id]||0))/20),dec:new Map()}})().catch(e=>{delete SMP[id];throw e});return SMP[id]}
+function decayOf(S,z){if(S.dec.has(z))return S.dec.get(z);const d=S.buf.getChannelData(0),R=S.buf.sampleRate,k=R/S.sr,a0=Math.round(z.off*k),end=Math.round((z.off+(z.ls??z.len))*k);
+ const rms=(i0,i1)=>{let q=0,n=0;for(let i=Math.max(a0,i0);i<Math.min(end,i1);i++){q+=d[i]*d[i];n++}return n?10*Math.log10(q/n+1e-12):-120};
+ const T=(end-a0)/R,w=Math.min(.1,T/6);let rate=8;if(T>.25){const t1=Math.min(.12,T/4),t2=T-w,db1=rms(a0+Math.round(t1*R),a0+Math.round((t1+w)*R)),db2=rms(a0+Math.round(t2*R),end);if(t2>t1)rate=(db1-db2)/(t2-t1)}
+ rate=Math.min(40,Math.max(5,rate||8));S.dec.set(z,rate);return rate}
+/* una nota: midi, inicio, duración (s), cents de desafinación */
+function noteS(S,m,t,dur,cents,vel){const ctx=AC;let zs=S.ins.zones.filter(z=>m>=z.lo&&m<=z.hi);if(!zs.length){const nr=S.ins.zones.reduce((b,z)=>{const dd=m<z.lo?z.lo-m:m-z.hi;return!b||dd<b.d?{z,d:dd}:b},null);if(nr)zs=[nr.z]}
+ for(const z of zs){const s=ctx.createBufferSource();s.buffer=S.buf;const rate=2**((m-z.root+z.tune/100+(cents||0)/100)/12);s.playbackRate.value=rate;
+  const g=ctx.createGain(),lvl=Math.min(8,Math.pow(vel||.8,1.5)*10**(z.db/20)*S.norm);g.gain.setValueAtTime(lvl,t);s.connect(g);g.connect(OUT);
+  const lp=z.ls!=null;if(lp){s.loop=true;s.loopStart=(z.off+z.ls)/S.sr;s.loopEnd=(z.off+z.le)/S.sr;s.start(t,z.off/S.sr)}else s.start(t,z.off/S.sr,z.len/S.sr);
+  const tEnd=t+(lp?z.ls:z.len)/S.sr/rate;if(lp)g.gain.setTargetAtTime(0,tEnd,8.686/decayOf(S,z));else g.gain.setTargetAtTime(0,Math.max(t,tEnd-.12),.04);
+  const rel=Math.max(.05,Math.min(z.rel||.3,1)),off=t+dur;g.gain.setTargetAtTime(0,off,rel/4);s.stop(off+rel*2+.05);LIVE.push(s)}}
+/* sonido de reserva (si aún no se han podido cargar las muestras) */
+function noteSyn(m,t,dur,cents){const ctx=AC,f=440*2**((m-69+(cents||0)/100)/12);[[1,.5,'triangle'],[2,.18,'sine'],[3,.08,'sine']].forEach(([k,a,ty])=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type=ty;o.frequency.value=f*k;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(a*.5,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+Math.min(dur+.4,2.5));o.connect(g).connect(OUT);o.start(t);o.stop(t+dur+.5);LIVE.push(o)})}
+function stopAll(){LIVE.forEach(s=>{try{s.stop()}catch(e){}});LIVE=[]}
+/* ev = [{t, n:[midi…], d, c:cents}] ; devuelve la duración total */
+async function playEv(ev,inst){const ctx=ac();if(!ctx)return 0;stopAll();let S=null;if(!SMP[inst])toast('Cargando sonidos…',4000);
+ try{S=await Promise.race([loadIns(inst),new Promise((_,rj)=>setTimeout(()=>rj('lento'),9000))]);toast('')}catch(e){if(!playEv.warned){playEv.warned=1;toast('No se pudieron cargar los sonidos: uso un sonido sencillo',3500)}}
+ const t0=ctx.currentTime+.06;let end=0;for(const e of ev){for(const m of e.n){S?noteS(S,m,t0+e.t,e.d,e.c,e.v):noteSyn(m,t0+e.t,e.d,e.c)}end=Math.max(end,e.t+e.d)}return end}
+const mel=(ns,step,d)=>ns.map((n,i)=>({t:i*step,n:[n],d:d||step*1.1}));
+const blk=(ns,t,d)=>({t,n:ns,d});
+const stp=()=>P.spd==='lento'?1.25:.85;
+const chordEv=(r,s)=>{const st=stp()*.5,a=s.map((x,i)=>({t:i*st,n:[r+x],d:st*1.2}));a.push(blk(s.map(x=>r+x),s.length*st+.35,1.8));return a};
+function cadence(k){const C=[[[0,4,7],-12],[[0,5,9],-7],[[-1,2,7],-5],[[0,4,7],-12]],st=stp()*.85;return C.map(([v,b],i)=>blk([k+b,...v.map(x=>k+12+x)],i*st,st*.95))}
+
+/* ======================================================================
+   EJERCICIOS (motor común)
+   G = grupos que se van desbloqueando: elementos (items) o niveles (lv).
+   gen(g, pool) → { ans, ev, why, alt(id) → ev para comparar, extra }
+   ====================================================================== */
+const EX={
+ e0a:{et:0,n:'¿Cuál es más aguda?',ask:'Suenan dos notas. ¿Cuál es más aguda?',lv:1,
+  G:[{a:7,b:12,t:'Muy separadas'},{a:4,b:6,t:'Separadas'},{a:2,b:3,t:'Cercanas'},{a:1,b:1,t:'A un semitono'}],
+  opts:()=>[['1','La primera'],['2','La segunda']],
+  gen(L){const d=ri(L.a,L.b),r=ri(50,66),up=Math.random()<.5,n2=up?r+d:r-d;return{ans:up?'2':'1',ev:mel([r,n2],stp()),why:`La ${up?'segunda':'primera'} estaba ${d} semitono${d>1?'s':''} (${d} traste${d>1?'s':''}) más aguda.`}}},
+ e0b:{et:0,n:'Sube, baja o igual',ask:'¿La segunda nota sube, baja o es igual?',lv:1,
+  G:[{a:5,b:12,t:'Saltos grandes'},{a:2,b:4,t:'Saltos medianos'},{a:1,b:2,t:'Saltos pequeños'}],
+  opts:()=>[['sube','Sube'],['baja','Baja'],['igual','Igual']],
+  gen(L){const k=Math.random()<.25?'igual':pick(['sube','baja']),d=k==='igual'?0:ri(L.a,L.b),r=ri(52,66),n2=k==='sube'?r+d:r-d;return{ans:k,ev:mel([r,n2],stp()),why:k==='igual'?'Era la misma nota dos veces.':`${k==='sube'?'Subía':'Bajaba'} ${d} semitono${d>1?'s':''}.`}}},
+ e1:{et:1,n:'Mayor o menor',ask:'Suena un acorde (primero nota a nota y luego junto). ¿Es mayor o menor?',
+  G:[['M','m']],lab:k=>[ACO[k].n,ACO[k].f.split(',')[0]],
+  gen(k){const r=ri(48,59),q={ans:String(k),ev:chordEv(r,ACO[k].s),why:`Era ${nName(r)} ${ACO[k].n.toLowerCase()}: la 3.ª está a ${ACO[k].s[1]} semitonos de la fundamental.`};q.alt=x=>chordEv(r,ACO[x].s);return q}},
+ e2:{et:2,n:'Intervalos ascendentes',ask:'Suenan dos notas, la segunda más aguda. ¿Qué intervalo es?',
+  G:[[12,7],[5],[4,3],[2,1],[9,8],[10,11],[6]],lab:k=>[IV[k],k+' st'],ref:'a',
+  gen(k){const r=ri(48,62),q={ans:String(k),ev:mel([r,r+k],stp()),why:`${nName(r)} → ${nName(r+k)}: ${k} semitono${k>1?'s':''} = ${k} traste${k>1?'s':''} en la misma cuerda.`};q.alt=x=>mel([r,r+(+x)],stp());return q}},
+ e3:{et:3,n:'Afinar de oído',ask:'Suena una nota y luego otra casi igual (y después las dos juntas). ¿La segunda está más alta o más baja?',lv:1,
+  G:[{c:40,t:'40 cents'},{c:25,t:'25 cents'},{c:15,t:'15 cents'},{c:10,t:'10 cents'},{c:6,t:'6 cents'}],
+  opts:()=>[['alta','Más alta'],['baja','Más baja']],
+  gen(L){const r=pick([45,50,55,59,64]),s=Math.random()<.5?1:-1,c=s*L.c,st=1.3;return{ans:s>0?'alta':'baja',ev:[{t:0,n:[r],d:st},{t:st+.2,n:[r],d:st,c},{t:2*st+.6,n:[r],d:2.2},{t:2*st+.6,n:[r],d:2.2,c}],
+   why:`La segunda estaba ${L.c} cents ${s>0?'más alta':'más baja'} (un semitono son 100 cents). Al sonar juntas, el «temblor» era la desafinación.`}}},
+ e4:{et:4,n:'Grados de la escala',ask:'Suena una cadencia que marca la tonalidad y luego una nota. ¿Qué grado es?',
+  G:[[1,5],[3],[4],[2],[6],[7]],lab:k=>[DEG[k].n,DEG[k].l],
+  gen(k){const key=pick([48,50,52,53,55,57]),cad=cadence(key),t1=4*stp()*.85+.5,m=key+12+DEG[k].s,q={ans:String(k),ev:[...cad,{t:t1,n:[m],d:1.8}],
+   why:`Tonalidad de ${NN[key%12]} mayor: era ${nName(m)}, el grado ${k} (${DEG[k].l}). Escucha cómo vuelve a casa.`};
+   const path=deg=>{const out=[];let d=deg;if(d===1)return[0];if(d>=5){while(d<=7){out.push(SCALE[d-1]);d++}out.push(12)}else{while(d>=1){out.push(SCALE[d-1]);d--}}return out};
+   q.after=()=>mel(path(k).map(x=>key+12+x),.45,.5);q.alt=x=>[...cad,{t:t1,n:[key+12+DEG[x].s],d:1.8}];return q}},
+ e5d:{et:5,n:'Intervalos descendentes',ask:'Suenan dos notas, la segunda más grave. ¿Qué intervalo es?',
+  G:[[12,7],[5],[4,3],[2,1],[9,8],[10,11],[6]],lab:k=>[IV[k],k+' st'],ref:'d',
+  gen(k){const r=ri(60,72),q={ans:String(k),ev:mel([r,r-k],stp()),why:`${nName(r)} → ${nName(r-k)}: baja ${k} semitono${k>1?'s':''}.`};q.alt=x=>mel([r,r-(+x)],stp());return q}},
+ e5h:{et:5,n:'Intervalos armónicos',ask:'Suenan dos notas a la vez. ¿Qué intervalo es?',
+  G:[[12,7],[5],[4,3],[2,1],[9,8],[10,11],[6]],lab:k=>[IV[k],k+' st'],
+  gen(k){const r=ri(50,62),q={ans:String(k),ev:[blk([r,r+k],0,2.2)],why:`${nName(r)} y ${nName(r+k)} a la vez (${k} semitonos).`};q.after=()=>mel([r,r+k],.5,.6);q.alt=x=>[blk([r,r+(+x)],0,2.2)];return q}},
+ e6:{et:6,n:'Tipos de acorde',ask:'Suena un acorde (nota a nota y luego junto). ¿De qué tipo es?',
+  G:[['M','m','7'],['maj7'],['m7'],['dim'],['sus4'],['aug']],lab:k=>[ACO[k].n,ACO[k].s.join('-')],
+  gen(k){const r=ri(48,58),q={ans:String(k),ev:chordEv(r,ACO[k].s),why:`Era ${nName(r)} ${ACO[k].n.toLowerCase()}: ${ACO[k].f}.`};q.alt=x=>chordEv(r,ACO[x].s);return q}}
+};
+const ET=[
+ {n:'El sonido',d:'Agudo y grave, subir y bajar',ex:['e0a','e0b'],t:'1 semana'},
+ {n:'Mayor y menor',d:'El acorde «alegre» y el «triste»',ex:['e1'],t:'2-4 semanas'},
+ {n:'Intervalos ascendentes',d:'Distancias entre dos notas, subiendo',ex:['e2'],t:'2-3 meses'},
+ {n:'Afinar de oído',d:'Notar si algo está alto o bajo',ex:['e3'],t:'en paralelo'},
+ {n:'Grados: la «casa» de la música',d:'Oído funcional: cada nota respecto a la tónica',ex:['e4'],t:'2-3 meses'},
+ {n:'Intervalos al revés y a la vez',d:'Descendentes y armónicos',ex:['e5d','e5h'],t:'en paralelo con la 4'},
+ {n:'Más tipos de acorde',d:'7.ª, maj7, m7, disminuido, sus4, aumentado',ex:['e6'],t:'1-2 meses'},
+ {n:'Progresiones',d:'Oír los cambios de acorde (fase 2)',ex:[],soon:1},
+ {n:'Dictado y sacar de oído',d:'Melodías cortas, cantar y tocar con micrófono (fase 2)',ex:[],soon:1}];
+const itemsOf=id=>EX[id].lv?[]:EX[id].G.flat().map(String);
+const labOf=(id,k)=>EX[id].lv?(EX[id].opts().find(o=>o[0]===k)||[k,k])[1]:EX[id].lab(isNaN(k)?k:+k)[0];
+
+/* ---------- Base de datos propia ---------- */
+const DBN='oidoDB';let DB=null;
+function dbOpen(){return new Promise(r=>{try{const q=indexedDB.open(DBN,1);q.onupgradeneeded=()=>{const d=q.result;if(!d.objectStoreNames.contains('kv'))d.createObjectStore('kv');for(const s of ['prog','log','ideas'])if(!d.objectStoreNames.contains(s))d.createObjectStore(s,{keyPath:'id'})};q.onsuccess=()=>{DB=q.result;r(DB)};q.onerror=()=>r(null)}catch(e){r(null)}})}
+function tx(st,mode,fn){return new Promise((res,rej)=>{if(!DB)return res(null);let t;try{t=DB.transaction(st,mode)}catch(e){return rej(e)}const s=t.objectStore(st);let out;const q=fn(s);if(q)q.onsuccess=()=>{out=q.result};t.oncomplete=()=>res(out);t.onerror=t.onabort=()=>rej(t.error)})}
+const kvGet=k=>tx('kv','readonly',s=>s.get(k)),kvSet=(k,v)=>tx('kv','readwrite',s=>s.put(v,k));
+const getAll=st=>tx(st,'readonly',s=>s.getAll()).then(a=>a||[]);
+const put=(st,o)=>tx(st,'readwrite',s=>s.put(o)).catch(()=>{});
+const del=(st,id)=>tx(st,'readwrite',s=>s.delete(id)).catch(()=>{});
+const DEF={inst:'nylon',spd:'normal',vol:1,auto:true,dmin:10,bkM:1,bkC:1,drvAuto:false};
+let P={...DEF},BK={t:0,n:0},PR={},LOG=[],IDEAS=[],REF={...REF_DEF},BANNER='',EDIT=null;
+async function change(){BK.n=(BK.n||0)+1;await kvSet('bk',BK).catch(()=>{})}
+const savP=()=>kvSet('prefs',P).catch(()=>{});
+const newPr=id=>({id,g:0,max:0,rec:[],gn:0,it:{},conf:{},n:0,ok:0,done:false,last:0});
+const pr=id=>PR[id]||(PR[id]=newPr(id));
+const exDone=id=>pr(id).done,etDone=i=>ET[i].ex.length&&ET[i].ex.every(exDone);
+const etPct=i=>{const e=ET[i];if(!e.ex.length)return 0;return e.ex.reduce((a,id)=>{const p=pr(id),G=EX[id].G.length;return a+(p.done?1:Math.min(.95,(p.max+Math.min(1,p.gn/20)*pct(p.rec.slice(-20)))/G))},0)/e.ex.length};
+const curEt=()=>{const i=ET.findIndex((e,k)=>!e.soon&&!etDone(k));return i<0?null:i};
+
+/* ======================================================================
+   SESIÓN DE EJERCICIOS (un ejercicio suelto o la práctica del día)
+   ====================================================================== */
+let R=null; // {mode:'ej'|'hoy', id, q, ex, answered, n, ok, t0, tl, log, end, news:[]}
+function poolItems(id){const p=pr(id),E=EX[id];return E.G.slice(0,p.g+1).flat().map(String)}
+function chooseItem(id,prev){const p=pr(id),E=EX[id];if(E.lv)return null;const pool=poolItems(id),nw=E.G[p.g].map(String);
+ const w=pool.map(k=>{const s=p.it[k],er=s&&s.r.length?1-pct(s.r):.5;let x=1+3*er;if(nw.includes(k)&&p.gn<30&&p.g>0)x*=2;if(k===prev)x*=.4;return x});
+ let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<pool.length;i++){r-=w[i];if(r<=0)return pool[i]}return pool[pool.length-1]}
+function newQ(id){const E=EX[id],p=pr(id),prev=R&&R.q&&R.q.id===id?R.q.ans:null;let q;
+ if(E.lv)q=E.gen(E.G[p.g]);else{const k=chooseItem(id,prev);q=E.gen(isNaN(k)?k:+k)}
+ q.id=id;q.inst=P.inst==='alterna'?pick(['nylon','piano']):P.inst;q.opts=E.lv?E.opts():poolItems(id).map(k=>[k,...E.lab(isNaN(k)?k:+k)]);
+ q.resp=null;return q}
+function pickDaily(){const cur=[],rev=[];let seen=0;for(let i=0;i<ET.length;i++){const e=ET[i];if(e.soon)continue;if(etDone(i))e.ex.forEach(x=>rev.push(x));else if(seen<2){e.ex.forEach(x=>{if(!exDone(x))cur.push(x);else rev.push(x)});seen++}}
+ if(!cur.length&&!rev.length)return'e0a';const useRev=rev.length&&(!cur.length||Math.random()<.25);const L=useRev?rev:cur;
+ if(!useRev&&R&&R.q&&cur.includes(R.q.id)&&R.streak<6&&Math.random()<.75)return R.q.id;return pick(L)}
+function startRun(mode,id){stopAll();R={mode,id,q:null,answered:false,n:0,ok:0,t0:Date.now(),tl:Date.now(),log:null,news:[],streak:0,end:mode==='hoy'?Date.now()+P.dmin*60000:0,started:false};}
+async function nextQ(){if(!R)return;if(R.mode==='hoy'&&R.started&&Date.now()>=R.end){R.fin=true;render();return}
+ const id=R.mode==='hoy'?pickDaily():R.id;if(R.q&&R.q.id===id)R.streak++;else R.streak=0;R.q=newQ(id);R.answered=false;R.started=true;render();await hear()}
+let PLAYING=0;
+async function hear(ev){if(!R||!R.q)return;const b=$('#play');b&&b.classList.add('on');const tok=++PLAYING;const d=await playEv(ev||R.q.ev,R.q.inst);setTimeout(()=>{if(tok===PLAYING){const x=$('#play');x&&x.classList.remove('on')}},d*1000+150)}
+async function answer(k){if(!R||!R.q||R.answered)return;const q=R.q,ok=k===q.ans;R.answered=true;q.resp=k;R.n++;if(ok)R.ok++;
+ const now=Date.now(),dt=Math.min(60,(now-R.tl)/1000);R.tl=now;
+ const msg=record(q.id,q.ans,k,ok);if(msg)R.news.push(msg);
+ await saveLog(q.id,ok,dt);render();
+ if(ok&&q.after){setTimeout(()=>{if(R&&R.q===q)hear(q.after())},250)}
+ if(msg)toast(msg,3500);
+ if(ok&&P.auto){const wait=q.after?2600:1100;setTimeout(()=>{if(R&&R.q===q&&R.answered)nextQ()},wait)}}
+function record(id,ans,resp,ok){const p=pr(id),E=EX[id];p.n++;if(ok)p.ok++;p.rec.push(ok?1:0);if(p.rec.length>40)p.rec=p.rec.slice(-40);p.gn++;p.last=Date.now();
+ if(!E.lv){const s=p.it[ans]||(p.it[ans]={n:0,ok:0,r:[]});s.n++;if(ok)s.ok++;s.r.push(ok?1:0);if(s.r.length>10)s.r=s.r.slice(-10);if(!ok){const c=ans+'>'+resp;p.conf[c]=(p.conf[c]||0)+1}}
+ let msg='';if(p.gn>=20&&pct(p.rec.slice(-20))>=.85){
+  if(p.g<E.G.length-1){p.g++;p.max=Math.max(p.max,p.g);p.gn=0;msg=E.lv?`¡Nivel nuevo en «${E.n}»: ${E.G[p.g].t}!`:`¡Nuevo en «${E.n}»: ${E.G[p.g].map(k=>E.lab(k)[0]).join(', ')}!`}
+  else if(!p.done){p.done=true;msg=`✓ «${E.n}» dominado. ¡Enhorabuena!`;if(etDone(E.et))msg+=` Etapa «${ET[E.et].n}» superada.`}}
+ put('prog',p);if(msg)change();return msg}
+async function saveLog(id,ok,dt){if(!R.log){R.log={id:uid(),date:R.t0,day:dayKey(R.t0),mode:R.mode,secs:0,n:0,ok:0,ex:{}};LOG.push(R.log)}const L=R.log;L.secs=Math.round(L.secs+dt);L.n++;if(ok)L.ok++;const x=L.ex[id]||(L.ex[id]={n:0,ok:0});x.n++;if(ok)x.ok++;await put('log',L)}
+function endRun(){stopAll();PLAYING++;R=null}
+
+/* ======================================================================
+   LECCIONES (teoría básica con ejemplos que suenan)
+   ====================================================================== */
+const X=(k,t)=>`<button class="ex" data-a="demo" data-k="${k}">▶ ${t}</button>`;
+const DEMO={
+ grave:()=>mel([40,64],1.2,1.3),semi:()=>mel([64,65],.8),tono:()=>mel([60,62],.8),doce:()=>mel([60,61,62,63,64,65,66,67,68,69,70,71,72],.35,.4),
+ cmaj:()=>chordEv(48,ACO.M.s),emaj:()=>[blk([40,47,52,56,59,64],0,2.4)],emin:()=>[blk([40,47,52,55,59,64],0,2.4)],amaj:()=>[blk([45,52,57,61,64],0,2.4)],amin:()=>[blk([45,52,57,60,64],0,2.4)],
+ cesc:()=>mel([60,62,64,65,67,69,71,72],.45,.5),cad:()=>cadence(48),
+ bat1:()=>[{t:0,n:[57],d:3},{t:0,n:[57],d:3,c:40}],bat2:()=>[{t:0,n:[57],d:3},{t:0,n:[57],d:3,c:12}],bat3:()=>[{t:0,n:[57],d:3},{t:0,n:[57],d:3}],
+ cons:()=>[blk([55,62],0,1.6),blk([55,60],1.8,1.6),blk([55,59],3.6,1.6)],dis:()=>[blk([55,56],0,1.6),blk([55,66],1.8,1.6),blk([55,65],3.6,1.6)]};
+for(let k=1;k<=12;k++){DEMO['ia'+k]=()=>mel([60,60+k],.8);DEMO['id'+k]=()=>mel([72,72-k],.8);DEMO['ih'+k]=()=>[blk([60,60+k],0,2)]}
+for(const k in ACO)DEMO['ch'+k]=()=>chordEv(48,ACO[k].s);
+for(let k=1;k<=7;k++)DEMO['dg'+k]=()=>[...cadence(48),{t:4*stp()*.85+.5,n:[60+DEG[k].s],d:1.8}];
+const refTxt=(d,k)=>REF[d+k]?esc(REF[d+k]):'<span class="dim">— pon la tuya en Más › Referencias</span>';
+const LEC=[
+ ()=>`<h3>Qué es una nota</h3><p>El sonido es una vibración. Cuanto más rápido vibra la cuerda, más <b>aguda</b> suena la nota; cuanto más despacio, más <b>grave</b>. ${X('grave','6.ª cuerda al aire y 1.ª al aire')}</p>
+ <h3>Tono y semitono</h3><p>La distancia más pequeña entre dos notas es el <b>semitono</b>: en la guitarra, <b>un traste</b>. Dos semitonos forman un <b>tono</b> (dos trastes). ${X('semi','Semitono: Mi → Fa')} ${X('tono','Tono: Do → Re')}</p>
+ <h3>Las 12 notas</h3><p>Do · Do♯ · Re · Re♯ · Mi · Fa · Fa♯ · Sol · Sol♯ · La · La♯ · Si, y vuelta a empezar en Do, una <b>octava</b> más aguda. Entre Mi-Fa y entre Si-Do no hay nota intermedia: están a un semitono. En cifrado americano: C D E F G A B. ${X('doce','Las 12, traste a traste')}</p>
+ <div class="tip">💡 <b>Cómo practicar:</b> antes de responder, <b>canta o tararea</b> las dos notas en voz baja. Aunque desafines, acelera muchísimo el aprendizaje. Con auriculares se oye mejor.</div>`,
+ ()=>`<h3>Qué es un acorde</h3><p>Varias notas que suenan a la vez. El más básico, la <b>tríada</b>, tiene tres: la <b>fundamental</b> (la que da nombre), la <b>3.ª</b> y la <b>5.ª</b>. ${X('cmaj','Do mayor: nota a nota y junto')}</p>
+ <h3>Mayor o menor: solo cambia una nota</h3><p>La diferencia está en la <b>3.ª</b>: en el acorde <b>mayor</b> está a <b>4 semitonos</b> (4 trastes) de la fundamental; en el <b>menor</b>, a <b>3</b>. La 5.ª es igual en los dos.</p>
+ <p>En tu guitarra lo ves en Mi y Mim, o en La y Lam: solo cambia un dedo, el de la 3.ª. ${X('emaj','Mi')} ${X('emin','Mim')} ${X('amaj','La')} ${X('amin','Lam')}</p>
+ <div class="tip">💡 El mayor suena <b>luminoso, alegre, cerrado</b>; el menor, <b>triste, oscuro, melancólico</b>. Si dudas, busca con la voz la nota del medio: en el menor «se cae» un poco.</div>`,
+ ()=>`<h3>Qué es un intervalo</h3><p>La distancia entre dos notas, contada en semitonos (trastes). Si suenan una detrás de otra es <b>melódico</b> (ascendente o descendente); si suenan a la vez, <b>armónico</b>.</p>
+ <h3>Los 12 intervalos</h3><table class="lt"><tr><th>Intervalo</th><th>Trastes</th><th>Canción de referencia (subiendo)</th></tr>${Object.keys(IV).map(k=>`<tr><td>${X('ia'+k,IV[k])}</td><td>${k}</td><td>${refTxt('a',k)}</td></tr>`).join('')}</table>
+ <p>Se aprenden por grupos, empezando por los más distintos: octava y 5.ª; luego 4.ª; 3.ª mayor y menor; 2.ª mayor y menor; 6.ª; 7.ª; y el tritono. La app añade uno nuevo cuando aciertas el 85 % de las últimas 20.</p>
+ <div class="tip">💡 Al principio, «piensa» la canción de referencia y compara. Con el tiempo reconocerás el intervalo directamente. Las referencias se recuerdan mejor si son tuyas: cámbialas en Más › Referencias.</div>`,
+ ()=>`<h3>Dos notas casi iguales</h3><p>Cuando dos notas casi iguales suenan juntas se oye un «temblor» o <b>batimiento</b>: cuanto más lento, más cerca están. Cuando desaparece, están afinadas. ${X('bat1','Muy desafinadas')} ${X('bat2','Poco')} ${X('bat3','Afinadas')}</p>
+ <h3>El cent</h3><p>Un semitono se divide en 100 <b>cents</b>. Un oído entrenado nota 5-10 cents; empezamos por 40.</p>
+ <div class="tip">💡 Para afinar la guitarra de oído: el traste 5 de cada cuerda suena igual que la cuerda siguiente al aire (salvo la 3.ª cuerda, donde es el traste 4). Escucha el batimiento y gira la clavija hasta que desaparezca.</div>`,
+ ()=>`<h3>La tónica: la «casa»</h3><p>En una canción hay una nota que suena a reposo, a final: la <b>tónica</b>. Las demás notas se sienten respecto a ella. La <b>escala mayor</b> va así: tono, tono, semitono, tono, tono, tono, semitono. ${X('cesc','Escala de Do mayor')}</p>
+ <h3>Los 7 grados y lo que sugieren</h3><table class="lt"><tr><th>Grado</th><th>Nombre</th><th>Sensación</th></tr>
+ <tr><td>${X('dg1','1')}</td><td>Tónica</td><td>Reposo total, «en casa»</td></tr><tr><td>${X('dg2','2')}</td><td>Supertónica</td><td>Suspendida, quiere bajar al 1</td></tr><tr><td>${X('dg3','3')}</td><td>Mediante</td><td>Dulce y estable</td></tr>
+ <tr><td>${X('dg4','4')}</td><td>Subdominante</td><td>Quiere bajar al 3</td></tr><tr><td>${X('dg5','5')}</td><td>Dominante</td><td>Estable pero abierta</td></tr><tr><td>${X('dg6','6')}</td><td>Superdominante</td><td>Melancólica, baja al 5</td></tr><tr><td>${X('dg7','7')}</td><td>Sensible</td><td>Mucha tensión: sube al 1</td></tr></table>
+ <h3>El ejercicio</h3><p>Primero suena una <b>cadencia</b> (Do-Fa-Sol-Do, o la misma en otra tonalidad) que fija dónde está la casa. ${X('cad','Cadencia')} Luego suena una nota y dices qué grado es. Al acertar, la nota <b>vuelve a casa</b> paso a paso: escucha ese camino, es lo que más enseña.</p>
+ <div class="tip">💡 Esta es la habilidad más útil para sacar canciones de oído. Va despacio: es normal tardar semanas en distinguir el 1, el 3 y el 5.</div>`,
+ ()=>`<h3>Descendentes</h3><p>Los mismos intervalos, bajando. Suenan distinto y hay que aprenderlos aparte.</p><table class="lt"><tr><th>Intervalo</th><th>Referencia (bajando)</th></tr>${Object.keys(IV).map(k=>`<tr><td>${X('id'+k,IV[k])}</td><td>${refTxt('d',k)}</td></tr>`).join('')}</table>
+ <h3>Armónicos (a la vez)</h3><p>Las dos notas juntas. Las <b>consonancias</b> (octava, 5.ª, 4.ª, 3.ª, 6.ª) suenan fundidas; las <b>disonancias</b> (2.ª, 7.ª y tritono) «chocan». ${X('cons','Consonancias')} ${X('dis','Disonancias')}</p>
+ <div class="tip">💡 En los armónicos, intenta cantar por separado la nota grave y la aguda. Al acertar, la app te las toca una detrás de otra.</div>`,
+ ()=>`<h3>Más allá de mayor y menor</h3><p>Añadiendo o cambiando notas a la tríada salen otros colores. Las cifras son los semitonos desde la fundamental.</p>
+ <table class="lt"><tr><th>Acorde</th><th>Notas</th><th>Cómo suena</th></tr>${Object.keys(ACO).map(k=>`<tr><td>${X('ch'+k,ACO[k].n)}</td><td>${ACO[k].s.join('-')}</td><td>${ACO[k].f}</td></tr>`).join('')}</table>
+ <div class="tip">💡 El de <b>séptima</b> (Mi7, La7, Si7…) lo tocarás muchísimo: es el que «empuja» hacia el acorde siguiente. Escucha la nota de arriba, que choca un poco.</div>`];
+
+/* ======================================================================
+   PINTADO
+   ====================================================================== */
+function go(h){if(location.hash.slice(1)===h)render();else location.hash=h}
+addEventListener('hashchange',()=>{const r=location.hash.slice(1);if(R&&!(r.startsWith('ej=')&&R.mode==='ej')&&!(r==='hoy'&&R.mode==='hoy'))endRun();window.scrollTo(0,0);render()});
+function render(){const r=location.hash.slice(1),[route,arg]=r.split('=');document.body.classList.toggle('nonav',route==='ej'||route==='hoy');
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===(route==='ideas'||route==='refs'?'mas':route==='et'?'':route)));
+ const m=$('#main');m.innerHTML=route==='et'?vEt(+arg):route==='ej'?vRun('ej',arg):route==='hoy'?vRun('hoy'):route==='prog'?vProg():route==='mas'?vMas():route==='refs'?vRefs():route==='ideas'?vIdeas():vHome()}
+const hdr=(t,back)=>`<header class="hd">${back!=null?`<a class="back" href="#${back}">‹</a>`:''}<h1>${t}</h1><span class="ver">v${VER}</span></header>`;
+function weekSecs(){const ws=Date.now()-7*DAY;return LOG.filter(e=>e.date>=ws).reduce((a,e)=>a+e.secs,0)}
+function streak(){const d=new Set(LOG.map(e=>e.day));let t=Date.now(),n=0;if(!d.has(dayKey(t)))t-=DAY;while(d.has(dayKey(t))){n++;t-=DAY}return n}
+function vHome(){const c=curEt(),td=LOG.filter(e=>e.day===dayKey(Date.now())).reduce((a,e)=>a+e.secs,0);let h=hdr('👂 Entrenador auditivo');
+ if(BANNER){h+=`<div class="banner">${esc(BANNER)}</div>`;BANNER=''}
+ h+=`<a class="hero" href="#hoy" style="text-decoration:none"><b>▶ Práctica del día</b><span>${P.dmin} minutos · mezcla tu etapa actual con repaso de lo que más confundes${td?` · hoy llevas ${fmtMin(td)}`:''}</span></a>`;
+ if(c!=null)h+=`<p class="dim">Vas por la etapa ${c}: <b>${esc(ET[c].n)}</b>. ${streak()>1?'🔥 '+streak()+' días seguidos.':''}</p>`;
+ h+=`<h3 class="sub">Tu itinerario</h3>`+ET.map((e,i)=>{const dn=etDone(i),p=etPct(i),cls=e.soon?'soon':dn?'done':i===c?'cur':'';
+  return`<a class="et ${cls}" href="${e.soon?'#':'#et='+i}"><span class="no">${dn?'✓':i}</span><span class="tx"><b>${esc(e.n)}</b><span class="dim">${esc(e.d)}${e.t?' · '+e.t:''}</span>${e.soon?'':`<div class="pb ${dn?'ok':''}"><i style="width:${Math.round(p*100)}%"></i></div>`}</span><span>${e.soon?'⏳':'›'}</span></a>`}).join('');
+ return h+`<p class="mu">Las etapas no se bloquean: puedes entrar en cualquiera, pero el orden recomendado es este. Algunas van en paralelo (afinar de oído, y la 4 con la 5).</p>`}
+function vEt(i){const e=ET[i];if(!e||e.soon)return hdr('Etapa','');let h=hdr(`${i}. ${esc(e.n)}`,'')+`<div class="card lec">${LEC[i]()}</div><h3 class="sub">Ejercicios</h3>`;
+ h+=e.ex.map(id=>{const E=EX[id],p=pr(id),ac=p.rec.length?Math.round(pct(p.rec.slice(-20))*100):null;
+  return`<a class="et ${p.done?'done':''}" href="#ej=${id}"><span class="no">${p.done?'✓':'▶'}</span><span class="tx"><b>${esc(E.n)}</b><span class="dim">Nivel ${p.g+1} de ${E.G.length}${ac!=null?` · últimas: ${ac} %`:''} · ${p.n} respuestas</span><div class="pb ${p.done?'ok':''}"><i style="width:${Math.round((p.done?1:(p.max+Math.min(1,p.gn/20)*pct(p.rec.slice(-20)))/E.G.length)*100)}%"></i></div></span><span>›</span></a>`}).join('');
+ return h+`<p class="mu">Se supera un nivel al acertar el 85 % de las últimas 20 respuestas. Tiempo orientativo de la etapa: ${e.t}.</p>`}
+function vRun(mode,id){if(mode==='ej'&&!EX[id])return hdr('Ejercicio','');
+ if(!R||R.mode!==mode||(mode==='ej'&&R.id!==id))startRun(mode,id);
+ if(R.fin)return vFin();
+ if(!R.started){const E=mode==='ej'?EX[id]:null;return hdr(mode==='hoy'?'Práctica del día':esc(E.n),mode==='ej'?'et='+E.et:'')+`<div class="q"><p class="ask">${mode==='hoy'?`${P.dmin} minutos con ejercicios de tu etapa actual y repaso. Ponte auriculares si puedes y canta en voz baja antes de responder.`:esc(E.ask)}</p><button class="play" data-a="startQ" aria-label="Empezar">▶</button><p class="dim">Pulsa para empezar</p></div>`}
+ const q=R.q,E=EX[q.id],p=pr(q.id),okR=q.resp===q.ans;
+ const left=mode==='hoy'?Math.max(0,Math.ceil((R.end-Date.now())/60000)):0;
+ let h=hdr(mode==='hoy'?'Práctica del día':esc(E.n),mode==='ej'?'et='+E.et:'');
+ h+=`<div class="q">${mode==='hoy'?`<div class="ttl">${esc(E.n)}</div>`:''}<p class="ask">${esc(E.ask)}</p><button class="play" id="play" data-a="rep" aria-label="Escuchar otra vez">🔊</button>
+ <div class="opts ${q.opts.length===3||q.opts.length>4&&q.opts.length%3===0?'c3':''}">${q.opts.map((o,i)=>{let c='opt';if(R.answered){if(o[0]===q.ans)c+=' ok';else if(o[0]===q.resp)c+=' bad'}return`<button class="${c}" data-a="ans" data-k="${esc(o[0])}" ${R.answered?'disabled':''}>${esc(o[1])}${o[2]?`<small>${esc(o[2])}</small>`:''}</button>`}).join('')}</div>`;
+ if(R.answered){const ref=E.ref&&REF[E.ref+q.ans];h+=`<div class="fb ${okR?'ok':'bad'}">${okR?'✓ ¡Bien!':'✗ Era: '+esc(labOf(q.id,q.ans))}<small>${esc(q.why)}</small></div>${ref?`<div class="ref">🎵 ${esc(ref)}</div>`:''}
+  <div class="tools" style="justify-content:center;margin-top:8px"><button class="btn sm" data-a="rep">🔊 Otra vez</button>${!okR&&q.alt?`<button class="btn sm" data-a="cmp">🔊 Cómo sonaría «${esc(labOf(q.id,q.resp))}»</button>`:''}${q.after?`<button class="btn sm" data-a="aft">🔊 ${q.id==='e4'?'Vuelta a casa':'Nota a nota'}</button>`:''}<button class="btn pri" data-a="next">Siguiente ›</button></div>`}
+ h+=`<div class="stline"><span>${R.ok} de ${R.n} aciertos${mode==='hoy'?` · quedan ${left} min`:''}</span><span>${INS[q.inst]}</span></div></div>`;
+ if(mode==='ej')h+=`<div class="card"><b style="font-size:.95rem">Nivel</b><div class="lv">${E.G.map((g,i)=>`<button data-a="lvl" data-v="${i}" class="${p.g===i?'on':''}" ${i>p.max+1?'disabled':''} title="${esc(E.lv?g.t:g.map(k=>E.lab(k)[0]).join(', '))}">${i+1}${i===p.max+1?' 🔒':''}</button>`).join('')}</div><p class="mu">Nivel ${p.g+1}: ${esc(E.lv?E.G[p.g].t:poolItems(q.id).map(k=>E.lab(isNaN(k)?k:+k)[0]).join(', '))}. Pasas al siguiente al acertar el 85 % de las últimas 20 (llevas ${Math.min(20,p.gn)} de 20). Con 🔒 te lo saltas.</p></div>`;
+ return h}
+function vFin(){const L=R.log,ex=L?Object.entries(L.ex):[];return hdr('Práctica del día','')+`<div class="q"><div class="ttl" style="font-size:1.3rem">¡Hecho! 🎉</div><p class="ask">${R.n} preguntas · ${R.ok} aciertos (${R.n?Math.round(100*R.ok/R.n):0} %) · ${fmtMin(L?L.secs:0)}</p>
+ ${ex.map(([id,x])=>`<p class="dim">${esc(EX[id].n)}: ${x.ok}/${x.n}</p>`).join('')}${R.news.length?`<div class="banner">${R.news.map(esc).join('<br>')}</div>`:''}<div class="tools" style="justify-content:center"><button class="btn pri" data-a="more">5 minutos más</button><a class="btn" href="#">Terminar</a></div></div>`}
+
+/* ---------- Progreso ---------- */
+function vProg(){const tot=LOG.reduce((a,e)=>a+e.n,0),ok=LOG.reduce((a,e)=>a+e.ok,0);let h=hdr('📈 Progreso')+`<div class="stat"><div><b>${fmtMin(weekSecs())}</b><span>últimos 7 días</span></div><div><b>${streak()}</b><span>días seguidos</span></div><div><b>${tot?Math.round(100*ok/tot)+' %':'—'}</b><span>${tot} respuestas</span></div></div>`;
+ const days=[...Array(14)].map((_,i)=>{const k=dayKey(Date.now()-(13-i)*DAY);return LOG.filter(e=>e.day===k).reduce((a,e)=>a+e.secs,0)}),mx=Math.max(60,...days);
+ h+=`<div class="card"><b>Minutos al día · 2 semanas</b><div class="bars">${days.map(s=>`<div style="height:${Math.round(100*s/mx)}%" title="${fmtMin(s)}"></div>`).join('')}</div><div class="bl"><span>hace 13 días</span><span>hoy</span></div></div>`;
+ const conf=[];for(const id in PR){const E=EX[id];if(!E||E.lv)continue;for(const[c,n]of Object.entries(PR[id].conf)){const[a,b]=c.split('>');conf.push({id,a,b,n})}}conf.sort((x,y)=>y.n-x.n);
+ if(conf.length)h+=`<div class="card"><b>Lo que más confundes</b>${conf.slice(0,6).map(c=>`<div class="it"><span style="width:auto;flex:1">${esc(labOf(c.id,c.a))} → dijiste ${esc(labOf(c.id,c.b))} <span class="dim">(${esc(EX[c.id].n)})</span></span><b>${c.n}×</b><button class="btn sm" data-a="pair" data-id="${c.id}" data-x="${esc(c.a)}" data-y="${esc(c.b)}">🔊</button></div>`).join('')}<p class="mu">🔊 suena primero lo correcto y luego lo que respondiste. La práctica insiste en lo que fallas.</p></div>`;
+ ET.forEach((e,i)=>{if(e.soon)return;const any=e.ex.some(id=>pr(id).n);if(!any)return;
+  h+=`<div class="card"><b>${i}. ${esc(e.n)}</b>${etDone(i)?' <span class="dim">✓ superada</span>':''}`;
+  for(const id of e.ex){const E=EX[id],p=pr(id);if(!p.n)continue;h+=`<p class="dim" style="margin-top:10px"><b style="color:var(--ink)">${esc(E.n)}</b> · nivel ${p.g+1}/${E.G.length} · últimas 20: ${Math.round(pct(p.rec.slice(-20))*100)} %</p>`;
+   if(!E.lv)h+=poolItems(id).map(k=>{const s=p.it[k],v=s&&s.n?s.ok/s.n:0;return`<div class="it"><span>${esc(E.lab(isNaN(k)?k:+k)[0])}</span><div class="pb ${v>=.85?'ok':''}"><i style="width:${Math.round(v*100)}%"></i></div><b>${s&&s.n?Math.round(v*100)+'%':'—'}</b></div>`}).join('')}
+  h+='</div>'});
+ if(!tot)h+='<p class="dim">Aún no hay respuestas. Empieza por la práctica del día.</p>';return h}
+
+/* ---------- Más ---------- */
+const segB=(k,opts)=>`<div class="seg">${opts.map(([v,t])=>`<button data-a="pset" data-k="${k}" data-v="${v}" class="${String(P[k])===String(v)?'on':''}">${t}</button>`).join('')}</div>`;
+function vMas(){const open=IDEAS.filter(i=>!i.done).length,bd=BK.t?new Date(BK.t).toLocaleDateString('es-ES'):'nunca';
+ return hdr('⚙️ Más')+`<a class="et" href="#ideas"><span class="no">💡</span><span class="tx"><b>Ideas de mejora</b><span class="dim">${open?open+' pendientes':'Apunta lo que se te ocurra'}</span></span><span>›</span></a>
+ <a class="et" href="#refs"><span class="no">🎵</span><span class="tx"><b>Canciones de referencia</b><span class="dim">Las tuyas para cada intervalo</span></span><span>›</span></a>
+ <div class="sec"><b>🔊 Sonido</b><label>Instrumento</label>${segB('inst',[['nylon','Guitarra'],['piano','Piano'],['alterna','Alternar']])}
+ <label>Velocidad de las notas</label>${segB('spd',[['normal','Normal'],['lento','Lenta']])}<label>Volumen</label><input type="range" min="0.3" max="1.5" step="0.1" data-p="vol" value="${P.vol}">
+ <div class="tools" style="margin-top:8px"><button class="btn" data-a="demo" data-k="cmaj">▶ Probar</button></div>
+ <p class="mu">Sonidos reales de tu biblioteca común (carpeta «sonidos» de la web): se guardan la primera vez y luego funcionan sin conexión.</p></div>
+ <div class="sec"><b>🎯 Práctica</b><label>Minutos de la práctica del día</label>${segB('dmin',[[5,'5'],[10,'10'],[15,'15'],[20,'20']])}<label class="chk"><input type="checkbox" data-p="auto" ${P.auto?'checked':''}>Pasar sola a la siguiente al acertar</label></div>
+ <div class="sec"><b>💾 Copia de seguridad</b><p class="dim">Lleva progreso, historial, referencias, ideas y ajustes. Última copia: ${bd} · cambios sin copiar: ${BK.n||0} (cuentan los niveles nuevos, no cada respuesta).</p>
+ <div class="tools" style="margin-top:8px"><button class="btn" data-a="expJSON">Descargar copia (sin cifrar)</button><button class="btn" data-a="impBk">Restaurar una copia</button><input type="file" id="impf" accept=".json,.gdc,application/json,application/octet-stream" hidden></div>
+ <label>Proponer copia al entrar si pasan (meses)</label><input type="number" min="1" inputmode="numeric" data-p="bkM" value="${P.bkM}"><label>…o si hay (cambios sin copiar)</label><input type="number" min="1" inputmode="numeric" data-p="bkC" value="${P.bkC}">
+ <label class="chk" style="margin-top:12px"><input type="checkbox" data-p="drvAuto" ${P.drvAuto?'checked':''}>Cuando toque la copia, subirla sola a Drive (si está conectado). Desactivado: te pregunta.</label></div>
+ ${drvUI()}
+ <div class="sec"><b>Acerca de</b><p class="dim">Entrenador auditivo · versión ${VER} (fase 1: etapas 0 a 6). Guarda todo en su propia base de datos del navegador (oidoDB); no toca los datos de tus otras apps. Sonidos: MuseScore_General (licencia MIT), de tu carpeta «sonidos».</p></div>`}
+function vRefs(){return hdr('🎵 Referencias','mas')+`<p class="dim">Una canción cuyo comienzo (o un trozo muy conocido) tenga ese intervalo. Te aparece al responder. Déjala vacía si no tienes ninguna.</p>`+
+ [['a','Subiendo'],['d','Bajando']].map(([d,t])=>`<div class="sec"><b>${t}</b>${Object.keys(IV).map(k=>`<label>${X((d==='a'?'ia':'id')+k,IV[k])}</label><input type="text" maxlength="120" data-ref="${d+k}" value="${esc(REF[d+k]||'')}">`).join('')}</div>`).join('')+
+ `<div class="tools"><button class="btn" data-a="refDef">Volver a las de serie</button></div>`}
+function vIdeas(){let h=hdr('💡 Ideas de mejora','mas')+`<textarea id="itx" placeholder="Escribe una idea… (admite varias líneas)"></textarea><div class="tools" style="margin-top:8px"><button class="btn pri" data-a="iAdd">Guardar idea</button></div>`;
+ const L=IDEAS.slice().sort((a,b)=>(a.done-b.done)||(b.date-a.date));
+ h+=L.map(i=>`<div class="idea ${i.done?'done':''}">${EDIT===i.id?`<textarea id="etx">${esc(i.text)}</textarea><div class="tools" style="margin-top:6px"><button class="btn sm pri" data-a="iSv" data-id="${esc(i.id)}">Guardar</button><button class="btn sm" data-a="iCe">Cancelar</button></div>`:`<div class="t">${esc(i.text)}</div><div class="m"><span>${new Date(i.date).toLocaleDateString('es-ES')}${i.done?' · implementada':''}</span><button class="btn sm" data-a="iDn" data-id="${esc(i.id)}">${i.done?'↺ Pendiente':'✓ Implementada'}</button><button class="btn sm" data-a="iEd" data-id="${esc(i.id)}" aria-label="Editar">✎</button><button class="btn sm" data-a="iDel" data-id="${esc(i.id)}" aria-label="Borrar">🗑</button></div>`}</div>`).join('');
+ return h+(L.length?'':'<p class="dim">Aún no hay ideas.</p>')}
+
+/* ---------- Copia ---------- */
+function bkObj(){return{app:APP,ver:VER,v:1,date:new Date().toISOString(),data:{prog:Object.values(PR),log:LOG,ideas:IDEAS,refs:REF,prefs:P}}}
+function valid(d){return!!d&&typeof d==='object'&&['prog','log','ideas'].every(k=>Array.isArray(d[k]))&&d.prog.every(p=>p&&typeof p.id==='string')&&d.log.every(e=>e&&typeof e.id==='string'&&typeof e.date==='number')&&d.ideas.every(i=>i&&typeof i.id==='string'&&typeof i.text==='string')}
+function cleanPr(p){if(!EX[p.id])return null;const E=EX[p.id],N=E.G.length,o=newPr(p.id);o.g=Math.max(0,Math.min(N-1,Math.round(+p.g)||0));o.max=Math.max(o.g,Math.min(N-1,Math.round(+p.max)||0));
+ o.rec=Array.isArray(p.rec)?p.rec.map(x=>x?1:0).slice(-40):[];o.gn=Math.max(0,Math.round(+p.gn)||0);o.n=Math.max(0,Math.round(+p.n)||0);o.ok=Math.max(0,Math.min(o.n,Math.round(+p.ok)||0));o.done=!!p.done;o.last=+p.last||0;
+ const items=new Set(itemsOf(p.id));if(p.it&&typeof p.it==='object')for(const[k,s]of Object.entries(p.it))if(items.has(k)&&s)o.it[k]={n:Math.max(0,+s.n||0),ok:Math.max(0,+s.ok||0),r:Array.isArray(s.r)?s.r.map(x=>x?1:0).slice(-10):[]};
+ if(p.conf&&typeof p.conf==='object')for(const[k,n]of Object.entries(p.conf)){const[a,b]=k.split('>');if(items.has(a)&&items.has(b))o.conf[k]=Math.max(0,Math.round(+n)||0)}return o}
+function cleanLog(e){const ex={};if(e.ex&&typeof e.ex==='object')for(const[k,x]of Object.entries(e.ex))if(EX[k]&&x)ex[k]={n:Math.max(0,+x.n||0),ok:Math.max(0,+x.ok||0)};return{id:str(e.id,40)||uid(),date:+e.date,day:/^\d{4}-\d\d-\d\d$/.test(e.day)?e.day:dayKey(+e.date),mode:e.mode==='hoy'?'hoy':'ej',secs:Math.max(0,Math.min(36000,Math.round(+e.secs)||0)),n:Math.max(0,+e.n||0),ok:Math.max(0,+e.ok||0),ex}}
+async function expJSON(){if(!confirm('Esta copia NO va cifrada (no tiene datos delicados, pero guárdala en un sitio tuyo). ¿Descargar?'))return;const o=bkObj();dl(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}),`${FN}_v${VER}_completa_abierta_${o.date.slice(0,10)}.json`);await spDone();toast('Copia descargada');render()}
+async function bkCheck(){if(R)return;if(!BK.t&&!BK.n&&!LOG.length)return;const months=BK.t?(Date.now()-BK.t)/(30.44*DAY):1e9;if(!(months>=P.bkM||(BK.n||0)>=P.bkC))return;
+ if(P.drvAuto&&spOn()){drvUp();return}
+ show(`<h3>💾 Copia de seguridad</h3><p class="mu">${BK.t?'Tu última copia es del '+new Date(BK.t).toLocaleDateString('es-ES'):'Aún no has hecho ninguna copia'}${BK.n?' y hay '+BK.n+' cambio'+(BK.n>1?'s':'')+' sin copia':''}. La copia guarda tu progreso, historial, referencias, ideas y ajustes.</p><div class="btns">${spOn()?`<button data-a="bkDrv">☁️ Subir a Drive</button><button data-a="bkDl">Descargar</button>`:`<button data-a="bkDl">Descargar copia</button>`}<button data-a="closeSh">Ahora no</button></div>`)}
+
+/* ---------- Acciones ---------- */
+const A={
+ startQ:()=>{ac();nextQ()},rep:()=>hear(),next:()=>nextQ(),ans:t=>answer(t.dataset.k),
+ cmp:()=>{const q=R&&R.q;if(q&&q.alt&&q.resp)hear(q.alt(isNaN(q.resp)?q.resp:+q.resp))},aft:()=>{const q=R&&R.q;if(q&&q.after)hear(q.after())},
+ lvl:t=>{const id=R&&R.q?R.q.id:null;if(!id)return;const p=pr(id),v=+t.dataset.v;if(v>p.max+1)return;if(v===p.max+1&&!confirm('¿Saltar al siguiente nivel sin superarlo?'))return;p.g=v;p.max=Math.max(p.max,v);p.gn=0;put('prog',p);change();nextQ()},
+ more:()=>{R.fin=false;R.end=Date.now()+5*60000;nextQ()},
+ demo:async t=>{ac();const f=DEMO[t.dataset.k];if(f){stopAll();await playEv(f(),P.inst==='alterna'?'nylon':P.inst)}},
+ pair:async t=>{ac();const id=t.dataset.id,E=EX[id],x=t.dataset.x,y=t.dataset.y,q=E.gen(isNaN(x)?x:+x);q.inst=P.inst==='alterna'?'nylon':P.inst;if(!q.alt)return;const d=await playEv(q.ev,q.inst);setTimeout(()=>playEv(q.alt(isNaN(y)?y:+y),q.inst),d*1000+600)},
+ pset:t=>{const k=t.dataset.k;let v=t.dataset.v;if(k==='dmin')v=+v;P[k]=v;savP();render();if(k==='inst'&&v!=='alterna'){ac();loadIns(v).catch(()=>{})}},
+ closeSh:()=>closeSh(),expJSON:()=>expJSON(),impBk:()=>$('#impf').click(),bkDl:()=>{closeSh();expJSON()},bkDrv:()=>{closeSh();drvUp()},
+ refDef:async()=>{if(!confirm('¿Volver a las referencias de serie? Se pierden las que hayas cambiado.'))return;REF={...REF_DEF};await kvSet('refs',REF);await change();render()},
+ iAdd:async()=>{const v=$('#itx').value.trim();if(!v)return toast('Escribe la idea primero');const i={id:uid(),text:v.slice(0,4000),done:false,date:Date.now()};IDEAS.push(i);await put('ideas',i);await change();render();toast('Idea guardada')},
+ iDn:async t=>{const i=IDEAS.find(x=>x.id===t.dataset.id);if(!i)return;i.done=!i.done;await put('ideas',i);await change();render()},
+ iEd:t=>{EDIT=t.dataset.id;render()},iCe:()=>{EDIT=null;render()},
+ iSv:async t=>{const v=$('#etx').value.trim();if(!v)return toast('La idea no puede quedar vacía');const i=IDEAS.find(x=>x.id===t.dataset.id);if(i){i.text=v.slice(0,4000);await put('ideas',i);await change()}EDIT=null;render()},
+ iDel:async t=>{if(!confirm('¿Borrar esta idea?'))return;IDEAS=IDEAS.filter(x=>x.id!==t.dataset.id);await del('ideas',t.dataset.id);await change();render()}
+};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t||t.disabled)return;const f=A[t.dataset.a];if(f){e.preventDefault();f(t,e)}});
+document.addEventListener('keydown',e=>{if(!R||!R.q||e.target.matches('input,textarea,select')||!$('#sh').hidden)return;
+ if(e.key===' '){e.preventDefault();hear()}else if(e.key==='Enter'&&R.answered){e.preventDefault();nextQ()}else if(/^[1-9]$/.test(e.key)&&!R.answered){const o=R.q.opts[+e.key-1];if(o)answer(o[0])}});
+document.addEventListener('change',async e=>{const t=e.target;
+ if(t.id==='impf'){impSp(e);return}
+ if(t.dataset.ref){REF[t.dataset.ref]=t.value.trim().slice(0,120);await kvSet('refs',REF);await change();toast('Guardada',1200);return}
+ if(t.dataset.p){const k=t.dataset.p;if(k==='vol'){P.vol=Math.max(.3,Math.min(1.5,+t.value||1));ac()}else if(['auto','drvAuto'].includes(k))P[k]=t.checked;else if(['bkM','bkC'].includes(k))P[k]=Math.max(1,Math.round(+t.value)||1);savP();toast('Guardado',1200)}});
+
+/* ---------- Enganches del bloque del puente (modelo «Seguridad solo para el puente») ---------- */
+function show(html){$('#shBody').innerHTML=html;$('#sh').hidden=false}
+function closeSh(){$('#shBody').querySelectorAll('input').forEach(i=>i.value='');$('#shBody').innerHTML='';$('#sh').hidden=true;DX=null}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sh').hidden&&!document.querySelector('#p1,#a_u'))closeSh()});
+async function spData(){return JSON.parse(JSON.stringify(bkObj().data))}
+const spValid=o=>valid(o);
+async function spHas(){return LOG.length>0||IDEAS.length>0||Object.values(PR).some(p=>p.n>0)}
+async function spApply(o){endRun();for(const st of ['prog','log','ideas'])await tx(st,'readwrite',s=>s.clear());
+ PR={};for(const p of o.prog){const c=cleanPr(p);if(c){PR[c.id]=c;await put('prog',c)}}
+ LOG=o.log.map(cleanLog).filter(e=>e.date>0);for(const e of LOG)await put('log',e);
+ IDEAS=o.ideas.map(i=>({id:str(i.id,40)||uid(),text:str(i.text,4000),done:!!i.done,date:+i.date||Date.now()}));for(const i of IDEAS)await put('ideas',i);
+ REF={...REF_DEF};if(o.refs&&typeof o.refs==='object')for(const k in REF_DEF)if(typeof o.refs[k]==='string')REF[k]=o.refs[k].slice(0,120);await kvSet('refs',REF);
+ const p=o.prefs||{};P={...DEF};if(['nylon','piano','alterna'].includes(p.inst))P.inst=p.inst;if(['normal','lento'].includes(p.spd))P.spd=p.spd;if(+p.vol>0)P.vol=Math.max(.3,Math.min(1.5,+p.vol));if([5,10,15,20].includes(+p.dmin))P.dmin=+p.dmin;['auto','drvAuto'].forEach(k=>{if(typeof p[k]==='boolean')P[k]=p[k]});['bkM','bkC'].forEach(k=>{if(+p[k]>=1)P[k]=Math.round(+p[k])});await savP();
+ BK={t:Date.now(),n:0};await kvSet('bk',BK);go('')}
+async function spDone(){BK={t:Date.now(),n:0};await kvSet('bk',BK).catch(()=>{})}
+/* SP:inicio · Seguridad solo para el puente de Drive (ver «Seguridad solo para el puente.MD»)
+   - Sin contraseña maestra, sin bloqueo, sin huella al entrar.
+   - Dirección + clave del puente + contraseña de copias se guardan CIFRADAS con una clave del
+     dispositivo AES-GCM NO EXTRAÍBLE (CryptoKey guardada en una base IndexedDB propia).
+   - Las copias que van a Drive salen cifradas (.gdc, mismo formato que la Fase 1).
+   - La huella (opcional) solo se pide para VER/CAMBIAR la conexión o BORRAR copias de Drive. */
+const SPX='od',DAPP='oido',MG='ODENC1\n';             // ← Entrenador auditivo: prefijo od, carpeta Apps/Backups/oido, cabecera ODENC1
+const SPL=SPX+'_pte',SPDB=SPX+'_pte_db';
+const te=new TextEncoder(),td=new TextDecoder(),CH=4194304,IT=250000,PART=3145728,SPAD=te.encode(SPX+'/pte/v1'),PUV=/^https:\/\/script\.google\.com\/(a\/macros\/[\w.-]+\/|macros\/)s\/[\w-]+\/exec$/;
+const b64=u=>{let s='';u=new Uint8Array(u);for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)},ub64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),rnd=n=>crypto.getRandomValues(new Uint8Array(n)),u32=n=>{const a=new Uint8Array(4);new DataView(a.buffer).setUint32(0,n);return a},rd32=u=>new DataView(u.buffer,u.byteOffset).getUint32(0);
+const hex=u=>[...new Uint8Array(u)].map(b=>b.toString(16).padStart(2,'0')).join(''),sleep=ms=>new Promise(r=>setTimeout(r,ms)),sha=async s=>hex(await crypto.subtle.digest('SHA-256',te.encode(s)));
+const kdf=async(p,s,it)=>crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:s,iterations:it},await crypto.subtle.importKey('raw',te.encode(p),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+const enc=async(k,d,n)=>{const iv=rnd(12);return{iv,ct:new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:u32(n)},k,d))}},dcr=(k,iv,ct,n)=>crypto.subtle.decrypt({name:'AES-GCM',iv,additionalData:u32(n)},k,ct);
+const askPw=(t,two)=>new Promise(r=>{const d=document.createElement('div');d.style.cssText='position:fixed;inset:0;background:#000a;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px';d.innerHTML=`<div class="shb"><b style="white-space:pre-wrap">${esc(t)}</b><input type="password" autocomplete="off" id="p1" placeholder="Contraseña">${two?'<input type="password" autocomplete="off" id="p2" placeholder="Repite la contraseña">':''}<div class="btns"><button id="ok">Aceptar</button><button id="no">Cancelar</button></div></div>`;document.body.appendChild(d);const f=d.querySelector('#p1'),x=v=>{d.querySelectorAll('input').forEach(i=>i.value='');d.remove();r(v)};f.focus();
+const go1=()=>{const v=f.value;if(!v)return;if(two&&v.length<8)return alert('Mínimo 8 caracteres.');if(two&&d.querySelector('#p2').value!==v)return alert('Las contraseñas no coinciden.');x(v)};d.querySelector('#no').onclick=()=>x(null);d.querySelector('#ok').onclick=go1;d.addEventListener('keydown',e=>{if(e.key==='Enter')go1()})});
+/* 1) clave del dispositivo: no extraíble; ni la propia app puede leer sus bytes, solo usarla */
+function spDb(){return new Promise((res,rej)=>{const r=indexedDB.open(SPDB,1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+async function spKey(create){const db=await spDb();try{let k=await new Promise((res,rej)=>{const q=db.transaction('k').objectStore('k').get('dev');q.onsuccess=()=>res(q.result||null);q.onerror=()=>rej(q.error)});
+if(!k&&create){k=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);await new Promise((res,rej)=>{const t=db.transaction('k','readwrite');t.objectStore('k').put(k,'dev');t.oncomplete=res;t.onerror=()=>rej(t.error)})}return k}finally{db.close()}}
+/* 2) conexión cifrada {v,iv,ct,keep,last,cid}; ct = {u,k,bp}. Esta app no usa localStorage: el registro va en la
+      misma base IndexedDB SPDB (almacén «k», clave SPL), junto a la clave del dispositivo que lo cifra. */
+let SP=null,SPC=null,DL=[],DX=null,DUP=0,DM='',SPQ=Promise.resolve();
+async function spLoad(){try{const db=await spDb();try{SP=await new Promise(res=>{const q=db.transaction('k').objectStore('k').get(SPL);q.onsuccess=()=>res(q.result||null);q.onerror=()=>res(null)})}finally{db.close()}}catch(e){SP=null}}
+function spWrite(){const v=SP?JSON.parse(JSON.stringify(SP)):null;SPQ=SPQ.then(async()=>{const db=await spDb();try{await new Promise(r=>{const t=db.transaction('k','readwrite'),s=t.objectStore('k');v?s.put(v,SPL):s.delete(SPL);t.oncomplete=t.onerror=t.onabort=r})}finally{db.close()}}).catch(()=>{});return SPQ}
+const spOn=()=>!!(SP&&SP.ct),spSave=o=>{SP={...SP,...o};return spWrite()};
+async function spSet(c){const k=await spKey(true),iv=rnd(12),ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:SPAD},k,te.encode(JSON.stringify(c))));spSave({v:1,iv:b64(iv),ct:b64(ct)});SPC=c}
+async function spGet(){if(SPC)return SPC;if(!spOn())return null;const k=await spKey(false);if(!k)throw'lost';try{SPC=JSON.parse(td.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:ub64(SP.iv),additionalData:SPAD},k,ub64(SP.ct))))}catch(e){throw'lost'}return SPC}
+const spLost=()=>alert('No se pudo leer la conexión con Drive de este móvil (¿se borraron los datos del navegador?). Vuelve a conectar con la dirección, la clave y la contraseña de copias. Tus datos no han cambiado.');
+/* 3) autorización para cambios: huella si se activó; si no, o si falla, la contraseña de copias */
+async function spAuth(why){let c;try{c=await spGet()}catch(e){spLost();return null}if(!c)return null;
+if(SP.cid){try{await navigator.credentials.get({publicKey:{challenge:rnd(32),rpId:location.hostname,allowCredentials:[{type:'public-key',id:ub64(SP.cid)}],userVerification:'required',timeout:60000}});return c}catch(e){toast('Huella no disponible: usa la contraseña de copias',3000)}}
+const p=await askPw(why+'\n\nEscribe la contraseña de copias');if(p==null)return null;if(p!==c.bp){alert('Contraseña incorrecta.');return null}return c}
+async function spHuReg(){try{const cr=await navigator.credentials.create({publicKey:{challenge:rnd(32),rp:{name:APP,id:location.hostname},user:{id:rnd(16),name:SPX+'-puente',displayName:APP+' · puente'},pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{authenticatorAttachment:'platform',residentKey:'preferred',userVerification:'required'},timeout:60000}});spSave({cid:b64(cr.rawId)});render();toast('Huella activada para los cambios del puente')}catch(e){toast('No se pudo activar la huella: se usará la contraseña de copias',3000)}}
+async function spHuella(){if(await spAuth('Activar la huella para el puente'))await spHuReg()}
+function spHuOff(){if(confirm('¿Dejar de pedir la huella? Los cambios se autorizarán con la contraseña de copias.')){spSave({cid:null});render()}}
+/* 4) copias cifradas (.gdc, idéntico a la Fase 1) */
+async function encBlob(bl,p,meta){const s=rnd(16),k=await kdf(p,s,IT),h=te.encode(JSON.stringify({app:APP,ver:VER,salt:b64(s),it:IT,ch:CH,date:new Date().toISOString(),...meta})),parts=[te.encode(MG),u32(h.length),h];let n=0;const w=async d=>{const{iv,ct}=await enc(k,d,n++);parts.push(u32(ct.length),iv,ct)};for(let i=0;i<bl.size;i+=CH)await w(new Uint8Array(await bl.slice(i,i+CH).arrayBuffer()));await w(te.encode('GD-FIN'));return new Blob(parts)}
+async function decFile(f,ask){let o=MG.length;const rd=async n=>{const u=new Uint8Array(await f.slice(o,o+n).arrayBuffer());if(u.length<n)throw'trunc';o+=n;return u},h=JSON.parse(td.decode(await rd(rd32(await rd(4)))));const p=await ask();if(p==null)return null;const k=await kdf(p,ub64(h.salt),h.it),out=[];let n=0;for(;;){const l=rd32(await rd(4)),iv=await rd(12),ct=await rd(l);let d;try{d=new Uint8Array(await dcr(k,iv,ct,n++))}catch(e){throw'pw'}if(o>=f.size){if(td.decode(d)!=='GD-FIN')throw'trunc';break}out.push(d)}return new Blob(out)}
+const isGdc=async f=>td.decode(new Uint8Array(await f.slice(0,MG.length).arrayBuffer()))===MG;
+const dl=(bl,name)=>{const u=URL.createObjectURL(bl),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4)};
+async function spPack(p,pre){const now=new Date().toISOString(),bl=await encBlob(new Blob([JSON.stringify({app:APP,ver:VER,v:1,date:now,data:await spData()})],{type:'application/json'}),p,{full:true});return{bl,now,name:`${FN}_v${VER}_${pre?'PREVIA_':''}completa_cifrada_${now.slice(0,10)}.gdc`}}
+/* abrir y restaurar una copia (.gdc o .json); nunca borra nada antes de leer y validar la copia entera */
+async function spRestoreFile(f,hint){let o,used=null;try{if(await isGdc(f)){const ask=async t=>{used=await askPw(t);return used};let bl;
+try{bl=await decFile(f,hint?async()=>{used=hint;return hint}:()=>ask('Contraseña de copias con la que se hizo esta copia'))}catch(er){if(er==='pw'&&hint)bl=await decFile(f,()=>ask('La contraseña de copias guardada no abre esta copia. Escribe la contraseña con la que se hizo'));else throw er}if(!bl)return null;o=JSON.parse(await bl.text())}else o=JSON.parse(await f.text())}
+catch(er){alert(er==='pw'?'Contraseña incorrecta o copia dañada. No se ha tocado nada.':er==='trunc'?'La copia está incompleta. No se ha tocado nada.':'El archivo no es una copia válida. No se ha tocado nada.');return null}
+if(o&&o.app&&!APPS.includes(o.app)){alert('Esta copia es de otra app («'+o.app+'»). No se ha tocado nada.');return null}
+const data=o&&o.app&&'data' in o?o.data:o;if(!spValid(data)){alert('La copia no tiene datos reconocibles de esta app. No se ha tocado nada.');return null}
+if(!confirm(`Copia${o.date?' del '+new Date(o.date).toLocaleString('es-ES'):''}.\n\nEsto sustituirá los datos actuales de esta app. ¿Continuar?`))return null;
+if(await spHas()){const p=used||(SPC&&SPC.bp);let ok=false;try{if(p){const r=await spPack(p,1);dl(r.bl,r.name);ok=true}else ok=await spPrevOpen()}catch(e){ok=false}
+if(!ok){alert('No se pudo guardar la copia previa. No se ha tocado nada.');return null}if(!confirm('Se ha descargado una copia previa de tus datos actuales. ¿Continuar con la restauración?'))return null}
+await spApply(data);toast('Copia restaurada',3000);return{ok:1,pw:used}}
+async function spPrevOpen(){if(!confirm('No hay contraseña de copias para cifrar la copia previa: se descargará EN ABIERTO. Guárdala en un sitio seguro. ¿Seguir?'))return false;const now=new Date().toISOString();dl(new Blob([JSON.stringify({app:APP,ver:VER,v:1,date:now,data:await spData()})],{type:'application/json'}),`${FN}_v${VER}_PREVIA_completa_abierta_${now.slice(0,10)}.json`);return true}
+async function impSp(e){const f=e.target.files[0];e.target.value='';if(!f)return;let h=null;try{const c=await spGet();h=c&&c.bp}catch(x){}await spRestoreFile(f,h)}
+async function expSp(){let c;try{c=await spGet()}catch(e){return spLost()}let p=c&&c.bp;if(!p){p=await askPw('Contraseña para cifrar esta copia (apúntala)',1);if(!p)return}const r=await spPack(p);dl(r.bl,r.name);await spDone(r.now);toast('Copia cifrada descargada')}
+/* 5) protocolo con el puente (idéntico a la Fase 2: POST firmado con HMAC; la clave nunca viaja) */
+const hmac=async(k,m)=>hex(await crypto.subtle.sign('HMAC',await crypto.subtle.importKey('raw',te.encode(k),{name:'HMAC',hash:'SHA-256'},false,['sign']),te.encode(m)));
+async function drvCall(c,a,pr,d){if(!PUV.test(c.u))throw'url';const ts=Date.now(),n=hex(rnd(16)),ps=JSON.stringify(pr||{}),dh=d?await sha(d):'',s=await hmac(c.k,['1',a,DAPP,ts,n,ps,dh].join('|'));let r,j;
+try{r=await fetch(c.u,{method:'POST',body:JSON.stringify({v:1,a,app:DAPP,ts,n,ps,d:d||'',s}),redirect:'follow',credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'})}catch(e){throw'net'}
+try{j=await r.json()}catch(e){throw'resp'}if(!j||!j.ok){DM=(j&&j.m)||'';throw(j&&j.e)||'int'}return j}
+async function drvTry(c,a,pr,d){for(let t=0;;t++){try{return await drvCall(c,a,pr,d)}catch(e){if((e==='net'||e==='resp'||e==='busy')&&t<2){await sleep(1500*(t+1));continue}throw e}}}
+const drvErr=e=>typeof e!=='string'?'Error: '+((e&&e.message)||e):({url:'La dirección del puente no es válida (debe ser https://script.google.com/…/exec).',net:'Sin conexión, o la dirección del puente no responde.',resp:'El puente no devolvió una respuesta válida. Revisa que la dirección termina en /exec y que la implementación es para «Cualquier usuario».',auth:'La clave del puente no coincide con la propiedad SECRET de Apps Script.',ts:'La hora del móvil no coincide con la de Google: activa la fecha y hora automáticas.',rep:'Petición repetida: inténtalo otra vez.',nosecret:'Al puente le falta la propiedad SECRET (o tiene menos de 16 caracteres).',busy:'El puente está ocupado: inténtalo en un minuto.',big:'Trozo demasiado grande para el puente.',app:'Nombre de carpeta no válido.',nf:'No se encontró esa copia en Drive.',sz:'Un trozo llegó incompleto: inténtalo otra vez.',miss:'La copia en Drive está incompleta: inténtalo otra vez.'}[e]||'Error del puente ('+e+(DM?': '+DM:'')+')');
+async function drvPutBlob(c,bl,name,now){const t=new Date(now),z=n=>String(n).padStart(2,'0'),id=`${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}_${z(t.getHours())}-${z(t.getMinutes())}-${z(t.getSeconds())}_v${String(VER).replace(/[^0-9A-Za-z]/g,'-')}_completa`,tot=Math.max(1,Math.ceil(bl.size/PART));
+for(let i=0;i<tot;i++){toast(`Subiendo a Drive… ${i+1} de ${tot}`,6e4);const pt=bl.slice(i*PART,(i+1)*PART);await drvTry(c,'put',{id,i:i+1,sz:pt.size},b64(new Uint8Array(await pt.arrayBuffer())))}
+await drvTry(c,'fin',{id,total:tot,size:bl.size,name,keep:(SP&&SP.keep)||10});return id}
+async function drvGetBlob(c,it){const ps=[];for(let i=1;i<=it.t;i++){toast(`Descargando de Drive… ${i} de ${it.t}`,6e4);ps.push(ub64((await drvTry(c,'get',{id:it.id,i})).d))}const bl=new Blob(ps);if(bl.size!==it.s)throw'miss';return bl}
+/* 6) acciones de Drive. Subir NO pide nada */
+async function drvUp(){if(DUP)return toast('Ya hay una copia en curso');let c;try{c=await spGet()}catch(e){spLost();return drvConn()}if(!c)return drvConn();DUP=1;let wl=null;try{wl=navigator.wakeLock?await navigator.wakeLock.request('screen'):null}catch(e){}
+try{toast('Preparando copia…',6e4);const{bl,now,name}=await spPack(c.bp);await drvPutBlob(c,bl,name,now);spSave({last:now});await spDone(now);render();toast('Copia subida a Drive ✓',3000)}
+catch(e){toast('');alert('No se pudo subir la copia. Tus datos no han cambiado.\n'+drvErr(e))}finally{DUP=0;try{wl&&wl.release()}catch(e){}}}
+async function drvConn(){let c=null;if(spOn()){try{c=await spGet()}catch(e){c=null}if(c){c=await spAuth('Cambiar los datos del puente');if(!c)return}}
+show(`<h3>Conectar con Drive</h3><p class="mu">Copias en Apps/Backups/${DAPP}. Si ya tienes el puente de otra app, usa la misma dirección y clave.</p><label>Dirección del puente (termina en /exec)</label><input id="sp_u" inputmode="url" autocomplete="off" value="${esc(c?c.u:'')}" placeholder="https://script.google.com/macros/s/…/exec"><label>Clave del puente</label><input id="sp_k" type="password" autocomplete="off" placeholder="${c?'Guardada · vacía = no cambiarla':''}"><label>Contraseña de copias (cifra las copias · mínimo 8)</label><input id="sp_p" type="password" autocomplete="new-password" placeholder="${c?'Guardada · vacía = no cambiarla':''}"><input id="sp_p2" type="password" autocomplete="new-password" placeholder="Repite la contraseña de copias"><p class="mu">Apúntala: en un móvil nuevo, sin ella no se abren las copias. Puedes usar la misma en todas las apps. Nada de esto se muestra después ni viaja por la red.</p><div class="btns"><button onclick="drvSave()">Probar y guardar</button><button onclick="closeSh()">Cancelar</button></div>`)}
+async function drvSave(){const o=SPC||{},u=$('#sp_u').value.trim(),k=$('#sp_k').value.trim()||o.k||'',p=$('#sp_p').value,p2=$('#sp_p2').value,bp=p||o.bp||'';
+if(!PUV.test(u))return alert('La dirección debe ser la de la aplicación web: https://script.google.com/macros/s/…/exec');if(k.length<16)return alert('La clave del puente debe tener al menos 16 caracteres.');
+if(p&&p.length<8)return alert('La contraseña de copias debe tener al menos 8 caracteres.');if(p&&p!==p2)return alert('Las contraseñas de copias no coinciden.');if(!bp)return alert('Falta la contraseña de copias.');
+if(o.bp&&p&&p!==o.bp&&!confirm('Las copias que ya están en Drive (y las descargadas) seguirán necesitando la contraseña de copias ANTERIOR. ¿Cambiarla?'))return;
+toast('Probando conexión…',6e4);try{const j=await drvTry({u,k},'ping');await spSet({u,k,bp});if(!SP.keep)spSave({keep:10});closeSh();render();toast('Conectado · '+j.folder,3000);
+if(!SP.cid&&window.PublicKeyCredential&&confirm('¿Proteger con la huella los cambios de esta conexión?\n\nSolo se pedirá para cambiar los datos del puente o borrar copias de Drive. Nunca al entrar ni al subir copias.'))await spHuReg()}catch(e){toast('');alert(drvErr(e))}}
+async function drvTest(){let c;try{c=await spGet()}catch(e){return spLost()}if(!c)return;toast('Probando conexión…',6e4);try{const j=await drvTry(c,'ping');toast('');alert('Conexión correcta ✓\nCarpeta en Drive: '+j.folder)}catch(e){toast('');alert(drvErr(e))}}
+const drvKeep=v=>{spSave({keep:Math.max(2,Math.min(50,Math.floor(+v)||10))});toast('Guardado')};
+async function drvOff(){if(!confirm('¿Desconectar Drive de este móvil? Las copias que ya están en Drive no se borran y tus datos no cambian.'))return;if(spOn()&&!await spAuth('Desconectar Drive'))return;SP=null;SPC=null;await spWrite();render()}
+const drvAsk=()=>new Promise(r=>{const d=document.createElement('div');d.style.cssText='position:fixed;inset:0;background:#000a;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px';d.innerHTML=`<div class="shb"><b>Datos del puente de Drive</b><input id="a_u" inputmode="url" autocomplete="off" placeholder="Dirección del puente (termina en /exec)"><input id="a_k" type="password" autocomplete="off" placeholder="Clave del puente"><div class="btns"><button id="ok">Continuar</button><button id="no">Cancelar</button></div></div>`;document.body.appendChild(d);const x=v=>{d.querySelectorAll('input').forEach(i=>i.value='');d.remove();r(v)};d.querySelector('#no').onclick=()=>x(null);d.querySelector('#ok').onclick=()=>{const u=d.querySelector('#a_u').value.trim(),k=d.querySelector('#a_k').value.trim();if(!PUV.test(u))return alert('La dirección debe empezar por https://script.google.com/ y terminar en /exec.');if(k.length<16)return alert('La clave del puente tiene al menos 16 caracteres.');x({u,k})}});
+async function drvList(){let c=null;if(spOn()){try{c=await spGet()}catch(e){spLost()}}if(!c){c=await drvAsk();if(!c)return}
+toast('Buscando copias…',6e4);try{const j=await drvTry(c,'list');DL=j.l||[];DX=c;toast('');drvShow()}catch(e){toast('');alert(drvErr(e))}}
+function drvShow(){const z=DL.map((it,i)=>`<div class="card"><b>${new Date(it.d).toLocaleString('es-ES')}</b> <span class="mu">${(it.s/1048576).toLocaleString('es-ES',{maximumFractionDigits:2})} MB</span><div class="btns"><button onclick="drvPick(${i})">Restaurar</button><button onclick="drvDel(${i})">🗑 Borrar</button></div></div>`).join('');
+show(`<h3>Copias en Drive</h3><p class="mu">Apps/Backups/${DAPP} · las más recientes primero</p>${z||'<p class="mu">No hay copias en Drive.</p>'}<div class="btns"><button onclick="DX=null;closeSh()">Cerrar</button></div>`)}
+async function drvPick(i){const it=DL[i],c=DX;if(!it||!c||DUP)return;DUP=1;closeSh();
+try{const bl=await drvGetBlob(c,it);toast('');const r=await spRestoreFile(bl,c.bp||null);
+if(r&&r.ok&&!spOn()&&r.pw&&confirm('¿Guardar en este móvil la conexión con Drive (con la contraseña de copias que acabas de usar)?')){await spSet({u:c.u,k:c.k,bp:r.pw});spSave({keep:10});render()}}
+catch(e){toast('');alert('No se pudo descargar la copia. No se ha tocado nada.\n'+drvErr(e))}finally{DUP=0;DX=null}}
+async function drvDel(i){const it=DL[i],c=DX;if(!it||!c)return;if(spOn()&&!await spAuth('Borrar una copia de Drive'))return;if(!confirm('¿Borrar esta copia de Drive? Va a la papelera de Drive (se puede recuperar unos 30 días).'))return;try{await drvTry(c,'del',{id:it.id});DL.splice(i,1);drvShow()}catch(e){alert(drvErr(e))}}
+const drvLast=()=>SP&&SP.last?new Date(SP.last).toLocaleString('es-ES'):'nunca';
+function drvUI(){const B=(a,t,p)=>`<button class="btn${p?' pri':''}" onclick="${a}">${t}</button>`;return `<div class="sec"><b>☁️ Copia en Drive (cifrada)</b>${spOn()?`<p class="dim" style="margin-top:4px">Conectado. Carpeta: Apps/Backups/${DAPP} · última subida: ${drvLast()} · los cambios se protegen con ${SP.cid?'la huella':'la contraseña de copias'}.</p><div class="tools" style="margin-top:8px">${B('drvUp()','☁️ Subir copia ahora',1)}${B('drvList()','Ver copias y restaurar')}</div><label>Conservar en Drive las últimas (copias)</label><input type="number" min="2" max="50" inputmode="numeric" value="${SP.keep||10}" onchange="drvKeep(this.value)"><div class="tools" style="margin-top:8px">${B('drvTest()','Probar conexión')}${B('drvConn()','Cambiar datos')}${SP.cid?B('spHuOff()','Quitar huella'):B('spHuella()','Usar huella para cambios')}${B('drvOff()','Desconectar')}</div>`:`<p class="dim" style="margin-top:4px">Sube copias cifradas a tu Drive (Apps/Backups/${DAPP}) sin pedir contraseñas al entrar. La conexión se guarda cifrada en este móvil.</p><div class="tools" style="margin-top:8px">${B('drvConn()','Conectar con Drive',1)}${B('drvList()','Restaurar desde Drive (móvil nuevo)')}</div>`}<div class="tools" style="margin-top:8px">${B('expSp()','🔐 Descargar copia cifrada')}</div></div>`}
+/* SP:fin */
+
+/* ---------- Arranque ---------- */
+(async()=>{
+ await dbOpen();
+ try{const[p,b,rf]=await Promise.all([kvGet('prefs'),kvGet('bk'),kvGet('refs')]);if(p)P={...DEF,...p};if(b)BK=b;if(rf&&typeof rf==='object')REF={...REF_DEF,...rf};
+  const[pp,lg,ii]=await Promise.all(['prog','log','ideas'].map(getAll));for(const x of pp)if(EX[x.id])PR[x.id]=x;LOG=lg;IDEAS=ii}catch(e){console.error(e)}
+ await spLoad();render();
+ try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+ setTimeout(bkCheck,800);
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body>
+</html>
