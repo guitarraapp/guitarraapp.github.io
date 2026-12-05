@@ -1,1 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f0f0b">
+<meta name="description" content="Plan de práctica, metrónomo, afinador, ritmos, gimnasio de técnica, teoría, solfeo, bucles y partituras: todas tus herramientas de guitarra en un solo sitio.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'">
+<title>Guitarra</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+:root{
+  --bg:#1f0f0b;--bg2:#2c1712;--card:#3a2019;--card2:#2f1a14;
+  --brass:#d9ac58;--brass2:#f0cf8a;--pearl:#f4eee2;--muted:#c2b19b;--dim:#8f7d69;
+  --line:rgba(217,172,88,.22);--ok:#9cc59a;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,ui-serif,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100vh;min-height:100dvh;font-family:var(--sans);color:var(--pearl);line-height:1.45;
+  background:
+    radial-gradient(90% 55% at 85% -5%,rgba(224,122,79,.18),transparent 60%),
+    radial-gradient(80% 50% at 0% 0%,rgba(217,172,88,.12),transparent 60%),
+    repeating-linear-gradient(97deg,rgba(255,255,255,.012) 0 2px,transparent 2px 7px),
+    var(--bg);
+  background-attachment:fixed;
+  padding:calc(env(safe-area-inset-top,0px) + 18px) calc(env(safe-area-inset-right,0px) + 18px) calc(env(safe-area-inset-bottom,0px) + 22px) calc(env(safe-area-inset-left,0px) + 18px);
+}
+.wrap{max-width:1040px;margin:0 auto}
+button{font:inherit;color:inherit}
 
+/* ---------- cabecera ---------- */
+header{display:flex;align-items:center;gap:16px;padding:4px 0 8px}
+.rosette{width:64px;height:64px;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.rosette .ring{transform-origin:50% 50%;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ttl{flex:1;min-width:0}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,7vw,3.6rem);line-height:1;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--brass2)}
+.hi{color:var(--muted);font-size:.98rem;margin-top:6px}
+.top{display:flex;gap:8px;align-self:flex-start}
+.ib{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--brass2)}
+.ib svg{width:22px;height:22px}
+.ib:hover{border-color:var(--brass)}
+.ib.inst{width:auto;padding:0 14px;gap:6px;display:flex;align-items:center;font-size:.92rem;font-weight:600}
+
+/* cuerdas: separador que vibra al tocar una app */
+.strings{display:block;width:100%;height:30px;margin:12px 0 14px}
+.strings line{stroke:var(--brass);stroke-linecap:round}
+.strings.pluck line{animation:pluck .5s ease-out}
+.strings.pluck line:nth-child(2n){animation-duration:.6s}
+@keyframes pluck{0%{transform:translateY(0)}15%{transform:translateY(1.6px)}30%{transform:translateY(-1.3px)}45%{transform:translateY(1px)}60%{transform:translateY(-.6px)}100%{transform:translateY(0)}}
+
+/* aviso de copia */
+.note{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:rgba(217,172,88,.1);border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin-bottom:14px;font-size:.95rem}
+.note p{flex:1;min-width:12em}
+
+/* continuar */
+.cont{display:flex;align-items:center;gap:12px;width:100%;text-decoration:none;color:inherit;
+  border-radius:18px;padding:10px 14px;margin-bottom:16px;border:1px solid var(--line);
+  background:linear-gradient(90deg,rgba(217,172,88,.16),rgba(217,172,88,.04));cursor:pointer}
+.cont .ic{width:34px;height:34px;border-radius:11px}
+.cont .ic svg{width:22px;height:22px}
+.cont small{color:var(--muted);font-size:.9rem;margin-right:4px}
+.cont b{font-size:1.08rem;font-weight:600}
+.cont .go{margin-left:auto;color:var(--brass2);font-size:1.3rem}
+
+/* secciones y fichas */
+section{margin-bottom:18px}
+h2{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--brass2);font-size:1.05rem;letter-spacing:.02em;margin:0 0 8px 2px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;list-style:none;padding:0}
+.tile{--ac:var(--brass);display:flex;align-items:center;gap:14px;height:100%;padding:12px 14px;color:inherit;text-decoration:none;
+  background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid rgba(255,255,255,.06);border-radius:18px;
+  position:relative;overflow:hidden;-webkit-tap-highlight-color:transparent;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.tile::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--ac);opacity:.85}
+.tile:hover,.tile:focus-visible{transform:translateY(-2px);border-color:color-mix(in srgb,var(--ac) 60%,transparent);box-shadow:0 12px 26px rgba(0,0,0,.35)}
+.tile:active{transform:scale(.985)}
+.tile:focus-visible{outline:3px solid var(--pearl);outline-offset:3px}
+.ic{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:15px;color:var(--ac);
+  background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--ac) 28%,transparent),rgba(0,0,0,.25));
+  border:1px solid color-mix(in srgb,var(--ac) 40%,transparent)}
+.ic svg{width:27px;height:27px}
+.tx{min-width:0;flex:1}
+.tile h3{font-size:1.14rem;font-weight:650;letter-spacing:-.005em;line-height:1.2}
+.tile p{color:var(--muted);font-size:.88rem;line-height:1.3;margin-top:2px}
+.tile .ar{color:var(--dim);font-size:1.2rem;transition:transform .16s,color .16s}
+.tile:hover .ar{transform:translateX(3px);color:var(--ac)}
+
+footer{color:var(--dim);font-size:.8rem;text-align:center;margin-top:6px}
+.tile.soon{opacity:.55;cursor:default}.tile.soon:hover{transform:none;box-shadow:none;border-color:rgba(255,255,255,.06)}
+.tile.soon .ar{font-size:1rem}
+
+@media (min-width:640px){
+  body{padding-top:calc(env(safe-area-inset-top,0px) + 34px)}
+  .rosette{width:92px;height:92px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+  .tile{flex-direction:column;align-items:flex-start;gap:16px;padding:22px;min-height:180px;border-radius:22px}
+  .tile::before{inset:auto 22px 0 22px;width:auto;height:3px;border-radius:3px 3px 0 0}
+  .ic{width:56px;height:56px;border-radius:17px}.ic svg{width:30px;height:30px}
+  .tile h3{font-size:1.4rem}.tile p{font-size:.98rem;margin-top:5px}
+  .tile .ar{position:absolute;right:20px;top:22px}
+  h2{font-size:1.2rem}
+  section{margin-bottom:26px}
+}
+/* móvil: fichas compactas para que todo quepa sin desplazar */
+@media (max-width:639px){
+  .rosette{width:54px;height:54px}h1{font-size:2.15rem}.hi{font-size:.92rem;margin-top:3px}.hi .x{display:none}
+  .strings{height:22px;margin:10px 0 12px}
+  .tile{padding:9px 12px;gap:12px;border-radius:16px}.ic{width:44px;height:44px;border-radius:13px}.ic svg{width:25px;height:25px}
+  .tile h3{font-size:1.08rem}.tile p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85rem}
+  .grid{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid li.wide{grid-column:1/-1}section{margin-bottom:12px}h2{font-size:.98rem;margin-bottom:6px}
+  .grid li:not(.wide) .tile p{display:none}.grid li:not(.wide) .tile .ar{display:none}.grid li:not(.wide) .tile{gap:10px;padding:9px 10px}.grid li:not(.wide) .ic{width:40px;height:40px}
+  .grid li:not(.wide) .tile h3{font-size:1rem}
+  .cont{padding:8px 12px;margin-bottom:12px}
+}
+/* móviles bajos: todo cabe sin desplazar */
+@media (max-width:639px) and (max-height:720px){
+  .tile p{display:none}.tile{padding:10px 12px}.ic{width:42px;height:42px}
+  .strings{height:16px;margin:6px 0 8px}.rosette{width:46px;height:46px}h1{font-size:1.9rem}
+  section{margin-bottom:8px}.grid{gap:6px}.ic{width:38px;height:38px}.ic svg{width:22px;height:22px}.tile h3{font-size:1.02rem}
+  .cont{padding:5px 10px;margin-bottom:8px}.cont .ic{width:30px;height:30px}h2{margin-bottom:4px}
+  footer{display:none}body{padding-top:calc(env(safe-area-inset-top,0px) + 10px);padding-bottom:10px}header{padding:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- ajustes (hoja) ---------- */
+dialog{border:none;padding:0;background:transparent;color:inherit;max-width:none;max-height:none;width:100%;height:100%}
+dialog::backdrop{background:rgba(10,4,3,.65);backdrop-filter:blur(3px)}
+.sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;max-width:640px;max-height:92dvh;overflow:auto;background:var(--bg2);
+  border:1px solid var(--line);border-bottom:none;border-radius:24px 24px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom,0px) + 22px)}
+@media (min-width:640px){.sheet{inset:6vh 0 auto 0;border-radius:24px;border-bottom:1px solid var(--line);max-height:88vh}}
+.sh{display:flex;align-items:center;gap:10px;margin-bottom:6px;position:sticky;top:-18px;background:var(--bg2);padding:4px 0 8px;z-index:1}
+.sh h3{font-family:var(--serif);font-size:1.5rem;font-weight:600;flex:1}
+.blk{border-top:1px solid var(--line);padding:14px 0}
+.blk>b{font-size:1.02rem;display:block;margin-bottom:4px}
+.dimt{color:var(--muted);font-size:.9rem}
+.btn{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:12px;padding:9px 14px;cursor:pointer;font-size:.95rem}
+.btn.pri{background:var(--brass);color:#24120e;border-color:var(--brass);font-weight:650}
+.btn.sm{padding:5px 10px;font-size:.85rem;border-radius:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+textarea,input[type=number]{font:inherit;color:var(--pearl);background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:12px;padding:9px 11px;width:100%}
+textarea{min-height:76px;resize:vertical}
+input[type=number]{width:5.5em}
+label.ln{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{border:none;background:none;padding:7px 12px;white-space:nowrap;cursor:pointer;font-size:.9rem}
+.seg button.on{background:var(--brass);color:#24120e;font-weight:650}
+.idea{background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:10px 12px;margin-top:8px}
+.idea .t{white-space:pre-wrap;word-break:break-word}
+.idea.done .t{color:var(--dim);text-decoration:line-through}
+.idea .m{display:flex;gap:6px;align-items:center;margin-top:6px;color:var(--dim);font-size:.8rem}
+.idea .m span{flex:1}
+.tabs{display:flex;gap:6px;margin-top:8px}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translateX(-50%);background:var(--pearl);color:#24120e;padding:9px 16px;border-radius:12px;font-weight:600;font-size:.92rem;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:50}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="rosette" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="48" fill="#3a2019" stroke="#d9ac58" stroke-width="1.2"/>
+      <g class="ring">
+        <circle cx="50" cy="50" r="40" fill="none" stroke="#d9ac58" stroke-width="5" stroke-dasharray="2.2 2.2" opacity=".9"/>
+        <circle cx="50" cy="50" r="34" fill="none" stroke="#e07a4f" stroke-width="2.2" stroke-dasharray="5 3" opacity=".8"/>
+      </g>
+      <circle cx="50" cy="50" r="44" fill="none" stroke="#f0cf8a" stroke-width=".8" opacity=".6"/>
+      <circle cx="50" cy="50" r="30" fill="none" stroke="#f0cf8a" stroke-width=".8" opacity=".7"/>
+      <circle cx="50" cy="50" r="27" fill="#120806"/>
+      <g stroke="#e9dcc3" stroke-linecap="round" opacity=".85">
+        <line x1="40" y1="2" x2="40" y2="98" stroke-width=".7"/><line x1="44" y1="2" x2="44" y2="98" stroke-width=".8"/>
+        <line x1="48" y1="2" x2="48" y2="98" stroke-width=".9"/><line x1="52" y1="2" x2="52" y2="98" stroke-width="1.1"/>
+        <line x1="56" y1="2" x2="56" y2="98" stroke-width="1.3"/><line x1="60" y1="2" x2="60" y2="98" stroke-width="1.5"/>
+      </g>
+    </svg>
+    <div class="ttl">
+      <h1>Mi <em>guitarra</em></h1>
+      <p class="hi" id="hi">Elige una herramienta y ponte a tocar.</p>
+    </div>
+    <div class="top">
+      <button class="ib inst" id="inst" hidden title="Instalar como app">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Instalar
+      </button>
+      <button class="ib" id="cfg" title="Ajustes e ideas" aria-label="Ajustes e ideas">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><circle cx="16" cy="7" r="2"/><path d="M4 17h4"/><path d="M12 17h8"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <svg class="strings" id="strings" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="0" y1="3" x2="600" y2="3" stroke-width=".7" opacity=".55"/>
+    <line x1="0" y1="8" x2="600" y2="8" stroke-width=".9" opacity=".62"/>
+    <line x1="0" y1="13" x2="600" y2="13" stroke-width="1.2" opacity=".7"/>
+    <line x1="0" y1="18" x2="600" y2="18" stroke-width="1.6" opacity=".78"/>
+    <line x1="0" y1="23" x2="600" y2="23" stroke-width="2.1" opacity=".86"/>
+    <line x1="0" y1="28" x2="600" y2="28" stroke-width="2.6" opacity=".95"/>
+  </svg>
+
+  <div class="note" id="bkNote" hidden>
+    <p id="bkTxt"></p>
+    <button class="btn sm" id="bkNo">Ahora no</button>
+    <button class="btn sm pri" id="bkYes">Descargar copia</button>
+  </div>
+
+  <a class="cont" id="cont" hidden></a>
+
+  <main id="main"></main>
+  <footer id="ver"></footer>
+</div>
+
+<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
+<div id="toast" hidden></div>
+
+<script>
+'use strict';
+const VER='3.2.0';
+const APP='guitarra-home';
+
+/* ============================================================
+   LAS APPS. Para añadir una nueva: copia una línea y cambia
+   id, carpeta (href), nombre, descripción, color e icono.
+   ============================================================ */
+const IC={
+ metro:'<path d="M8 3h8l3.5 17h-15L8 3Z"/><path d="M12 16 16.5 7"/><circle cx="16.5" cy="7" r="1.2" fill="currentColor"/>',
+ tuner:'<path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l3.5-5"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/><path d="M12 5V3"/><path d="M5.6 7.6 4.2 6.2"/><path d="m18.4 7.6 1.4-1.4"/>',
+ ritmo:'<path d="M7 17V5l10-2v12"/><circle cx="5" cy="17" r="2.2" fill="currentColor"/><circle cx="15" cy="15" r="2.2" fill="currentColor"/><path d="M7 9l10-2"/>',
+ teoria:'<path d="M4 6c2-1.5 5-1.5 8 0v14c-3-1.5-6-1.5-8 0V6Z"/><path d="M12 6c3-1.5 6-1.5 8 0v14c-2-1.5-5-1.5-8 0"/>',
+ loop:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',
+ score:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 11h7M9 14h7M9 17h7"/><circle cx="10.5" cy="17" r="1.1" fill="currentColor"/>',
+ gym:'<path d="M6.5 7v10"/><path d="M17.5 7v10"/><path d="M3.5 9.5v5"/><path d="M20.5 9.5v5"/><path d="M6.5 12h11"/>',
+ plan:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16"/><path d="M9 3v4"/><path d="M15 3v4"/><path d="m9 15 2 2 4-4"/>',
+ solfeo:'<path d="M3 8h18M3 12h18M3 16h18"/><circle cx="9" cy="14" r="2" fill="currentColor"/><path d="M11 14V5"/><circle cx="16" cy="10" r="2" fill="currentColor"/><path d="M18 10V3"/>',
+ oido:'<path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.6 2.3"/>'
+};
+const GROUPS=[
+ {t:'Mi práctica',apps:[
+  {id:'plan',href:'../plandepractica/',n:'Plan de práctica',d:'Qué toca hoy, temporizador por bloques y diario de práctica.',c:'#e07a4f',i:'plan',wide:1}]},
+ {t:'Practicar',apps:[
+  {id:'metronomo',href:'../metronomo/',n:'Metrónomo',d:'Practica con un pulso constante a tu ritmo.',c:'#d9ac58',i:'metro'},
+  {id:'afinador',href:'../afinador/',n:'Afinador',d:'Afina cada cuerda con el micrófono.',c:'#9cc59a',i:'tuner'},
+  {id:'ritmos',href:'../ritmos/',n:'Ritmos',d:'Lee y toca ritmos al azar con las figuras que elijas.',c:'#e07a4f',i:'ritmo'},
+  {id:'gimnasio',href:'../practica/',n:'Gimnasio',d:'Ejercicios de técnica con metrónomo y tu tempo limpio.',c:'#c9a0dc',i:'gym'}]},
+ {t:'Aprender',apps:[
+  {id:'teoria',href:'../teoria/',n:'Teoría',d:'Escalas, acordes, CAGED y tu itinerario de estudio.',c:'#e8c37a',i:'teoria'},
+  {id:'solfeo',href:'../solfeo/',n:'Solfeo',d:'Lee notas en clave de Sol y encuéntralas en el mástil.',c:'#b9c97a',i:'solfeo'},
+  {id:'oido',href:'../oido/',n:'Entrenador auditivo',d:'Intervalos, acordes mayores y menores, progresiones.',c:'#a3a8e0',i:'oido',soon:1},
+  {id:'loop',href:'../loop/',n:'Bucles',d:'Repite un trozo de vídeo, compás a compás.',c:'#86b6cc',i:'loop'}]},
+ {t:'Repertorio',apps:[
+  {id:'partituras',href:'../editorpartituras/',n:'Partituras',d:'Edita, anota y practica tus piezas con acompañamiento.',c:'#e3a385',i:'score'}]}
+];
+const ALL=GROUPS.flatMap(g=>g.apps);
+
+/* ============================================================
+   IndexedDB propia («guitarraHomeDB»). Nunca toca ni borra
+   las bases de datos de las demás apps del sitio.
+   ============================================================ */
+const DBN='guitarraHomeDB';let DB=null;
+function dbOpen(){return new Promise(r=>{try{const q=indexedDB.open(DBN,1);q.onupgradeneeded=()=>{const d=q.result;if(!d.objectStoreNames.contains('kv'))d.createObjectStore('kv');if(!d.objectStoreNames.contains('ideas'))d.createObjectStore('ideas',{keyPath:'id'})};q.onsuccess=()=>{DB=q.result;r(DB)};q.onerror=()=>r(null)}catch(e){r(null)}})}
+function tx(st,mode,fn){return new Promise((res,rej)=>{if(!DB)return res(null);const t=DB.transaction(st,mode),s=t.objectStore(st);let out;const q=fn(s);if(q)q.onsuccess=()=>{out=q.result};t.oncomplete=()=>res(out);t.onerror=t.onabort=()=>rej(t.error)})}
+const kvGet=k=>tx('kv','readonly',s=>s.get(k));
+const kvSet=(k,v)=>tx('kv','readwrite',s=>s.put(v,k));
+const ideasAll=()=>tx('ideas','readonly',s=>s.getAll()).then(a=>(a||[]).sort((x,y)=>(x.done-y.done)||(y.t-x.t)));
+
+let P={bkM:1,bkC:1,win:'misma'};   // ajustes
+let BK={t:0,n:0};                  // última copia y cambios sin copia
+let LAST=null;                     // última app abierta
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(m,ms=2200){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,ms)}
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+
+/* ---------- portada ---------- */
+function greet(){const h=new Date().getHours();return h<6?'Buenas noches':h<14?'Buenos días':h<21?'Buenas tardes':'Buenas noches'}
+function render(){
+ $('#hi').innerHTML=greet()+'.<span class="x"> Elige una herramienta y ponte a tocar.</span>';
+ const tgt=P.win==='nueva'?' target="_blank" rel="noopener"':'';
+ $('#main').innerHTML=GROUPS.map(g=>`<section><h2>${esc(g.t)}</h2><ul class="grid">${g.apps.map(a=>a.soon?`<li><div class="tile soon" style="--ac:${a.c}" title="En preparación"><span class="ic" aria-hidden="true">${svg(a.i)}</span><span class="tx"><h3>${esc(a.n)}</h3><p>Próximamente · ${esc(a.d)}</p></span><span class="ar" aria-hidden="true">⏳</span></div></li>`:`<li${a.wide?' class="wide"':''}><a class="tile" style="--ac:${a.c}" href="${a.href}" data-id="${a.id}"${tgt}><span class="ic" aria-hidden="true">${svg(a.i)}</span><span class="tx"><h3>${esc(a.n)}</h3><p>${esc(a.d)}</p></span><span class="ar" aria-hidden="true">›</span></a></li>`).join('')}</ul></section>`).join('');
+ const L=ALL.find(a=>a.id===LAST),c=$('#cont');
+ if(L){c.hidden=false;c.href=L.href;c.dataset.id=L.id;if(P.win==='nueva'){c.target='_blank';c.rel='noopener'}else{c.removeAttribute('target')}
+  c.style.setProperty('--ac',L.c);c.innerHTML=`<span class="ic" style="--ac:${L.c}">${svg(L.i)}</span><span><small>Seguir con</small> <b>${esc(L.n)}</b></span><span class="go">›</span>`}
+ else c.hidden=true;
+ $('#ver').textContent='Mi guitarra · versión '+VER;
+}
+/* al tocar una app: las cuerdas vibran, se apunta como «última» y se abre */
+document.addEventListener('click',async e=>{
+ const a=e.target.closest('a[data-id]');if(!a)return;
+ const s=$('#strings');s.classList.remove('pluck');void s.getBoundingClientRect();s.classList.add('pluck');
+ if(a.target==='_blank'){LAST=a.dataset.id;kvSet('last',LAST).catch(()=>{});setTimeout(render,400);return}
+ e.preventDefault();LAST=a.dataset.id;
+ try{await Promise.race([kvSet('last',LAST),new Promise(r=>setTimeout(r,250))])}catch(er){}
+ location.href=a.href;
+});
+
+/* ---------- instalar ---------- */
+let BIP=null;
+const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();BIP=e;if(!standalone())$('#inst').hidden=false});
+addEventListener('appinstalled',()=>{$('#inst').hidden=true;BIP=null;toast('Instalada ✓')});
+$('#inst').onclick=async()=>{if(!BIP)return;BIP.prompt();try{await BIP.userChoice}catch(e){}BIP=null;$('#inst').hidden=true};
+
+/* ---------- copia de seguridad ---------- */
+async function bkObj(){return{app:APP,ver:VER,v:1,date:new Date().toISOString(),data:{ideas:await ideasAll(),prefs:P}}}
+function dl(obj,name){const b=new Blob([JSON.stringify(obj,null,1)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+async function expJSON(){const o=await bkObj();dl(o,'guitarra_home_copia_'+o.date.slice(0,10)+'.json');BK={t:Date.now(),n:0};await kvSet('bk',BK);$('#bkNote').hidden=true;toast('Copia descargada')}
+async function change(){BK.n=(BK.n||0)+1;await kvSet('bk',BK)}
+const validIdea=i=>i&&typeof i==='object'&&typeof i.id==='string'&&typeof i.txt==='string'&&typeof i.t==='number';
+function impJSON(){const inp=document.createElement('input');inp.type='file';inp.accept='.json,application/json';inp.onchange=async()=>{
+ const f=inp.files[0];if(!f)return;let o;
+ try{o=JSON.parse(await f.text())}catch(e){return alert('El archivo no es una copia válida. No se ha tocado nada.')}
+ if(!o||o.app!==APP||!o.data||!Array.isArray(o.data.ideas)||!o.data.ideas.every(validIdea))return alert('Este archivo no es una copia de «Mi guitarra». No se ha tocado nada.');
+ if(!confirm('Se descargará primero una copia de lo que tienes ahora y después se sustituirán tus ideas y ajustes por los de la copia ('+o.data.ideas.length+' ideas). ¿Seguir?'))return;
+ dl(await bkObj(),'guitarra_home_PREVIA_'+new Date().toISOString().slice(0,10)+'.json');
+ const ideas=o.data.ideas.map(i=>({id:i.id,txt:i.txt,t:i.t,done:i.done?1:0}));
+ await tx('ideas','readwrite',s=>{s.clear();ideas.forEach(i=>s.put(i))});
+ const p=o.data.prefs||{};if(p.bkM>0)P.bkM=+p.bkM;if(p.bkC>0)P.bkC=+p.bkC;if(['misma','nueva'].includes(p.win))P.win=p.win;await kvSet('prefs',P);
+ BK={t:Date.now(),n:0};await kvSet('bk',BK);render();openCfg();toast('Copia restaurada')};inp.click()}
+async function bkCheck(){
+ const n=(await ideasAll()).length;if(!n)return;                     // sin datos, nada que copiar
+ const months=BK.t?(Date.now()-BK.t)/(30.44*864e5):Infinity;
+ if((BK.n||0)>=P.bkC||(BK.t&&months>=P.bkM)||(!BK.t&&BK.n>0)){
+  $('#bkTxt').textContent=(BK.t?'Tu última copia es del '+new Date(BK.t).toLocaleDateString('es-ES'):'Aún no has hecho ninguna copia')+(BK.n?' y hay '+BK.n+' cambio'+(BK.n>1?'s':'')+' sin copiar.':'.')+' ¿Descargas una copia de tus ideas?';
+  $('#bkNote').hidden=false}}
+$('#bkYes').onclick=expJSON;$('#bkNo').onclick=()=>$('#bkNote').hidden=true;
+
+/* ---------- ajustes e ideas ---------- */
+let TAB='ideas',EDIT=null;
+async function openCfg(){const d=$('#dlg');await drawCfg();if(!d.open)d.showModal()}
+async function drawCfg(){
+ const ideas=await ideasAll(),open=ideas.filter(i=>!i.done).length;
+ const bd=BK.t?new Date(BK.t).toLocaleDateString('es-ES'):'nunca';
+ $('#sheet').innerHTML=`<div class="sh"><h3>Ajustes</h3><button class="ib" data-a="x" aria-label="Cerrar">✕</button></div>
+ <div class="tabs"><button class="btn sm ${TAB==='ideas'?'pri':''}" data-a="tab" data-t="ideas">💡 Ideas${open?' ('+open+')':''}</button><button class="btn sm ${TAB==='aj'?'pri':''}" data-a="tab" data-t="aj">⚙️ Ajustes y copia</button></div>
+ ${TAB==='ideas'?`
+ <div class="blk" style="border-top:none"><b>Ideas de mejora</b><p class="dimt">Apunta lo que se te ocurra para cualquiera de tus apps de guitarra.</p>
+  <textarea id="itx" placeholder="Escribe una idea… (admite varias líneas)"></textarea>
+  <div class="row"><button class="btn pri" data-a="add">Guardar idea</button></div>
+  ${ideas.length?ideas.map(i=>`<div class="idea ${i.done?'done':''}">${EDIT===i.id?`<textarea id="etx">${esc(i.txt)}</textarea><div class="row"><button class="btn sm pri" data-a="sv" data-id="${i.id}">Guardar</button><button class="btn sm" data-a="ce">Cancelar</button></div>`:`<div class="t">${esc(i.txt)}</div>
+   <div class="m"><span>${new Date(i.t).toLocaleDateString('es-ES')}${i.done?' · hecha':''}</span>
+   <button class="btn sm" data-a="dn" data-id="${i.id}">${i.done?'↺ Pendiente':'✓ Hecha'}</button><button class="btn sm" data-a="ed" data-id="${i.id}">✎</button><button class="btn sm" data-a="del" data-id="${i.id}" aria-label="Borrar">🗑</button></div>`}</div>`).join(''):'<p class="dimt" style="margin-top:10px">Aún no hay ideas.</p>'}
+ </div>`:`
+ <div class="blk" style="border-top:none"><b>Abrir las apps</b>
+  <label class="ln"><span class="dimt">Dónde se abre cada app al tocarla</span><span class="seg"><button data-a="win" data-v="misma" class="${P.win==='misma'?'on':''}">Aquí mismo</button><button data-a="win" data-v="nueva" class="${P.win==='nueva'?'on':''}">Aparte</button></span></label>
+  <p class="dimt" style="margin-top:6px">«Aquí mismo»: la app se abre en esta ventana y vuelves con el gesto o botón Atrás. «Aparte»: se abre en otra ventana o pestaña y esta queda libre (en algunos móviles se abrirá la app instalada; depende del navegador).</p></div>
+ <div class="blk"><b>Copia de seguridad</b><p class="dimt">Guarda tus ideas y ajustes. Última copia: ${bd} · cambios sin copiar: ${BK.n||0}.</p>
+  <div class="row"><button class="btn pri" data-a="exp">Descargar copia</button><button class="btn" data-a="imp">Restaurar una copia</button></div>
+  <label class="ln"><span>Proponer copia al entrar si pasan (meses)</span><input type="number" min="1" inputmode="numeric" id="bkM" value="${P.bkM}"></label>
+  <label class="ln"><span>…o si hay (cambios sin copiar)</span><input type="number" min="1" inputmode="numeric" id="bkC" value="${P.bkC}"></label></div>
+ <div class="blk"><b>Instalar como app</b><p class="dimt">${standalone()?'Ya la estás usando instalada ✓':'En el móvil: menú del navegador (⋮) → «Instalar app» o «Añadir a pantalla de inicio». Si aparece el botón «Instalar» arriba, también sirve.'}</p></div>
+ <div class="blk"><b>Acerca de</b><p class="dimt">Mi guitarra · versión ${VER}. Esta página solo guarda tus ideas, tus ajustes y la última app abierta, en su propia base de datos del navegador; no toca los datos de las demás apps. Funciona sin conexión una vez abierta.</p></div>`}`;
+ const m=$('#bkM'),c=$('#bkC');
+ if(m)m.onchange=async()=>{P.bkM=Math.max(1,+m.value||1);await kvSet('prefs',P)};
+ if(c)c.onchange=async()=>{P.bkC=Math.max(1,+c.value||1);await kvSet('prefs',P)};
+}
+$('#cfg').onclick=openCfg;
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').close()});
+$('#sheet').addEventListener('click',async e=>{
+ const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,id=b.dataset.id;
+ if(a==='x')return $('#dlg').close();
+ if(a==='tab'){TAB=b.dataset.t;EDIT=null}
+ else if(a==='add'){const v=$('#itx').value.trim();if(!v)return toast('Escribe la idea primero');await tx('ideas','readwrite',s=>s.put({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),txt:v,t:Date.now(),done:0}));await change();toast('Idea guardada')}
+ else if(a==='dn'){const i=(await ideasAll()).find(x=>x.id===id);if(i){i.done=i.done?0:1;await tx('ideas','readwrite',s=>s.put(i));await change()}}
+ else if(a==='ed')EDIT=id;
+ else if(a==='ce')EDIT=null;
+ else if(a==='sv'){const v=$('#etx').value.trim();if(!v)return toast('La idea no puede quedar vacía');const i=(await ideasAll()).find(x=>x.id===id);if(i){i.txt=v;await tx('ideas','readwrite',s=>s.put(i));await change()}EDIT=null}
+ else if(a==='del'){if(!confirm('¿Borrar esta idea?'))return;await tx('ideas','readwrite',s=>s.delete(id));await change()}
+ else if(a==='win'){P.win=b.dataset.v;await kvSet('prefs',P);render()}
+ else if(a==='exp')return expJSON().then(drawCfg);
+ else if(a==='imp')return impJSON();
+ drawCfg();
+});
+
+/* ---------- arranque ---------- */
+(async()=>{
+ render();
+ await dbOpen();
+ try{const p=await kvGet('prefs');if(p)P=Object.assign(P,p);const b=await kvGet('bk');if(b)BK=b;LAST=await kvGet('last')||null}catch(e){}
+ render();bkCheck();
+ if(standalone())$('#inst').hidden=true;
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body>
+</html>
