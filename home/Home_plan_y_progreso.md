@@ -1,6 +1,6 @@
 # Mi guitarra (home) · plan y progreso
 
-**Versión actual:** 3.2.0 (5 dic 2026: se añaden Plan de práctica, Solfeo y el Entrenador auditivo «próximamente») · carpeta `/home` de guitarraapp.github.io
+**Versión actual:** 3.2.1 (5 dic 2026: Plan de práctica, Solfeo y Entrenador auditivo, ya publicado) · carpeta `/home` de guitarraapp.github.io
 
 ## Qué es
 Portada instalable (PWA) que enlaza todas las apps de guitarra. Las apps siguen en su carpeta de la raíz.
@@ -14,7 +14,7 @@ Portada instalable (PWA) que enlaza todas las apps de guitarra. Las apps siguen 
 | Gimnasio (Gimnasio de guitarra) | /practica/ | Practicar |
 | Teoría | /teoria/ | Aprender |
 | Solfeo | /solfeo/ | Aprender |
-| Entrenador auditivo | /oido/ (**próximamente**: ficha atenuada, no se abre) | Aprender |
+| Entrenador auditivo | /oido/ | Aprender |
 | Bucles | /loop/ | Aprender |
 | Partituras | /editorpartituras/ (cuando pase a /partituras/, cambiar `href` en GROUPS) | Repertorio |
 
@@ -22,7 +22,7 @@ Para añadir una app: en `index.html`, lista `GROUPS`, copiar una línea y cambi
 
 ## Normas cumplidas
 - Solo IndexedDB, base propia `guitarraHomeDB` (ideas, ajustes, última app). No toca ni borra datos de otras apps.
-- Service worker con ámbito `/home/`, cachés con prefijo `home-` (ahora `home-v3-2`); solo borra las suyas y no intercepta otras carpetas.
+- Service worker con ámbito `/home/`, cachés con prefijo `home-` (ahora `home-v3-2-1`); solo borra las suyas y no intercepta otras carpetas.
 - Sin librerías ni fuentes externas. CSP: todo `self`.
 - Ideas de mejora en Ajustes (multilínea, hecha/pendiente, editar, borrar).
 - Aviso de copia al entrar: más de 1 mes o 1 cambio (configurable). Restaurar valida el archivo y descarga antes una copia previa.
@@ -36,6 +36,5 @@ Para añadir una app: en `index.html`, lista `GROUPS`, copiar una línea y cambi
 - Funciona sin conexión.
 
 ## Pendiente / ideas
-- Quitar `soon:1` del Entrenador auditivo cuando se publique en /oido/.
 - Pasar Partituras a /partituras/ cuando deje de ser versión de pruebas.
 - Añadir Mi música si vive en este mismo sitio.
