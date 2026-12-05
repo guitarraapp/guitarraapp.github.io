@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#15171d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'">
 <title>Afinador de guitarra</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <style>
 :root{--bg:#15171d;--panel:#1e2128;--line:#32363f;--amber:#ffb224;--ok:#6fd68e;--tx:#f4f2ec;--dim:#9a9ca6}
 *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -64,11 +68,19 @@ h3{font-size:.85rem;font-weight:600;color:var(--dim);margin:16px 0 8px}
 select{width:100%;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--tx);font-size:16px;padding:0 12px}
 .hl{font-size:.78rem;color:var(--dim);margin-top:6px;line-height:1.4}
 button:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#bk{background:#2a2410;border:1px solid #5a4a1a;border-radius:12px;padding:8px 10px;font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}#bk p{flex:1;min-width:11em}#bk[hidden],#inst[hidden]{display:none}
+.sb{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--tx);font-size:.92rem;font-weight:600}.sb.pri{background:var(--amber);color:#111;border-color:var(--amber)}.sb.s{min-height:32px;padding:0 10px;font-size:.82rem}
+textarea{width:100%;min-height:80px;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--tx);font-size:16px;padding:10px;resize:vertical;font-family:inherit}
+.idea{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px}.idea .t{white-space:pre-wrap;word-break:break-word}.idea.done .t{color:var(--dim);text-decoration:line-through}
+.idea .m{display:flex;gap:6px;align-items:center;margin-top:6px;color:var(--dim);font-size:.8rem}.idea .m span{flex:1}
+.bkr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--dim);font-size:.9rem;margin-top:8px}.bkr input{width:60px;height:38px;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--tx);font-size:16px}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 90px);transform:translateX(-50%);background:var(--tx);color:#111;padding:9px 16px;border-radius:12px;font-weight:600;font-size:.92rem;z-index:20}#toast[hidden]{display:none}
 </style>
 </head>
 <body>
 <div id="app">
 <header><span id="tl">Afinador</span><span id="meta"></span><div id="lv" title="Nivel de entrada"><i id="lvb"></i></div><button id="gear" aria-label="Ajustes">⚙</button></header>
+<div id="bk" hidden><p id="bkT"></p><button class="sb s" id="bkNo">Ahora no</button><button class="sb s pri" id="bkYes">Descargar copia</button></div>
 <main>
 <div id="disp"><div id="note">—</div><div id="sol"></div><div id="cents"></div></div>
 <div><div id="gauge"><div id="zone"></div><div id="needle"></div></div>
@@ -96,7 +108,21 @@ button:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:
 <p class="hl">Si cuesta que detecte la cuerda, sube la sensibilidad. Si capta ruido de fondo, bájala.</p>
 <h3>Estabilidad de la aguja</h3><div class="chips" id="c-st"></div>
 <p class="hl">Rápido: reacciona al instante pero tiembla. Normal: equilibrio. Estable: aguja muy tranquila, tarda ~1 s en asentarse.</p>
+<h3>Ideas de mejora</h3>
+<textarea id="itx" placeholder="Escribe una idea… (admite varias líneas)"></textarea>
+<div style="margin-top:8px"><button class="sb pri" id="iAdd">Guardar idea</button></div>
+<div id="ideas"></div>
+<h3>Copia de seguridad</h3>
+<p class="hl" id="bkInfo"></p>
+<div class="chips"><button class="sb" id="expB">Descargar copia</button><button class="sb" id="impB">Restaurar una copia</button><input type="file" id="impF" accept=".json,application/json" hidden></div>
+<div class="bkr"><span>Proponer copia al entrar si pasan</span><input type="number" id="bkM" min="1"><span>meses o hay</span><input type="number" id="bkC" min="1"><span>ideas nuevas sin copiar</span></div>
+<h3>Instalar</h3>
+<p class="hl" id="instT">En el móvil: menú del navegador (⋮) → «Instalar app» o «Añadir a pantalla de inicio».</p>
+<div class="chips"><button class="sb pri" id="inst" hidden>Instalar como app</button></div>
+<h3>Acerca de</h3>
+<p class="hl" id="about"></p>
 </div></div></div>
+<div id="toast" hidden></div>
 
 <script>
 const $=s=>document.querySelector(s);
@@ -106,12 +132,18 @@ const NN=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'],SN=['D
 /* k = muestras de la mediana, a = suavizado de la aguja, db = zona muerta (cents) */
 const STAB=[{n:'Rápido',k:2,a:.5,db:0},{n:'Normal',k:6,a:.2,db:.3},{n:'Estable',k:16,a:.06,db:.6}];
 const GAINS=[{n:'Normal',g:4},{n:'Alta',g:10},{n:'Máxima',g:24}];
-let S={a4:440,tun:'Estándar',stab:1,gain:1,off:[0,0,0,0,0,0]};
-try{Object.assign(S,JSON.parse(localStorage.getItem('tuner1')||'{}'))}catch(e){}
-if(!TUN[S.tun])S.tun='Estándar';
-if(!Array.isArray(S.off)||S.off.length!==6)S.off=[0,0,0,0,0,0];
-if(!GAINS[S.gain])S.gain=1;
-const save=()=>{try{localStorage.setItem('tuner1',JSON.stringify(S))}catch(e){}};
+const VER='2.0.0',APP='afinador';
+const DEF={a4:440,tun:'Estándar',stab:1,gain:1,off:[0,0,0,0,0,0]};
+let S={...DEF,off:[0,0,0,0,0,0]},IDEAS=[],BK={t:0,n:0},CF={bkM:1,bkC:1};
+/* ---------- datos: solo IndexedDB propia «afinadorDB» (no toca nada de las demás apps) ---------- */
+let DB=null;
+function dbOpen(){return new Promise(r=>{try{const q=indexedDB.open('afinadorDB',1);q.onupgradeneeded=()=>{const d=q.result;d.createObjectStore('kv');d.createObjectStore('ideas',{keyPath:'id'})};q.onsuccess=()=>{DB=q.result;r(DB)};q.onerror=()=>r(null)}catch(e){r(null)}})}
+function tx(st,mode,fn){return new Promise(res=>{if(!DB)return res(null);try{const t=DB.transaction(st,mode),s=t.objectStore(st);let out;const q=fn(s);if(q)q.onsuccess=()=>{out=q.result};t.oncomplete=()=>res(out);t.onerror=t.onabort=()=>res(null)}catch(e){res(null)}})}
+const kvGet=k=>tx('kv','readonly',s=>s.get(k)),kvSet=(k,v)=>tx('kv','readwrite',s=>s.put(v,k));
+let svT=0;const save=()=>{clearTimeout(svT);svT=setTimeout(()=>kvSet('prefs',JSON.parse(JSON.stringify(S))),300)};
+function clean(o){const x={...DEF,off:[0,0,0,0,0,0]};if(!o||typeof o!=='object')return x;
+  if(+o.a4>=415&&+o.a4<=466)x.a4=Math.round(+o.a4);if(TUN[o.tun])x.tun=o.tun;if(STAB[+o.stab])x.stab=+o.stab;if(GAINS[+o.gain])x.gain=+o.gain;
+  if(Array.isArray(o.off)&&o.off.length===6&&o.off.every(v=>Number.isInteger(v)&&v>=-12&&v<=12))x.off=o.off.slice();return x}
 const ST=()=>STAB[S.stab]||STAB[1];
 const freq=m=>S.a4*2**((m-69)/12);
 const cl=c=>Math.max(-50,Math.min(50,c));
@@ -265,7 +297,9 @@ $('#ref').onclick=()=>{
   refStop=()=>{clearTimeout(tm);g.gain.setTargetAtTime(0,ac.currentTime,.03);setTimeout(()=>oscs.forEach(o=>{try{o.stop()}catch(e){}}),300)};
 };
 
-/* ---------- ajustes ---------- */
+/* ---------- ajustes (se montan al arrancar, tras leer los datos) ---------- */
+let drawA4=()=>{};
+function initUI(){
 function chips(id,items,cur,fn){
   const el=$(id),draw=()=>{el.innerHTML='';items.forEach(([v,l])=>{
     const b=document.createElement('button');b.className='chip'+(String(cur())===String(v)?' sel':'');b.textContent=l;
@@ -273,7 +307,7 @@ function chips(id,items,cur,fn){
   draw();return draw;
 }
 function setA4(v){S.a4=Math.max(415,Math.min(466,v));$('#a4').textContent=S.a4+' Hz';hist=[];done=[];inSince=0;save();drawA4();drawStrs();updMeta()}
-const drawA4=chips('#c-a4',[[432,'432'],[436,'436'],[440,'440'],[442,'442']],()=>S.a4,setA4);
+drawA4=chips('#c-a4',[[432,'432'],[436,'436'],[440,'440'],[442,'442']],()=>S.a4,setA4);
 chips('#c-st',STAB.map((s,i)=>[i,s.n]),()=>S.stab,v=>{S.stab=+v;hist=[]});
 chips('#c-gn',GAINS.map((s,i)=>[i,s.n]),()=>S.gain,v=>{S.gain=+v;if(gn)gn.gain.value=GAINS[S.gain].g});
 $('#tun').innerHTML=Object.keys(TUN).map(k=>`<option>${k} (${TUN[k].replace(/\d/g,'').replace(/#/g,'♯').replace(/b/g,'♭')})</option>`).join('');
@@ -289,6 +323,61 @@ document.querySelectorAll('[data-a]').forEach(b=>{
 });
 {const g=$('#gauge');for(let c=-50;c<=50;c+=10){const t=document.createElement('i');t.className='t'+(c%50===0?' m':'');t.style.left=(50+c)+'%';g.appendChild(t)}}
 $('#a4').textContent=S.a4+' Hz';setTuning();
+}
+
+/* ---------- ideas de mejora ---------- */
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let TT=0;const toast=(m,ms=2000)=>{const t=$('#toast');clearTimeout(TT);t.textContent=m;t.hidden=false;TT=setTimeout(()=>t.hidden=true,ms)};
+let EDIT=null;
+async function change(){BK.n=(BK.n||0)+1;await kvSet('bk',BK)}
+function drawMore(){
+  const L=IDEAS.slice().sort((a,b)=>(a.done-b.done)||(b.date-a.date));
+  $('#ideas').innerHTML=L.map(i=>`<div class="idea ${i.done?'done':''}">${EDIT===i.id?`<textarea id="etx">${esc(i.text)}</textarea><div class="m"><span></span><button class="sb s pri" data-i="sv" data-id="${i.id}">Guardar</button><button class="sb s" data-i="ce">Cancelar</button></div>`:`<div class="t">${esc(i.text)}</div><div class="m"><span>${new Date(i.date).toLocaleDateString('es-ES')}${i.done?' · implementada':''}</span><button class="sb s" data-i="dn" data-id="${i.id}">${i.done?'↺ Pendiente':'✓ Implementada'}</button><button class="sb s" data-i="ed" data-id="${i.id}" aria-label="Editar">✎</button><button class="sb s" data-i="del" data-id="${i.id}" aria-label="Borrar">🗑</button></div>`}</div>`).join('')||'<p class="hl">Aún no hay ideas.</p>';
+  $('#bkInfo').textContent='Guarda tus ajustes (La₄, afinación, cuerdas, sensibilidad) y tus ideas. Última copia: '+(BK.t?new Date(BK.t).toLocaleDateString('es-ES'):'nunca')+' · ideas nuevas o cambiadas sin copiar: '+(BK.n||0)+'.';
+  $('#bkM').value=CF.bkM;$('#bkC').value=CF.bkC;
+  $('#about').textContent='Afinador · versión '+VER+'. Guarda tus ajustes y tus ideas en su propia base de datos del navegador (afinadorDB); no toca los datos de tus otras apps. Funciona sin conexión una vez instalada. El micrófono solo se usa mientras está activado y nada sale del móvil.';
+  if(matchMedia('(display-mode: standalone)').matches)$('#instT').textContent='Ya la estás usando instalada ✓';
+}
+$('#gear').addEventListener('click',drawMore);
+$('#iAdd').onclick=async()=>{const v=$('#itx').value.trim();if(!v)return toast('Escribe la idea primero');const i={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),text:v.slice(0,4000),done:false,date:Date.now()};IDEAS.push(i);await tx('ideas','readwrite',s=>s.put(i));await change();$('#itx').value='';drawMore();toast('Idea guardada')};
+$('#ideas').addEventListener('click',async e=>{const b=e.target.closest('[data-i]');if(!b)return;const a=b.dataset.i,i=IDEAS.find(x=>x.id===b.dataset.id);
+  if(a==='ed')EDIT=i.id;else if(a==='ce')EDIT=null;
+  else if(a==='sv'){const v=$('#etx').value.trim();if(!v)return toast('La idea no puede quedar vacía');i.text=v.slice(0,4000);await tx('ideas','readwrite',s=>s.put(i));await change();EDIT=null}
+  else if(a==='dn'){i.done=!i.done;await tx('ideas','readwrite',s=>s.put(i));await change()}
+  else if(a==='del'){if(!confirm('¿Borrar esta idea?'))return;IDEAS=IDEAS.filter(x=>x!==i);await tx('ideas','readwrite',s=>s.delete(i.id));await change()}
+  drawMore()});
+/* ---------- copia de seguridad ---------- */
+const bkObj=()=>({app:APP,ver:VER,v:1,date:new Date().toISOString(),data:{prefs:S,ideas:IDEAS,cfg:CF}});
+function dl(o,name){const u=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+async function expB(){const o=bkObj();dl(o,'afinador_v'+VER+'_copia_'+o.date.slice(0,10)+'.json');BK={t:Date.now(),n:0};await kvSet('bk',BK);$('#bk').hidden=true;drawMore();toast('Copia descargada')}
+$('#expB').onclick=expB;$('#bkYes').onclick=expB;$('#bkNo').onclick=()=>$('#bk').hidden=true;
+$('#impB').onclick=()=>$('#impF').click();
+$('#impF').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let o;try{o=JSON.parse(await f.text())}catch(x){return alert('El archivo no es una copia válida. No se ha tocado nada.')}
+  const d=o&&o.app===APP&&o.data;if(!d||typeof d.prefs!=='object'||!Array.isArray(d.ideas)||!d.ideas.every(i=>i&&typeof i.id==='string'&&typeof i.text==='string'))return alert('Este archivo no es una copia del Afinador. No se ha tocado nada.');
+  if(!confirm('Se descargará primero una copia de lo que tienes ahora y luego se sustituirán tus ajustes e ideas ('+d.ideas.length+'). ¿Seguir?'))return;
+  if(listening)pause();dl(bkObj(),'afinador_v'+VER+'_PREVIA_'+new Date().toISOString().slice(0,10)+'.json');
+  await kvSet('prefs',clean(d.prefs));
+  const L=d.ideas.map(i=>({id:String(i.id).slice(0,40),text:String(i.text).slice(0,4000),done:!!i.done,date:+i.date||Date.now()}));await tx('ideas','readwrite',s=>{s.clear();L.forEach(i=>s.put(i))});
+  if(d.cfg)await kvSet('cfg',{bkM:Math.max(1,+d.cfg.bkM||1),bkC:Math.max(1,+d.cfg.bkC||1)});
+  await kvSet('bk',{t:Date.now(),n:0});alert('Copia restaurada.');location.reload()};
+['bkM','bkC'].forEach(k=>$('#'+k).onchange=async e=>{CF[k]=Math.max(1,Math.round(+e.target.value)||1);e.target.value=CF[k];await kvSet('cfg',CF);toast('Guardado')});
+/* aviso al entrar: solo si hay ideas que copiar (los ajustes no cuentan como cambio) */
+function bkCheck(){if(!IDEAS.length)return;const months=BK.t?(Date.now()-BK.t)/(30.44*864e5):1e9;if(months>=CF.bkM||(BK.n||0)>=CF.bkC){$('#bkT').textContent=(BK.t?'Tu última copia es del '+new Date(BK.t).toLocaleDateString('es-ES'):'Aún no has hecho ninguna copia')+(BK.n?' y hay '+BK.n+' cambio'+(BK.n>1?'s':'')+' en tus ideas':'')+'.';$('#bk').hidden=false}}
+/* ---------- instalar ---------- */
+let BIP=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();BIP=e;$('#inst').hidden=false});
+$('#inst').onclick=async()=>{if(!BIP)return;BIP.prompt();try{await BIP.userChoice}catch(e){}BIP=null;$('#inst').hidden=true};
+/* ---------- arranque ---------- */
+(async()=>{
+  await dbOpen();
+  let p=await kvGet('prefs');
+  if(!p){ /* primera vez: recoge los ajustes de la versión anterior (localStorage «tuner1») y borra SOLO esa clave */
+    try{const old=localStorage.getItem('tuner1');if(old){p=clean(JSON.parse(old));await kvSet('prefs',p);localStorage.removeItem('tuner1')}}catch(e){}}
+  S=clean(p);
+  IDEAS=(await tx('ideas','readonly',s=>s.getAll()))||[];BK=(await kvGet('bk'))||BK;CF={...CF,...((await kvGet('cfg'))||{})};
+  initUI();setTimeout(bkCheck,600);
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
 </script>
 </body>
 </html>
