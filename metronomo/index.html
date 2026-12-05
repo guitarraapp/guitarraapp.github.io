@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#15171d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'">
 <title>Metrónomo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <style>
 :root{--bg:#15171d;--panel:#1e2128;--line:#32363f;--amber:#ffb224;--soft:#e9e6dd;--mute:#ff5a4d;--tx:#f4f2ec;--dim:#9a9ca6}
 *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -50,6 +54,13 @@ footer{padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
 #play{width:100%;height:64px;border-radius:18px;border:0;background:var(--amber);color:#111;font-size:1.3rem;font-weight:800}
 #play.on{background:var(--mute);color:#fff}
 button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#bk{background:#2a2410;border:1px solid #5a4a1a;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:.92rem;display:flex;flex-wrap:wrap;gap:8px;align-items:center}#bk p{flex:1;min-width:12em}#bk[hidden],#inst[hidden]{display:none}
+.sb{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--tx);font-size:.92rem;font-weight:600}.sb.pri{background:var(--amber);color:#111;border-color:var(--amber)}.sb.s{min-height:32px;padding:0 10px;font-size:.82rem}
+textarea{width:100%;min-height:80px;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--tx);font-size:16px;padding:10px;resize:vertical;font-family:inherit}
+.idea{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.idea .t{white-space:pre-wrap;word-break:break-word}.idea.done .t{color:var(--dim);text-decoration:line-through}
+.idea .m{display:flex;gap:6px;align-items:center;margin-top:6px;color:var(--dim);font-size:.8rem}.idea .m span{flex:1}
+.txt{color:var(--dim);font-size:.88rem;line-height:1.45}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 90px);transform:translateX(-50%);background:var(--soft);color:#111;padding:9px 16px;border-radius:12px;font-weight:600;font-size:.92rem;z-index:9}#toast[hidden]{display:none}
 @media (orientation:landscape) and (max-height:520px){
 #app{max-width:none}main{display:flex;gap:24px}#l,#r{flex:1;min-width:0}#bpm{font-size:4.5rem}.pad{height:48px}}
 </style>
@@ -60,6 +71,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2
 <div id="prog"><i id="bar"></i></div>
 <main>
 <div id="l">
+<div id="bk" hidden><p id="bkT"></p><button class="sb s" id="bkNo">Ahora no</button><button class="sb s pri" id="bkYes">Descargar copia</button></div>
 <div id="pads"></div>
 <p class="hint">Toca un tiempo para cambiarlo: acento, normal o silencio</p>
 <div class="bpmrow">
@@ -72,7 +84,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2
 <div class="sl"><input type="range" id="sl" min="30" max="250" aria-label="BPM"><button id="tap">Tap</button></div>
 </div>
 <div id="r">
-<nav id="tabs"><button class="sel" data-t="0">Ritmo</button><button data-t="1">Sonido</button><button data-t="2">Práctica</button></nav>
+<nav id="tabs"><button class="sel" data-t="0">Ritmo</button><button data-t="1">Sonido</button><button data-t="2">Práctica</button><button data-t="3">Más</button></nav>
 <section id="p0">
 <h3>Compás</h3><div class="chips" id="c-ts"></div>
 <h3>Subdivisión</h3><div class="chips" id="c-sub"></div>
@@ -90,23 +102,45 @@ button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2
 <div class="row"><span>Subir el tempo solo</span><input type="checkbox" data-k="tOn" aria-label="Activar entrenador"></div>
 <div class="row s"><span>Subir</span><input type="number" data-k="tInc" min="1"><span>BPM cada</span><input type="number" data-k="tEvery" min="1"><span>compases, hasta</span><input type="number" data-k="tMax" min="30"><span>BPM</span></div>
 </section>
+<section id="p3" hidden>
+<h3>Ideas de mejora</h3>
+<textarea id="itx" placeholder="Escribe una idea… (admite varias líneas)"></textarea>
+<div><button class="sb pri" id="iAdd">Guardar idea</button></div>
+<div id="ideas" style="display:flex;flex-direction:column;gap:8px"></div>
+<h3>Copia de seguridad</h3>
+<p class="txt" id="bkInfo"></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="sb" id="expB">Descargar copia</button><button class="sb" id="impB">Restaurar una copia</button><input type="file" id="impF" accept=".json,application/json" hidden></div>
+<div class="row s"><span>Proponer copia al entrar si pasan</span><input type="number" id="bkM" min="1"><span>meses o hay</span><input type="number" id="bkC" min="1"><span>ideas nuevas sin copiar</span></div>
+<h3>Instalar</h3>
+<p class="txt" id="instT">En el móvil: menú del navegador (⋮) → «Instalar app» o «Añadir a pantalla de inicio».</p>
+<div><button class="sb pri" id="inst" hidden>Instalar como app</button></div>
+<h3>Acerca de</h3>
+<p class="txt" id="about"></p>
+</section>
 </div>
 </main>
 <footer><button id="play">Iniciar</button></footer>
 </div>
+<div id="toast" hidden></div>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const METERS={'2/4':{n:2,s:[0]},'3/4':{n:3,s:[0]},'4/4':{n:4,s:[0]},'5/4':{n:5,s:[0,3]},'6/8':{n:2,s:[0],sub:3,u:'♩.'},'7/8':{n:7,s:[0,2,4],u:'♪'}};
 const NAMES=[[60,'Largo'],[66,'Larghetto'],[76,'Adagio'],[108,'Andante'],[120,'Moderato'],[168,'Allegro'],[200,'Vivace'],[999,'Presto']];
-let S={bpm:80,ts:'4/4',sub:1,snd:'digital',vol:80,mOn:false,mP:2,mM:2,tOn:false,tInc:4,tEvery:4,tMax:120,tm:0,acc:null};
-try{Object.assign(S,JSON.parse(localStorage.getItem('metro2')||'{}'))}catch(e){}
-const Q0=new URLSearchParams(location.search);
-if(+Q0.get('bpm')>=30&&+Q0.get('bpm')<=250)S.bpm=+Q0.get('bpm');
-if(METERS[Q0.get('ts')])S.ts=Q0.get('ts');
-if([1,2,3,4].includes(+Q0.get('sub')))S.sub=+Q0.get('sub');
-const save=()=>{try{localStorage.setItem('metro2',JSON.stringify(S))}catch(e){}};
+const VER='2.0.0',APP='metronomo';
+const DEF={bpm:80,ts:'4/4',sub:1,snd:'digital',vol:80,mOn:false,mP:2,mM:2,tOn:false,tInc:4,tEvery:4,tMax:120,tm:0,acc:null};
+let S={...DEF},IDEAS=[],BK={t:0,n:0},CF={bkM:1,bkC:1};
+/* ---------- datos: solo IndexedDB propia «metronomoDB» (no toca nada de las demás apps) ---------- */
+let DB=null;
+function dbOpen(){return new Promise(r=>{try{const q=indexedDB.open('metronomoDB',1);q.onupgradeneeded=()=>{const d=q.result;d.createObjectStore('kv');d.createObjectStore('ideas',{keyPath:'id'})};q.onsuccess=()=>{DB=q.result;r(DB)};q.onerror=()=>r(null)}catch(e){r(null)}})}
+function tx(st,mode,fn){return new Promise(res=>{if(!DB)return res(null);try{const t=DB.transaction(st,mode),s=t.objectStore(st);let out;const q=fn(s);if(q)q.onsuccess=()=>{out=q.result};t.oncomplete=()=>res(out);t.onerror=t.onabort=()=>res(null)}catch(e){res(null)}})}
+const kvGet=k=>tx('kv','readonly',s=>s.get(k)),kvSet=(k,v)=>tx('kv','readwrite',s=>s.put(v,k));
+let svT=0;const save=()=>{clearTimeout(svT);svT=setTimeout(()=>kvSet('prefs',JSON.parse(JSON.stringify(S))),300)};
+const clean=o=>{const x={...DEF};if(!o||typeof o!=='object')return x;
+  if(+o.bpm>=30&&+o.bpm<=250)x.bpm=Math.round(+o.bpm);if(METERS[o.ts])x.ts=o.ts;if([1,2,3,4].includes(+o.sub))x.sub=+o.sub;if(['digital','wood','cow'].includes(o.snd))x.snd=o.snd;
+  if(+o.vol>=0&&+o.vol<=100)x.vol=+o.vol;['mOn','tOn'].forEach(k=>x[k]=!!o[k]);['mP','mM','tInc','tEvery'].forEach(k=>{if(+o[k]>=1)x[k]=Math.min(999,Math.round(+o[k]))});
+  if(+o.tMax>=30&&+o.tMax<=250)x.tMax=Math.round(+o.tMax);if([0,5,10,15,30].includes(+o.tm))x.tm=+o.tm;
+  if(Array.isArray(o.acc)&&o.acc.length===METERS[x.ts].n&&o.acc.every(v=>[0,1,2].includes(v)))x.acc=o.acc.slice();return x};
 const defAcc=()=>{const m=METERS[S.ts];return Array.from({length:m.n},(_,i)=>m.s.includes(i)?2:1)};
-if(!S.acc||S.acc.length!==METERS[S.ts].n)S.acc=defAcc();
 
 /* ---------- audio ---------- */
 let ac,noise,playing=false,beat=0,step=0,next=0,bars=0,muted=false,endAt=0,b0=0,stopClock=null,Q=[],pads=[],wl=null;
@@ -216,7 +250,7 @@ function tap(){
 $('#tap').onpointerdown=e=>{e.preventDefault();tap()};
 
 /* ---------- interfaz ---------- */
-const R={};
+const R={};function initUI(){
 function chips(id,key,items,fn){
   const el=$(id);
   R[key]=()=>{el.innerHTML='';items.forEach(([v,l])=>{
@@ -240,9 +274,12 @@ $$('[data-k]').forEach(e=>{
   const upd=()=>{S[k]=c?e.checked:Math.max(+e.min||0,+e.value||+e.min||0);save()};
   e.oninput=upd;e.onchange=()=>{upd();if(!c&&e.type!=='range')e.value=S[k]};
 });
+buildPads();showBpm();showTime();
+}
 $$('#tabs button').forEach(b=>b.onclick=()=>{
   $$('#tabs button').forEach(x=>x.classList.toggle('sel',x===b));
-  [0,1,2].forEach(i=>$('#p'+i).hidden=i!==+b.dataset.t);
+  [0,1,2,3].forEach(i=>$('#p'+i).hidden=i!==+b.dataset.t);
+  if(b.dataset.t==='3')drawMore();
 });
 document.addEventListener('keydown',e=>{
   if(e.target.tagName==='INPUT'&&e.target.type==='number')return;
@@ -252,7 +289,64 @@ document.addEventListener('keydown',e=>{
   else if(e.key==='ArrowDown'||e.key==='ArrowLeft'){e.preventDefault();setBpm(S.bpm-st)}
   else if(e.key==='t'||e.key==='T')tap();
 });
-buildPads();showBpm();showTime();
+
+/* ---------- ideas de mejora ---------- */
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let TT=0;const toast=(m,ms=2000)=>{const t=$('#toast');clearTimeout(TT);t.textContent=m;t.hidden=false;TT=setTimeout(()=>t.hidden=true,ms)};
+let EDIT=null;
+async function change(){BK.n=(BK.n||0)+1;await kvSet('bk',BK)}
+function drawMore(){
+  const L=IDEAS.slice().sort((a,b)=>(a.done-b.done)||(b.date-a.date));
+  $('#ideas').innerHTML=L.map(i=>`<div class="idea ${i.done?'done':''}">${EDIT===i.id?`<textarea id="etx">${esc(i.text)}</textarea><div class="m"><span></span><button class="sb s pri" data-i="sv" data-id="${i.id}">Guardar</button><button class="sb s" data-i="ce">Cancelar</button></div>`:`<div class="t">${esc(i.text)}</div><div class="m"><span>${new Date(i.date).toLocaleDateString('es-ES')}${i.done?' · implementada':''}</span><button class="sb s" data-i="dn" data-id="${i.id}">${i.done?'↺ Pendiente':'✓ Implementada'}</button><button class="sb s" data-i="ed" data-id="${i.id}" aria-label="Editar">✎</button><button class="sb s" data-i="del" data-id="${i.id}" aria-label="Borrar">🗑</button></div>`}</div>`).join('')||'<p class="txt">Aún no hay ideas.</p>';
+  $('#bkInfo').textContent='Guarda tus ajustes y tus ideas. Última copia: '+(BK.t?new Date(BK.t).toLocaleDateString('es-ES'):'nunca')+' · ideas nuevas o cambiadas sin copiar: '+(BK.n||0)+'.';
+  $('#bkM').value=CF.bkM;$('#bkC').value=CF.bkC;
+  $('#about').textContent='Metrónomo · versión '+VER+'. Guarda tus ajustes y tus ideas en su propia base de datos del navegador (metronomoDB); no toca los datos de tus otras apps. Funciona sin conexión una vez instalada. Se puede abrir con un tempo: …/metronomo/?bpm=60&ts=3/4&sub=2';
+  if(matchMedia('(display-mode: standalone)').matches)$('#instT').textContent='Ya la estás usando instalada ✓';
+}
+$('#iAdd').onclick=async()=>{const v=$('#itx').value.trim();if(!v)return toast('Escribe la idea primero');const i={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),text:v.slice(0,4000),done:false,date:Date.now()};IDEAS.push(i);await tx('ideas','readwrite',s=>s.put(i));await change();$('#itx').value='';drawMore();toast('Idea guardada')};
+$('#ideas').addEventListener('click',async e=>{const b=e.target.closest('[data-i]');if(!b)return;const a=b.dataset.i,i=IDEAS.find(x=>x.id===b.dataset.id);
+  if(a==='ed')EDIT=i.id;else if(a==='ce')EDIT=null;
+  else if(a==='sv'){const v=$('#etx').value.trim();if(!v)return toast('La idea no puede quedar vacía');i.text=v.slice(0,4000);await tx('ideas','readwrite',s=>s.put(i));await change();EDIT=null}
+  else if(a==='dn'){i.done=!i.done;await tx('ideas','readwrite',s=>s.put(i));await change()}
+  else if(a==='del'){if(!confirm('¿Borrar esta idea?'))return;IDEAS=IDEAS.filter(x=>x!==i);await tx('ideas','readwrite',s=>s.delete(i.id));await change()}
+  drawMore()});
+/* ---------- copia de seguridad ---------- */
+const bkObj=()=>({app:APP,ver:VER,v:1,date:new Date().toISOString(),data:{prefs:S,ideas:IDEAS,cfg:CF}});
+function dl(o,name){const u=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+async function expB(){const o=bkObj();dl(o,'metronomo_v'+VER+'_copia_'+o.date.slice(0,10)+'.json');BK={t:Date.now(),n:0};await kvSet('bk',BK);$('#bk').hidden=true;drawMore();toast('Copia descargada')}
+$('#expB').onclick=expB;$('#bkYes').onclick=expB;$('#bkNo').onclick=()=>$('#bk').hidden=true;
+$('#impB').onclick=()=>$('#impF').click();
+$('#impF').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let o;try{o=JSON.parse(await f.text())}catch(x){return alert('El archivo no es una copia válida. No se ha tocado nada.')}
+  const d=o&&o.app===APP&&o.data;if(!d||typeof d.prefs!=='object'||!Array.isArray(d.ideas)||!d.ideas.every(i=>i&&typeof i.id==='string'&&typeof i.text==='string'))return alert('Este archivo no es una copia del Metrónomo. No se ha tocado nada.');
+  if(!confirm('Se descargará primero una copia de lo que tienes ahora y luego se sustituirán tus ajustes e ideas ('+d.ideas.length+'). ¿Seguir?'))return;
+  if(playing)stop();dl(bkObj(),'metronomo_v'+VER+'_PREVIA_'+new Date().toISOString().slice(0,10)+'.json');
+  S=clean(d.prefs);if(!S.acc)S.acc=defAcc();await kvSet('prefs',S);
+  IDEAS=d.ideas.map(i=>({id:String(i.id).slice(0,40),text:String(i.text).slice(0,4000),done:!!i.done,date:+i.date||Date.now()}));await tx('ideas','readwrite',s=>{s.clear();IDEAS.forEach(i=>s.put(i))});
+  if(d.cfg){CF={bkM:Math.max(1,+d.cfg.bkM||1),bkC:Math.max(1,+d.cfg.bkC||1)};await kvSet('cfg',CF)}
+  BK={t:Date.now(),n:0};await kvSet('bk',BK);initUI();drawMore();toast('Copia restaurada')};
+['bkM','bkC'].forEach(k=>$('#'+k).onchange=async e=>{CF[k]=Math.max(1,Math.round(+e.target.value)||1);e.target.value=CF[k];await kvSet('cfg',CF);toast('Guardado')});
+/* aviso al entrar: solo si hay ideas que copiar (los ajustes del metrónomo no cuentan como cambio, si no lo pediría a diario) */
+function bkCheck(){if(!IDEAS.length)return;const months=BK.t?(Date.now()-BK.t)/(30.44*864e5):1e9;if(months>=CF.bkM||(BK.n||0)>=CF.bkC){$('#bkT').textContent=(BK.t?'Tu última copia es del '+new Date(BK.t).toLocaleDateString('es-ES'):'Aún no has hecho ninguna copia')+(BK.n?' y hay '+BK.n+' cambio'+(BK.n>1?'s':'')+' en tus ideas':'')+'.';$('#bk').hidden=false}}
+/* ---------- instalar ---------- */
+let BIP=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();BIP=e;$('#inst').hidden=false});
+$('#inst').onclick=async()=>{if(!BIP)return;BIP.prompt();try{await BIP.userChoice}catch(e){}BIP=null;$('#inst').hidden=true};
+/* ---------- arranque ---------- */
+(async()=>{
+  await dbOpen();
+  let p=await kvGet('prefs');
+  if(!p){ /* primera vez: recoge los ajustes de la versión anterior (localStorage «metro2») y borra SOLO esa clave */
+    try{const old=localStorage.getItem('metro2');if(old){p=JSON.parse(old);await kvSet('prefs',clean(p));localStorage.removeItem('metro2')}}catch(e){}}
+  S=clean(p);
+  const Q0=new URLSearchParams(location.search); /* abrir con un tempo: ?bpm=60&ts=3/4&sub=2 (no cambia lo guardado hasta que toques algo) */
+  if(+Q0.get('bpm')>=30&&+Q0.get('bpm')<=250)S.bpm=Math.round(+Q0.get('bpm'));
+  if(METERS[Q0.get('ts')]){S.ts=Q0.get('ts');S.acc=null}
+  if([1,2,3,4].includes(+Q0.get('sub')))S.sub=+Q0.get('sub');
+  if(!S.acc||S.acc.length!==METERS[S.ts].n)S.acc=defAcc();
+  IDEAS=(await tx('ideas','readonly',s=>s.getAll()))||[];BK=(await kvGet('bk'))||BK;CF={...CF,...((await kvGet('cfg'))||{})};
+  initUI();setTimeout(bkCheck,600);
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
 </script>
 </body>
 </html>
