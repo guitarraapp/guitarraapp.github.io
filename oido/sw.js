@@ -1,9 +1,9 @@
-/* Entrenador auditivo · service worker (v1.0.0). Guarda la app para usarla sin conexión.
+/* Entrenador auditivo · service worker (v2.0.0). Guarda la app para usarla sin conexión.
    App: primero la red (siempre la última versión) y, sin conexión, la copia guardada.
    Sonidos: usa la biblioteca común «../sonidos/» de la web. El índice (sonidos.json) se mira
    cuando hay conexión; los .wav se guardan la primera vez y después se usan sin conexión.
    Solo atiende SU carpeta y esos sonidos, y solo borra SUS cachés (prefijo «oido-»). */
-const P='oido-',V=P+'v1-0-0',SND=P+'sonidos';
+const P='oido-',V=P+'v2-0-0',SND=P+'sonidos';
 const BASE=new URL('./',self.location).href,SBASE=new URL('../sonidos/',self.location).href;
 const SHELL=['./','index.html','manifest.webmanifest','icons/icon.svg','icons/icon-192.png','icons/icon-512.png'];
 const SOUNDS=['sonidos.json','nylon.wav','piano.wav'].map(f=>SBASE+f);

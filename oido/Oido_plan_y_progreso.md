@@ -2,7 +2,7 @@
 
 Súbeme este archivo junto con la app cada vez que sigamos.
 
-- **Versión actual:** 1.0.0 (fase 1 de 2) · 5/12/2026
+- **Versión actual:** 2.0.0 · 5/12/2026 · **completa y cerrada** (las 2 fases hechas). A partir de aquí, solo lo que apuntes en Ideas de mejora.
 - **Dónde vive:** `guitarraapp.github.io/oido/` (app instalable). Enlazada desde la home y desde el Plan de práctica (`/oido/#hoy` abre la práctica del día).
 - **Qué es:** entrenar el oído **desde cero**, con un itinerario por etapas, una lección corta en cada una, ejercicios que se adaptan a ti y tu progreso.
 
@@ -11,7 +11,7 @@ Súbeme este archivo junto con la app cada vez que sigamos.
 | Tema | Decisión |
 |---|---|
 | **Objetivo** | Oído **relativo** (distancias, funciones y acordes respecto a una referencia). El oído absoluto queda fuera. |
-| **Fases** | Dos. **Fase 1 (hecha):** etapas 0 a 6, todo con botones. **Fase 2:** progresiones, dictado melódico y responder tocando o cantando, con micrófono. |
+| **Fases** | Dos, las dos hechas. **Fase 1 (1.0):** etapas 0 a 6, con botones. **Fase 2 (2.0):** progresiones, dictado melódico y responder tocando o cantando, con micrófono. |
 | **Sonido** | Guitarra de nailon y piano **reales**, de tu biblioteca común `../sonidos/` (no se duplican). Opción «Alternar». Si no cargan, un sonido sencillo de reserva. |
 | **Dificultad** | Cada ejercicio va por niveles. Se pasa al siguiente al acertar el **85 % de las últimas 20** respuestas. Se puede volver atrás o saltar (🔒). |
 | **Itinerario** | Las etapas no se bloquean; se marca el orden recomendado y algunas van en paralelo. |
@@ -29,10 +29,10 @@ Súbeme este archivo junto con la app cada vez que sigamos.
 | **4. Grados** | Cadencia I-IV-V-I y una nota: ¿qué grado? Al acertar, «vuelta a casa» paso a paso | 1 y 5 → 3 → 4 → 2 → 6 → 7 |
 | **5. Al revés y a la vez** | Intervalos descendentes · Intervalos armónicos | Igual que la etapa 2 |
 | **6. Tipos de acorde** | ¿De qué tipo es? | Mayor, menor y 7.ª → maj7 → m7 → disminuido → sus4 → aumentado |
-| 7. Progresiones | *fase 2* | |
-| 8. Dictado y sacar de oído | *fase 2* (con micrófono) | |
+| **7. Progresiones** | ¿A qué acorde va? (cadencia, I y otro acorde) · Progresiones de 4 acordes | IV y V → vi → ii → iii · I-IV-V-I y I-V-vi-IV → I-vi-IV-V → vi-IV-I-V → I-ii-V-I → I-IV-vi-V |
+| **8. Dictado y sacar de oído** | Dictado melódico (escribes los grados; el 1 ya viene puesto) · Responde tocando o cantando (micrófono) | Dictado: 3 notas (grados 1-3) → 3 notas (1-5) → 4 notas (1-5) → 4 notas (toda la escala) → 5 notas · Micrófono: cuerdas al aire → naturales de la 1.ª posición → todas hasta el traste 5 → hasta el traste 12 |
 
-Cada etapa tiene su **lección** con ejemplos que suenan: notas, tono y semitono, las 12 notas, la tríada y la 3.ª, la tabla de intervalos con referencias, batimientos y cents (con el truco del 5.º traste para afinar), la escala mayor y la sensación de cada grado, consonancias y disonancias, y la tabla de acordes.
+Cada etapa tiene su **lección** con ejemplos que suenan (en la 7: los acordes de la tonalidad en Do y en Sol, las funciones y las progresiones más usadas; en la 8: el método para sacar una melodía de oído): notas, tono y semitono, las 12 notas, la tríada y la 3.ª, la tabla de intervalos con referencias, batimientos y cents (con el truco del 5.º traste para afinar), la escala mayor y la sensación de cada grado, consonancias y disonancias, y la tabla de acordes.
 
 ## 3. Cómo funciona
 
@@ -40,7 +40,9 @@ Cada etapa tiene su **lección** con ejemplos que suenan: notas, tono y semitono
 - **Al acertar:** pasa sola a la siguiente (se puede desactivar). En grados e intervalos armónicos suena antes la «vuelta a casa» o las notas por separado.
 - **Al fallar:** muestra la respuesta, una explicación (notas, semitonos, trastes) y la canción de referencia. «Cómo sonaría ‹tu respuesta›» toca lo que dijiste para comparar. Se apunta la confusión.
 - **Qué pregunta:** pesa más lo que fallas y lo recién añadido.
-- **Práctica del día** (5, 10, 15 o 20 min): mezcla los ejercicios de las **dos primeras etapas sin superar** (75 %) con repaso de lo ya dominado (25 %). Al acabar: resumen, novedades y «5 minutos más».
+- **Práctica del día** (5, 10, 15 o 20 min): mezcla los ejercicios de las **dos primeras etapas sin superar** (75 %) con repaso de lo ya dominado (25 %). Al acabar: resumen, novedades y «5 minutos más». **No usa el micrófono:** «Responde tocando o cantando» se hace desde su etapa.
+- **Dictado:** botones de grados, ⌫ para borrar; al fallar se puede oír la melodía que escribiste; «Solo la melodía» la repite sin la cadencia.
+- **Micrófono:** se abre solo en «Responde tocando o cantando» y se cierra al salir. No escucha mientras suena la app. Da la nota por buena cuando la oye estable (unos 0,3 s), en cualquier octava. Si fallas, te dice qué has tocado; «Ver la solución» te dice la nota y en qué cuerda y traste está.
 - **Progreso:** minutos de 7 días, racha, % total, gráfica de 14 días, **lo que más confundes** (con 🔊 para oír lo correcto y lo que dijiste) y el % de cada intervalo, grado o acorde.
 
 ### Referencias de serie (cámbialas en Más › Referencias)
@@ -60,9 +62,9 @@ Cada etapa tiene su **lección** con ejemplos que suenan: notas, tono y semitono
 | 7.ª mayor | Take On Me (salto del estribillo) | *(la tuya)* |
 | Octava | Over the Rainbow (El mago de Oz) | *(la tuya)* |
 
-## 4. Pruebas hechas (navegador automático, móvil 390 × 844): 25 de 25 bien
+## 4. Pruebas hechas (navegador automático, móvil 390 × 844): 35 de 35 bien (versión 2.0)
 
-- **Generador:** los 7 tipos de ejercicio, en todos sus niveles, 60 preguntas cada uno. La respuesta siempre está entre las opciones, todas las notas en rango, «comparar» y «vuelta a casa» sin errores, y siempre hay explicación.
+- **Generador:** los 11 tipos de ejercicio, en todos sus niveles, 60 preguntas cada uno. La respuesta siempre está entre las opciones, todas las notas en rango, «comparar» y «vuelta a casa» sin errores, y siempre hay explicación.
 - **Sonido:** suenan las muestras reales de guitarra y de piano de `../sonidos/`.
 - **Ejercicios:**
   - Intervalos empieza con octava y 5.ª; tras 20 aciertos añade la 4.ª.
@@ -77,6 +79,10 @@ Cada etapa tiene su **lección** con ejemplos que suenan: notas, tono y semitono
   - localStorage vacío.
   - Sin errores en consola.
 - **Sin conexión:** la app abre y los sonidos salen de la caché.
+- **Fase 2:**
+  - Progresiones: empieza con IV y V; explica y compara; acierta una progresión de 4 acordes.
+  - Dictado: el 1 ya viene puesto; escribir, borrar y acertar; al fallar se oye lo escrito. Comprobado: en Mi mayor, 1-2-1 = Mi-Fa♯-Mi.
+  - Micrófono (simulado con un La2): da por buena la nota La; si se pedía Mi, dice «Has tocado La». «Ver la solución» da nota y cuerda/traste. El micrófono se cierra al salir.
 
 ### Prueba en tu móvil
 1. Sube la carpeta `oido` (con `icons`) e instálala. La primera vez, con conexión, se guardan los sonidos (~5 MB).
@@ -85,20 +91,18 @@ Cada etapa tiene su **lección** con ejemplos que suenan: notas, tono y semitono
 4. Desde el Plan de práctica, un bloque con la app «Entrenador auditivo» abre directamente la práctica del día.
 5. Conecta Drive (mismos datos del puente) y sube una copia: debe aparecer `Apps/Backups/oido`.
 
-## 5. Fase 2 (pendiente)
+## 5. Pendiente
 
-- **Etapa 7, Progresiones:** I-IV-V-I, I-V-vi-IV…: ¿a qué acorde va?
-- **Etapa 8, Dictado:** melodías de 2 a 4 notas para cantar y buscar en la guitarra.
-- **Responder tocando:** suena una nota, tú tocas la que falta y el micrófono la comprueba (nota suelta, no acordes). Opcional: comprobar si cantas afinado.
-- Lo que apuntes en Ideas de mejora.
+- Nada: la app está cerrada. Lo que apuntes en Ideas de mejora.
+- Ideas posibles, solo si las pides: progresiones en tono menor; dictado con ritmo; responder tocando un intervalo («toca la 5.ª por encima de esta nota»).
 
 ## 6. Parámetros que no cambian
 
 | Qué | Valor |
 |---|---|
 | Base de datos | `oidoDB` versión 1 (almacenes `kv` = ajustes, copia y referencias; `prog` = progreso por ejercicio; `log` = historial por sesión; `ideas`) |
-| Ids de ejercicios | `e0a e0b e1 e2 e3 e4 e5d e5h e6` (los usan el progreso y las copias) |
-| Cachés | `oido-v1-0-0` (la app) y `oido-sonidos` (copia de `../sonidos/sonidos.json`, `nylon.wav` y `piano.wav`; se conserva al actualizar). Solo borra las suyas |
+| Ids de ejercicios | `e0a e0b e1 e2 e3 e4 e5d e5h e6 e7a e7b e8a e8b` (los usan el progreso y las copias) |
+| Cachés | `oido-v2-0-0` (la app) y `oido-sonidos` (copia de `../sonidos/sonidos.json`, `nylon.wav` y `piano.wav`; se conserva al actualizar). Solo borra las suyas |
 | Sonidos | Biblioteca común `../sonidos/` (MuseScore_General, MIT). Si cambias `sonidos.json`, se recoge sola con conexión |
 | Copia | JSON `{app:"oido", ver, v:1, date, data:{prog, log, ideas, refs, prefs}}`. Cuentan como cambio los niveles nuevos, las ideas y las referencias; no cada respuesta |
 | Puente de Drive | Bloque SP literal de Ritmos 3.0 (solo cambia la línea de constantes) · `Apps/Backups/oido` · prefijo `od` · base `od_pte_db` (`dev`, `od_pte`) · cabecera `ODENC1` · copias `oido_v<versión>_completa_cifrada_<fecha>.gdc` |
