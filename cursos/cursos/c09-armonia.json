@@ -1,0 +1,1527 @@
+{
+"id": "c09",
+"num": 9,
+"titulo": "Armonía práctica",
+"corto": "Armonía",
+"objetivo": "Entender por qué los acordes de una canción van juntos, transportarla a otro tono y sacar acordes con lógica. 6 niveles y 24 lecciones pensadas para el móvil, sin guitarra; algunas acaban con un ejercicio en la guitarra.",
+"requisitos": "Ninguno: se parte de cero, de qué es una nota.",
+"rutina": "A ratos con el móvil (ideal para la sesión sin guitarra): 5–10 minutos por lección.",
+"comoSeUsa": [
+"Cada lección es una ronda de preguntas. Eliges la respuesta tocando un botón; al fallar ves la solución explicada.",
+"Se supera con el porcentaje de aciertos que pide la lección en una ronda completa. Puedes repetir rondas las veces que quieras.",
+"Las lecciones marcadas con 🎸 se hacen con la guitarra: la sesión sin guitarra las deja para otro día."
+],
+"niveles": [
+{
+"n": 1,
+"titulo": "Notas y distancias",
+"tema": [
+{
+"h": "De dónde salen las notas",
+"p": [
+"Una nota es un sonido con una altura concreta: una cuerda que vibra más deprisa suena más aguda, y una que vibra más despacio, más grave. La altura se mide en vibraciones por segundo (hercios): el La con el que se afina vibra 440 veces por segundo.",
+"Si duplicas la velocidad de vibración, la nota suena «igual pero más aguda»: es la misma nota una octava más arriba. Por eso los nombres se repiten: después de Si vuelve a haber un Do, el doble de agudo que el anterior. En la guitarra lo ves en el traste 12, justo en la mitad de la cuerda: allí suena la misma nota que al aire, una octava más aguda."
+]
+},
+{
+"h": "Los dos sistemas de nombres",
+"p": [
+"En España y Latinoamérica se usan los nombres Do, Re, Mi, Fa, Sol, La, Si. En el mundo anglosajón y en casi todos los cifrados de acordes se usan letras: C, D, E, F, G, A, B. Los cancioneros, las tablaturas de internet y los programas de música usan letras, así que conviene leer las dos cosas sin pensar.",
+"En alemán la B es el Si bemol y el Si se escribe H; no lo vas a necesitar salvo en partituras antiguas alemanas."
+]
+},
+{
+"h": "Tonos y semitonos",
+"p": [
+"La distancia más pequeña que usamos es el semitono (medio tono). En la guitarra es exactamente un traste; en el piano, de una tecla a la siguiente, sea blanca o negra. Dos semitonos forman un tono.",
+"Entre las notas naturales no todo está a la misma distancia: entre Mi y Fa, y entre Si y Do, solo hay un semitono; entre todas las demás parejas seguidas hay un tono, y por eso cabe una nota en medio (las teclas negras del piano). Este detalle explica casi toda la teoría que viene después: la escala mayor, los acordes y las armaduras."
+]
+},
+{
+"h": "Sostenidos, bemoles y la serie de 12",
+"p": [
+"Para nombrar las notas que caen en medio se usan alteraciones: el sostenido (♯) sube un semitono y el bemol (♭) lo baja. La nota entre Do y Re puede llamarse Do♯ o Re♭: es el mismo sonido con dos nombres (notas enarmónicas). Qué nombre se usa depende de la tonalidad, como verás en el nivel 3.",
+"Con las 7 naturales y las 5 alteradas salen 12 notas distintas, y después se repite la serie. Toda la música occidental se construye con esas 12 notas."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel sabrás traducir notas entre los dos sistemas, encontrar cualquier nota en una cuerda contando trastes y recitar la serie de 12 desde cualquier punto. Es la base para localizar notas en el mástil, entender intervalos y transportar canciones."
+]
+}
+],
+"fichas": [
+{
+"q": "¿A qué nota equivale la letra A?",
+"a": "La."
+},
+{
+"q": "¿Y B? ¿Y C?",
+"a": "B = Si, C = Do."
+},
+{
+"q": "¿Cuántos semitonos hay de Mi a Fa?",
+"a": "Uno (un traste). Igual que de Si a Do."
+},
+{
+"q": "¿Qué otro nombre tiene Do♯?",
+"a": "Re♭."
+},
+{
+"q": "¿Cuántas notas distintas hay?",
+"a": "12; después se repiten una octava más arriba."
+},
+{
+"q": "Traste 5 de la 5.ª cuerda",
+"a": "Re."
+}
+]
+},
+{
+"n": 2,
+"titulo": "Intervalos y acordes",
+"tema": [
+{
+"h": "Medir distancias: los intervalos",
+"p": [
+"Un intervalo es la distancia entre dos notas. Se nombra con un número (cuántas notas abarca, contando la primera y la última) y un apellido (mayor, menor, justa…) que depende de cuántos semitonos hay. Do-Mi abarca Do-Re-Mi: es una 3.ª; tiene 4 semitonos: es una 3.ª mayor.",
+"¿Por qué hacen falta las dos cosas? Porque dos notas pueden estar a 3 semitonos y ser intervalos distintos según cómo se escriban (Do-Mi♭ es una 3.ª menor; Do-Re♯ es una 2.ª aumentada). Para la guitarra práctica casi siempre basta con contar semitonos, pero leer cifrados y escalas exige contar las letras."
+]
+},
+{
+"h": "La tabla que hay que saber",
+"p": [
+"2.ª menor = 1 semitono · 2.ª mayor = 2 · 3.ª menor = 3 · 3.ª mayor = 4 · 4.ª justa = 5 · tritono = 6 · 5.ª justa = 7 · 6.ª menor = 8 · 6.ª mayor = 9 · 7.ª menor = 10 · 7.ª mayor = 11 · octava = 12.",
+"En la guitarra, sobre la misma cuerda, el número de semitonos es el número de trastes. Entre cuerdas vecinas hay una 4.ª justa (5 trastes), salvo entre la 3.ª y la 2.ª, donde hay una 3.ª mayor (4 trastes): por eso los dibujos de escalas «se tuercen» al pasar a la 2.ª cuerda."
+]
+},
+{
+"h": "Acordes: notas apiladas de tercera en tercera",
+"p": [
+"Un acorde es un grupo de notas que suenan juntas. El más básico, la tríada, se forma apilando terceras: una raíz, la 3.ª por encima y la 5.ª. La raíz da el nombre; la 3.ª decide si es mayor (4 semitonos) o menor (3 semitonos); la 5.ª justa (7 semitonos) le da cuerpo.",
+"Do mayor = Do-Mi-Sol. Do menor = Do-Mi♭-Sol. Si la 5.ª también baja (Do-Mi♭-Sol♭) sale el disminuido; si sube (Do-Mi-Sol♯), el aumentado."
+]
+},
+{
+"h": "Acordes de séptima",
+"p": [
+"Añadiendo otra tercera encima sale la 7.ª. Las tres más usadas: 7 (mayor + 7.ª menor: tensión, blues), maj7 (mayor + 7.ª mayor: suave, bossa) y m7 (menor + 7.ª menor: menor relajado). El acorde 7 es el que más vas a ver en cancioneros: G7, D7, E7… pide resolver a otro acorde."
+]
+},
+{
+"h": "Qué hace la guitarra con todo esto",
+"p": [
+"Un acorde de guitarra repite notas: el C abierto (x32010) tiene Do, Mi, Sol, Do y Mi. Por eso tiene 5 cuerdas sonando pero solo 3 notas distintas. Saber qué nota suena en cada cuerda te permite quitar o cambiar una nota con intención: si en un E quitas el dedo que da el Sol♯ (su 3.ª), queda un acorde sin color, ni mayor ni menor."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Cuántos semitonos tiene una 3.ª mayor? ¿Y una menor?",
+"a": "4 y 3."
+},
+{
+"q": "¿Y una 5.ª justa?",
+"a": "7."
+},
+{
+"q": "Notas de Sol mayor",
+"a": "Sol – Si – Re."
+},
+{
+"q": "Notas de La menor",
+"a": "La – Do – Mi."
+},
+{
+"q": "¿Qué diferencia hay entre C7 y Cmaj7?",
+"a": "C7 lleva 7.ª menor (Si♭); Cmaj7, 7.ª mayor (Si)."
+},
+{
+"q": "¿Qué nota da la 1.ª cuerda en G7?",
+"a": "Fa (traste 1), la séptima."
+}
+]
+},
+{
+"n": 3,
+"titulo": "Escala mayor y tonalidad",
+"tema": [
+{
+"h": "La escala mayor: una fórmula",
+"p": [
+"Una escala es una serie de notas ordenadas de grave a agudo dentro de una octava. La escala mayor es la de «do-re-mi» que todo el mundo canta, y se define por sus distancias: tono, tono, semitono, tono, tono, tono, semitono.",
+"Empezando en Do, esa fórmula cae justo sobre las notas naturales, porque los dos semitonos (Mi-Fa y Si-Do) quedan en su sitio. Empezando en cualquier otra nota hay que usar alteraciones para respetar la fórmula: en Sol hace falta Fa♯; en Re, Fa♯ y Do♯; en Fa, Si♭."
+]
+},
+{
+"h": "Por qué cada letra solo una vez",
+"p": [
+"Las escalas se escriben usando cada letra una sola vez: Re Mi Fa♯ Sol La Si Do♯, y no Re Mi Sol♭ Sol La Si Re♭. Así cada grado de la escala tiene su propia línea o espacio en el pentagrama y los acordes se leen limpios (Re mayor = Re-Fa♯-La, tres notas «saltando» una letra)."
+]
+},
+{
+"h": "Tonalidad: la casa de la canción",
+"p": [
+"Una canción está en una tonalidad cuando usa las notas de una escala y siente una de ellas como su punto de reposo, la tónica. En Do mayor todo gravita hacia Do: el último acorde suele ser C y la melodía suele acabar en Do.",
+"La tonalidad no es solo teoría: decide qué acordes vas a encontrar, qué cejilla te conviene y en qué tono se canta cómodo."
+]
+},
+{
+"h": "Transportar",
+"p": [
+"Transportar es cambiar la canción de tonalidad moviendo todo la misma distancia. La forma segura es pensar en grados: si en Do la canción es C-Am-F-G (I-vi-IV-V), en Sol será I-vi-IV-V de Sol: G-Em-C-D. La cejilla hace lo mismo de forma mecánica: con cejilla en el traste 2, las posiciones de Do suenan en Re."
+]
+},
+{
+"h": "La armadura",
+"p": [
+"En la partitura, las alteraciones de la tonalidad se escriben una vez al principio de cada línea: la armadura. Los sostenidos aparecen siempre en el mismo orden (Fa, Do, Sol, Re, La, Mi, Si) y los bemoles en el contrario (Si, Mi, La, Re, Sol, Do, Fa).",
+"Trucos para leerla: con sostenidos, la tónica mayor está medio tono por encima del último sostenido; con bemoles, la tónica es el penúltimo bemol (y con un solo bemol, Fa). Cada armadura sirve también para una tonalidad menor, la relativa, que verás en el nivel 5."
+]
+}
+],
+"fichas": [
+{
+"q": "Fórmula de la escala mayor",
+"a": "T – T – S – T – T – T – S."
+},
+{
+"q": "Escala de Re mayor",
+"a": "Re Mi Fa♯ Sol La Si Do♯."
+},
+{
+"q": "¿Qué tonalidad tiene 1 sostenido?",
+"a": "Sol mayor (o Mi menor)."
+},
+{
+"q": "¿Y 1 bemol?",
+"a": "Fa mayor (o Re menor)."
+},
+{
+"q": "C – Am – F – G pasado a Sol",
+"a": "G – Em – C – D."
+},
+{
+"q": "Orden de los sostenidos",
+"a": "Fa Do Sol Re La Mi Si."
+}
+]
+},
+{
+"n": 4,
+"titulo": "Los acordes de una tonalidad",
+"tema": [
+{
+"h": "El campo armónico",
+"p": [
+"Si sobre cada nota de la escala mayor construyes una tríada usando solo notas de esa escala, salen siete acordes. Es el campo armónico de la tonalidad, el «menú» de acordes que suenan bien juntos.",
+"El patrón es siempre el mismo: I mayor, ii menor, iii menor, IV mayor, V mayor, vi menor y vii disminuido. En Do: C Dm Em F G Am B°. Los romanos en mayúscula son mayores y en minúscula, menores."
+]
+},
+{
+"h": "Tres funciones",
+"p": [
+"No todos los acordes hacen lo mismo. El I es el reposo. El V es la tensión: contiene la sensible (Si en Do), que está a medio tono de la tónica y empuja a resolver. El IV es el alejamiento: sale de casa sin crear tanta tensión.",
+"Los demás acordes hacen de sustitutos: el vi comparte dos notas con el I y lo puede sustituir con un color más triste; el ii hace de IV (prepara el V); el iii se parece al I."
+]
+},
+{
+"h": "Por qué funcionan las progresiones",
+"p": [
+"Una progresión es una serie de acordes que se repite. Las más populares cuentan una pequeña historia de reposo, alejamiento, tensión y vuelta: I-IV-V-I, I-vi-IV-V, I-V-vi-IV. Reconocerlas por grados te permite tocar cientos de canciones sabiendo solo unas pocas fórmulas."
+]
+},
+{
+"h": "Analizar una canción",
+"p": [
+"Analizar es escribir los acordes con números romanos. Pasos: 1) encuentra la tonalidad (primer y último acorde, armadura); 2) escribe su campo armónico; 3) sustituye cada acorde por su grado. Si aparece un acorde que no está en el campo (por ejemplo E en Do mayor), es un préstamo o una dominante secundaria: anótalo aparte, ya tendrá explicación."
+]
+}
+],
+"fichas": [
+{
+"q": "Fórmula del campo armónico mayor",
+"a": "I ii iii IV V vi vii°."
+},
+{
+"q": "Campo armónico de Sol",
+"a": "G Am Bm C D Em F♯°."
+},
+{
+"q": "¿Qué función tiene el V?",
+"a": "Tensión: pide volver al I."
+},
+{
+"q": "Grados de G – D – Em – C en Sol",
+"a": "I – V – vi – IV."
+},
+{
+"q": "¿Qué es una cadencia plagal?",
+"a": "IV – I, el «amén»."
+}
+]
+},
+{
+"n": 5,
+"titulo": "Progresiones típicas",
+"tema": [
+{
+"h": "Mayor y menor comparten notas",
+"p": [
+"Cada tonalidad mayor tiene una tonalidad menor con las mismas notas, su relativa, que empieza en el grado 6. Do mayor y La menor usan las mismas teclas blancas; lo que cambia es la casa. Se reconoce cuál de las dos manda por el acorde y la nota en la que se descansa."
+]
+},
+{
+"h": "La menor armónica",
+"p": [
+"En menor, el V natural sería menor (Em en La menor) y no empuja tanto hacia casa. Por eso se sube la 7.ª nota (Sol → Sol♯) y el V se convierte en mayor (E). Ese Sol♯ es la sensible de La menor. Por eso en canciones en Am aparece E o E7 aunque no esté en la armadura."
+]
+},
+{
+"h": "Tres progresiones que lo explican casi todo",
+"p": [
+"La cadencia andaluza (Am-G-F-E) baja por grados hasta el V mayor: es el sonido flamenco del Curso 6. El blues de 12 compases solo usa I, IV y V, normalmente con séptima. El II-V-I (Dm7-G7-Cmaj7) es la célula básica del jazz y de la bossa nova del Curso 7."
+]
+}
+],
+"fichas": [
+{
+"q": "Relativa menor de Do mayor",
+"a": "La menor."
+},
+{
+"q": "¿Por qué aparece E en La menor?",
+"a": "Se sube Sol a Sol♯ (sensible) y el V se hace mayor."
+},
+{
+"q": "Blues de 12 compases",
+"a": "I I I I · IV IV I I · V IV I V."
+},
+{
+"q": "II-V-I en Do",
+"a": "Dm7 – G7 – Cmaj7."
+}
+]
+},
+{
+"n": 6,
+"titulo": "Sacar acordes",
+"tema": [
+{
+"h": "Sacar acordes con lógica",
+"p": [
+"Sacar acordes de oído no es adivinar: es probar en un orden razonable. Primero la tonalidad: la nota en la que la melodía descansa y el acorde final. Después, prueba los acordes principales (I, IV, V) en cada compás; si ninguno encaja, prueba el vi, el ii y el iii. Solo al final busca acordes fuera de la tonalidad."
+]
+},
+{
+"h": "Errores frecuentes de los cancioneros",
+"p": [
+"Muchos cancioneros de internet están en un tono distinto al de la grabación (para facilitar los acordes), cambian el compás en que entra un acorde o simplifican acordes de séptima. Con lo aprendido puedes detectarlo: si la grabación suena un semitono más aguda, la canción se ha bajado de tono; si un acorde «chirría» en un compás, probablemente entra antes o después."
+]
+},
+{
+"h": "Cajas de compás",
+"p": [
+"Pasar la canción a cajas de compás (un cuadro por compás con su acorde o acordes) obliga a escuchar dónde cae cada cambio. Es el formato que usarás en el Curso 4 para acompañar con el pulso debajo de la letra."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué dos pistas dan la tonalidad de una melodía?",
+"a": "La armadura y la nota final."
+},
+{
+"q": "Primeros acordes a probar al sacar una canción",
+"a": "I, IV y V; después vi, ii y iii."
+},
+{
+"q": "¿Qué son las cajas de compás?",
+"a": "Un cuadro por compás con su acorde."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c09-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Las 7 notas naturales",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"La música usa 7 nombres de nota que se repiten una y otra vez: Do, Re, Mi, Fa, Sol, La, Si. Después de Si vuelve Do, más agudo.",
+"En los cifrados de acordes y en muchas partituras se usan letras: C = Do, D = Re, E = Mi, F = Fa, G = Sol, A = La, B = Si. Truco: A es La (la nota con la que se afina) y desde ahí se sigue el abecedario: A La, B Si, C Do…",
+"Por eso el acorde «Am» es La menor y «G» es Sol mayor."
+],
+"ejercicio": "Traducir notas en las dos direcciones: de nombre a letra y de letra a nombre.",
+"criterio": "20 aciertos de 20.",
+"p": {
+"gen": "nombres"
+},
+"c": {
+"modo": "quiz",
+"n": 20,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"El sistema de letras viene del latín medieval, que empezaba a nombrar en La (A). Por eso A es La y no Do.",
+"Las letras se usan para los acordes: «Em» es Mi menor, «F♯m» es Fa sostenido menor, «Bb» o «B♭» es Si bemol mayor."
+],
+"ejemplos": [
+"G – D – Em – C (una progresión de cancionero) = Sol – Re – Mi menor – Do.",
+"La afinación estándar, de la 6.ª a la 1.ª cuerda, es E A D G B E: Mi La Re Sol Si Mi."
+],
+"errores": [
+"Confundir B con Do (B es Si) y A con Re (A es La).",
+"Leer «Bb» como «B menor»: es Si bemol mayor; el menor se escribe con m."
+],
+"consejos": [
+"Repite la serie A-La, B-Si, C-Do… mientras afinas: cada cuerda al aire es una ocasión de practicar."
+]
+}
+},
+{
+"id": "c09-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "Sostenidos y bemoles",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Entre algunas notas naturales hay una nota en medio. El sostenido (♯) sube medio tono y el bemol (♭) lo baja: Do♯ está medio tono por encima de Do; Re♭, medio tono por debajo de Re.",
+"Do♯ y Re♭ son la misma nota: la misma tecla del piano y el mismo traste. Tiene dos nombres según desde dónde se mire (se llaman enarmónicas).",
+"Ojo: entre Mi y Fa, y entre Si y Do, no hay nota en medio. Mi + medio tono = Fa; Si + medio tono = Do."
+],
+"ejercicio": "Encontrar el otro nombre de una nota alterada, y qué nota sale al subir o bajar medio tono.",
+"criterio": "20 aciertos de 20.",
+"p": {
+"gen": "enarmonia"
+},
+"c": {
+"modo": "quiz",
+"n": 20,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"También existen el doble sostenido (𝄪) y el doble bemol (𝄫), que suben o bajan un tono. Aparecen poco, en tonalidades con muchas alteraciones.",
+"Mi♯ existe y suena como Fa; Do♭ suena como Si. Son raros pero correctos cuando la escala los pide."
+],
+"ejemplos": [
+"Fa♯ = Sol♭ (traste 2 de la 1.ª cuerda).",
+"Si♭ = La♯ (traste 1 de la 5.ª cuerda)."
+],
+"errores": [
+"Pensar que entre Mi y Fa hay una nota «Mi♯» distinta de Fa: es el mismo sonido.",
+"Elegir el nombre al azar: en una canción en Re mayor se escribe Fa♯, no Sol♭."
+],
+"consejos": [
+"Visualiza el piano: las teclas negras son las notas alteradas y no hay negra entre Mi-Fa ni Si-Do."
+]
+}
+},
+{
+"id": "c09-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "Tono y semitono en la guitarra",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"En la guitarra, cada traste es medio tono (un semitono). Dos trastes son un tono.",
+"Desde Do (traste 3 de la 5.ª cuerda), Re está 2 trastes más arriba, porque hay un tono. Pero de Mi a Fa y de Si a Do solo hay un traste.",
+"La 5.ª cuerda al aire es La. Subiendo traste a traste: La, La♯/Si♭, Si, Do, Do♯/Re♭, Re, Re♯/Mi♭, Mi, Fa, Fa♯/Sol♭, Sol, Sol♯/La♭ y, en el traste 12, otra vez La."
+],
+"ejercicio": "En la 5.ª cuerda, decir qué nota hay en cada traste, del 0 al 12. Con la guitarra delante, tócalas mientras las nombras; sin ella, imagina el mástil.",
+"criterio": "Los 13 trastes sin error, en 3 rondas.",
+"p": {
+"gen": "cuerda",
+"cuerda": 5
+},
+"c": {
+"modo": "quiz",
+"n": 13,
+"pct": 100,
+"rondas": 3
+},
+"mas": {
+"fondo": [
+"La regla «un traste = un semitono» vale en todas las cuerdas. Con ella encuentras cualquier nota: parte de la cuerda al aire y cuenta.",
+"En el traste 12 la cuerda se divide en dos y suena la octava; por eso los puntos dobles del mástil están ahí, y del 12 en adelante se repite todo."
+],
+"ejemplos": [
+"5.ª cuerda: traste 2 = Si, traste 3 = Do, traste 5 = Re, traste 7 = Mi.",
+"6.ª cuerda: traste 1 = Fa, traste 3 = Sol, traste 5 = La."
+],
+"errores": [
+"Contar el traste al aire como «1»: al aire es el 0.",
+"Olvidar que de Si a Do y de Mi a Fa solo hay un traste."
+],
+"consejos": [
+"Aprende primero los puntos del mástil: 3, 5, 7, 9 y 12. Te sirven de referencia para contar menos.",
+"Las notas de la 5.ª y la 6.ª cuerda son las raíces de casi todos los acordes con cejilla: merecen memorizarse."
+]
+}
+},
+{
+"id": "c09-1.4",
+"nivel": 1,
+"num": "1.4",
+"titulo": "Las 12 notas",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Juntando las 7 naturales y las 5 alteradas salen 12 notas distintas. Después de las 12 se repite la serie, una octava más aguda (en la guitarra, cada 12 trastes).",
+"La serie completa: Do, Do♯, Re, Re♯, Mi, Fa, Fa♯, Sol, Sol♯, La, La♯, Si (y vuelta a Do). Recuerda los dos «huecos» sin nota en medio: Mi-Fa y Si-Do.",
+"Saber recitarla desde cualquier nota es la base para transportar, buscar notas en el mástil y entender los intervalos."
+],
+"ejercicio": "Tocar las 12 notas en orden empezando por la nota que te diga la app.",
+"criterio": "5 series de 5 sin error (cada vez desde una nota distinta).",
+"p": {
+"gen": "serie"
+},
+"c": {
+"modo": "quiz",
+"n": 5,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"La serie de 12 notas se llama escala cromática. Subiendo se suele escribir con sostenidos y bajando con bemoles."
+],
+"ejemplos": [
+"Desde La: La, La♯, Si, Do, Do♯, Re, Re♯, Mi, Fa, Fa♯, Sol, Sol♯ (y La).",
+"Bajando desde Mi: Mi, Mi♭, Re, Re♭, Do, Si, Si♭, La…"
+],
+"errores": [
+"Meter una nota entre Si y Do o entre Mi y Fa.",
+"Saltarse una nota alterada al llegar a una natural."
+],
+"consejos": [
+"Recita la serie mientras tocas la cuerda 1 del traste 0 al 12: oído, mano y nombre a la vez."
+]
+}
+},
+{
+"id": "c09-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "Qué es un intervalo",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Un intervalo es la distancia entre dos notas. Se nombra de dos maneras a la vez.",
+"Por el número de notas que abarca, contando las dos: de Do a Mi hay Do-Re-Mi = 3 notas, así que es una 3.ª. De Do a Sol, una 5.ª.",
+"Por los semitonos (trastes), que dicen si es mayor, menor o justa: una 3.ª de 4 semitonos es mayor (Do-Mi); de 3, menor (Re-Fa). La 4.ª y la 5.ª «buenas» se llaman justas (5 y 7 semitonos). Fa-Si es especial: 6 semitonos, el tritono.",
+"Tabla rápida en semitonos: 2.ª menor 1 · 2.ª mayor 2 · 3.ª menor 3 · 3.ª mayor 4 · 4.ª justa 5 · tritono 6 · 5.ª justa 7 · 6.ª menor 8 · 6.ª mayor 9 · 7.ª menor 10 · 7.ª mayor 11 · octava 12."
+],
+"ejercicio": "Nombrar el intervalo entre dos notas naturales, subiendo.",
+"criterio": "15 aciertos de 15.",
+"p": {
+"gen": "intervalo"
+},
+"c": {
+"modo": "quiz",
+"n": 15,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"Los intervalos justos (4.ª, 5.ª y octava) se llaman así porque suenan muy estables; los demás pueden ser mayores o menores.",
+"Si un intervalo justo o mayor se agranda un semitono, es aumentado; si uno justo o menor se achica, disminuido. El tritono (6 semitonos) es una 4.ª aumentada o una 5.ª disminuida."
+],
+"ejemplos": [
+"Do-Mi: 3 notas, 4 semitonos → 3.ª mayor.",
+"Re-Fa: 3 notas, 3 semitonos → 3.ª menor.",
+"Fa-Si: 4 notas, 6 semitonos → tritono."
+],
+"errores": [
+"Contar solo los saltos y no las notas (de Do a Mi «hay 2 pasos» pero es una 3.ª).",
+"Confundir 4.ª justa (5 semitonos) con tritono (6)."
+],
+"consejos": [
+"En la guitarra, la 5.ª justa es la forma del power chord: dos cuerdas más abajo y dos trastes más arriba."
+]
+}
+},
+{
+"id": "c09-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "La tríada mayor",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Un acorde básico (tríada) son tres notas: la raíz, que le da nombre, su 3.ª y su 5.ª.",
+"La tríada mayor es raíz + 3.ª mayor (4 semitonos) + 5.ª justa (7 semitonos). Do mayor = Do – Mi – Sol. Sol mayor = Sol – Si – Re. Re mayor = Re – Fa♯ – La (sube a Fa♯ para que la 3.ª sea mayor).",
+"Con la guitarra (si la tienes a mano): en el acorde de C, el Do está en la 5.ª cuerda traste 3 y en la 2.ª traste 1; el Mi en la 4.ª traste 2 y en la 1.ª al aire; el Sol en la 3.ª al aire."
+],
+"ejercicio": "Construir acordes mayores (qué notas tienen) y reconocerlos por sus notas.",
+"criterio": "5 acordes mayores sin error.",
+"p": {
+"gen": "triada",
+"tipos": [
+"M"
+]
+},
+"c": {
+"modo": "quiz",
+"n": 5,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"Una tríada mayor puede tocarse en cualquier orden y repitiendo notas: Mi-Sol-Do sigue siendo Do mayor (invertido).",
+"El acorde se nombra por la raíz aunque no sea la nota más grave; si el bajo es otra nota se escribe con barra: C/E = Do con Mi en el bajo."
+],
+"ejemplos": [
+"Sol mayor = Sol-Si-Re. Re mayor = Re-Fa♯-La. La mayor = La-Do♯-Mi. Fa mayor = Fa-La-Do."
+],
+"errores": [
+"Usar la 3.ª menor por no alterar la nota (Re-Fa-La es Re menor, no Re mayor)."
+],
+"consejos": [
+"Para construir una tríada, salta una letra cada vez (Re-Fa-La) y ajusta las alteraciones con los semitonos."
+]
+}
+},
+{
+"id": "c09-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "La tríada menor",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"La tríada menor solo cambia una nota: la 3.ª pasa a ser menor (3 semitonos). La 5.ª sigue siendo justa.",
+"Do menor = Do – Mi♭ – Sol. La menor = La – Do – Mi. Mi menor = Mi – Sol – Si.",
+"Con la guitarra: pasa de C a Cm (o de E a Em, más fácil) y escucha cómo cambia el color al bajar la 3.ª: es la nota que hace «triste» el acorde."
+],
+"ejercicio": "Construir y reconocer acordes menores, mezclados con mayores.",
+"criterio": "5 acordes sin error.",
+"p": {
+"gen": "triada",
+"tipos": [
+"m",
+"M",
+"m"
+]
+},
+"c": {
+"modo": "quiz",
+"n": 5,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"La diferencia entre mayor y menor es un solo semitono en la 3.ª, pero cambia por completo el carácter. Es la diferencia que trabaja el Curso 10 de oído."
+],
+"ejemplos": [
+"Mi menor = Mi-Sol-Si. La menor = La-Do-Mi. Re menor = Re-Fa-La. Si menor = Si-Re-Fa♯."
+],
+"errores": [
+"Bajar también la 5.ª: Do-Mi♭-Sol♭ ya es disminuido."
+],
+"consejos": [
+"Toca E y Em seguidos: solo se mueve el dedo de la 3.ª cuerda (Sol♯ → Sol)."
+]
+}
+},
+{
+"id": "c09-2.4",
+"nivel": 2,
+"num": "2.4",
+"titulo": "La séptima",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Si a la tríada se le añade una cuarta nota, la 7.ª, sale un acorde de séptima. Hay tres muy usados:",
+"7 (séptima de dominante): tríada mayor + 7.ª menor. G7 = Sol – Si – Re – Fa. Suena con tensión, pide resolver; es el sonido del blues.",
+"maj7 (séptima mayor): tríada mayor + 7.ª mayor. Cmaj7 = Do – Mi – Sol – Si. Suave, soñador: bossa nova y jazz.",
+"m7 (menor séptima): tríada menor + 7.ª menor. Am7 = La – Do – Mi – Sol. Triste pero relajado."
+],
+"ejercicio": "Reconocer y construir acordes 7, maj7 y m7.",
+"criterio": "10 aciertos de 10.",
+"p": {
+"gen": "septima"
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"La 7.ª menor está a 10 semitonos de la raíz (un tono por debajo de la octava) y la 7.ª mayor a 11 (medio tono por debajo).",
+"El acorde 7 se llama «de dominante» porque es el que se forma sobre el V de la tonalidad: en Do, G7."
+],
+"ejemplos": [
+"E7 = Mi-Sol♯-Si-Re. Cmaj7 = Do-Mi-Sol-Si. Dm7 = Re-Fa-La-Do."
+],
+"errores": [
+"Escribir «C7» cuando se quiere decir Cmaj7: son acordes distintos.",
+"Confundir m7 (menor séptima) con maj7 (séptima mayor)."
+],
+"consejos": [
+"Cifrado rápido: «7» solo = 7.ª menor; «maj7» o «Δ» = 7.ª mayor; la «m» pegada a la letra afecta solo a la 3.ª."
+]
+}
+},
+{
+"id": "c09-2.5",
+"nivel": 2,
+"num": "2.5",
+"titulo": "Repaso del nivel 2: las notas de los acordes",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Repaso: cada acorde que tocas es un montón de notas a la vez. Saber qué nota suena en cada cuerda ayuda a entender por qué el acorde suena así y a buscar variaciones.",
+"Recuerda las cuerdas al aire, de la 6.ª a la 1.ª: Mi, La, Re, Sol, Si, Mi. Cada traste sube medio tono.",
+"En C (Do – Mi – Sol), en Am (La – Do – Mi) y en G7 (Sol – Si – Re – Fa) todas las notas de cada cuerda son de su acorde. Si tienes la guitarra, tócalos y dilas en voz alta."
+],
+"ejercicio": "Con el diagrama de C, Am y G7 delante, decir qué nota suena en cada cuerda.",
+"criterio": "Todas las cuerdas de los tres acordes sin error.",
+"p": {
+"gen": "cuerdas_acorde"
+},
+"c": {
+"modo": "quiz",
+"n": 16,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"En las formas abiertas, las cuerdas al aire dan muchas notas del acorde: en C la 3.ª cuerda al aire es Sol y la 1.ª es Mi.",
+"Saber qué nota es cada cuerda permite elegir el bajo correcto al rasguear o al hacer arpegios: en C el bajo es la 5.ª cuerda (Do), no la 6.ª."
+],
+"ejemplos": [
+"C (x32010): Do-Mi-Sol-Do-Mi.",
+"Am (x02210): La-Mi-La-Do-Mi.",
+"G7 (320001): Sol-Si-Re-Sol-Si-Fa."
+],
+"errores": [
+"Tocar la 6.ª cuerda en C o Am: da un Mi grave que no es la raíz.",
+"Olvidar que la 1.ª cuerda en G7 está en el traste 1 (Fa), que es la séptima."
+],
+"consejos": [
+"Cuando aprendas un acorde nuevo, di en voz alta las notas de cada cuerda una vez."
+]
+}
+},
+{
+"id": "c09-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "La escala mayor",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Una escala es una serie ordenada de notas. La escala mayor sigue siempre la misma fórmula de distancias: tono – tono – semitono – tono – tono – tono – semitono.",
+"Desde Do sale sin alteraciones: Do Re Mi Fa Sol La Si Do (los dos semitonos caen justo en Mi-Fa y Si-Do).",
+"Desde Sol, para cumplir la fórmula hay que subir el Fa: Sol La Si Do Re Mi Fa♯ Sol. Desde Re hacen falta dos: Re Mi Fa♯ Sol La Si Do♯ Re.",
+"Regla de escritura: cada letra aparece una sola vez (por eso se escribe Fa♯ y no Sol♭)."
+],
+"ejercicio": "Escribir (elegir) la escala mayor de Do, Sol y Re.",
+"criterio": "Las 6 escalas sin error.",
+"p": {
+"gen": "escala",
+"tonos": [
+"C",
+"G",
+"D"
+]
+},
+"c": {
+"modo": "quiz",
+"n": 6,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"La fórmula T-T-S-T-T-T-S puede verse como dos mitades iguales (T-T-S) unidas por un tono. Cada mitad se llama tetracordo.",
+"Las notas de la escala se numeran como grados del 1 al 7: en Do, Do es el 1, Re el 2… Si el 7."
+],
+"ejemplos": [
+"Sol: Sol La Si Do Re Mi Fa♯. Re: Re Mi Fa♯ Sol La Si Do♯. La: La Si Do♯ Re Mi Fa♯ Sol♯. Fa: Fa Sol La Si♭ Do Re Mi."
+],
+"errores": [
+"Poner el semitono entre 2 y 3 en vez de entre 3 y 4.",
+"Repetir letras (Sol♭ y Sol en la misma escala)."
+],
+"consejos": [
+"Tócala en una sola cuerda: los saltos de 2 trastes y de 1 traste se ven y se oyen."
+]
+}
+},
+{
+"id": "c09-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "Qué es una tonalidad",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Que una canción esté «en Do» quiere decir que usa las notas de la escala de Do y que Do es su nota de reposo, su casa: donde todo suena terminado.",
+"Pista práctica: casi todas las canciones sencillas empiezan y terminan en el acorde de su tonalidad. Si empieza en G y acaba en G, lo normal es que esté en Sol mayor."
+],
+"ejercicio": "Identificar la tonalidad de una canción por sus acordes, sobre todo el primero y el último.",
+"criterio": "3 canciones sin error.",
+"p": {
+"gen": "tonalidad"
+},
+"c": {
+"modo": "quiz",
+"n": 3,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"La tónica es el centro de gravedad: el acorde de tónica (I) suena a final. Por eso muchas canciones empiezan y casi todas terminan en él.",
+"Ojo: algunas canciones empiezan en otro acorde para crear interés, pero casi nunca terminan fuera de la tónica."
+],
+"ejemplos": [
+"G – C – D – G: empieza y acaba en G y usa notas de Sol mayor → Sol mayor.",
+"D – A – Bm – G – D → Re mayor."
+],
+"errores": [
+"Fiarse solo del primer acorde.",
+"Confundir la tonalidad mayor con su relativa menor (C y Am comparten notas)."
+],
+"consejos": [
+"Canta la última nota de la canción: casi siempre es la tónica."
+]
+}
+},
+{
+"id": "c09-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "Transportar",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Transportar es pasar una canción a otro tono: todos los acordes suben o bajan la misma distancia. Se hace para cantarla más cómoda o para usar acordes más fáciles.",
+"La forma fácil es por grados: en Do, C es el I, Dm el ii, Em el iii, F el IV, G el V y Am el vi. En Sol, esos mismos grados son G, Am, Bm, C, D y Em. Así, C – Am – F – G en Do se convierte en G – Em – C – D en Sol.",
+"Usa la tabla de transporte de esta lección: buscas el acorde en la fila de Do y bajas a la fila del nuevo tono."
+],
+"ejercicio": "Pasar 2 canciones de Do a Sol y a Re, acorde a acorde.",
+"criterio": "Las 2 canciones sin error (8 acordes).",
+"p": {
+"gen": "transporte",
+"tabla": true
+},
+"c": {
+"modo": "quiz",
+"n": 8,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"Transportar no cambia la canción, solo su altura: los intervalos entre acordes se mantienen. Por eso se habla de grados.",
+"La cejilla transporta hacia arriba sin cambiar las posiciones: con cejilla en el traste 5, una G suena como C."
+],
+"ejemplos": [
+"En Do: C – Am – F – G. En Sol: G – Em – C – D. En Re: D – Bm – G – A.",
+"Con cejilla en el 2, tocando posiciones de Sol (G-Em-C-D) suena en La (A-F♯m-D-E)."
+],
+"errores": [
+"Subir todos los acordes «una letra»: hay que subir los mismos semitonos.",
+"Cambiar el tipo de acorde: si era menor, sigue siendo menor."
+],
+"consejos": [
+"Para cantar cómodo, prueba la canción en Do, Re y Sol y quédate con la que no te obligue a forzar los agudos ni los graves."
+]
+}
+},
+{
+"id": "c09-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "La armadura",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Para no escribir un ♯ o un ♭ delante de cada nota, al principio de cada pentagrama se ponen las alteraciones de la tonalidad: es la armadura. Valen para todas las notas con ese nombre, en cualquier octava.",
+"Las más usadas: sin alteraciones, Do mayor. 1 sostenido (Fa♯), Sol mayor. 2 sostenidos (Fa♯ y Do♯), Re mayor. 1 bemol (Si♭), Fa mayor. 2 bemoles (Si♭ y Mi♭), Si♭ mayor.",
+"Trucos: con sostenidos, la tónica está medio tono por encima del último sostenido. Con bemoles, la tónica es el penúltimo bemol."
+],
+"ejercicio": "Reconocer la tonalidad mayor de las armaduras de 0, 1 y 2 alteraciones.",
+"criterio": "10 aciertos de 10.",
+"p": {
+"gen": "armadura",
+"tonos": [
+"C",
+"G",
+"D",
+"F",
+"Bb"
+]
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"El orden de los sostenidos (Fa Do Sol Re La Mi Si) va subiendo de 5.ª en 5.ª; el de los bemoles es el mismo al revés.",
+"Cada tonalidad mayor con sostenidos está una 5.ª por encima de la anterior: Do (0), Sol (1), Re (2), La (3), Mi (4)…; con bemoles, una 5.ª por debajo: Fa (1), Si♭ (2), Mi♭ (3)… Es el círculo de quintas."
+],
+"ejemplos": [
+"2 sostenidos (Fa♯, Do♯): último Do♯ → medio tono más arriba, Re → Re mayor.",
+"2 bemoles (Si♭, Mi♭): penúltimo Si♭ → Si♭ mayor."
+],
+"errores": [
+"Olvidar que la armadura vale para todas las octavas.",
+"Pensar que sin armadura siempre es Do mayor: también puede ser La menor."
+],
+"consejos": [
+"Frase para el orden de los sostenidos: «Fa-Do-Sol-Re-La-Mi-Si»; dilo como un trabalenguas hasta que salga solo."
+]
+}
+},
+{
+"id": "c09-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "El campo armónico",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Con las notas de una escala se puede formar un acorde sobre cada una de sus notas, apilando terceras sin salirse de la escala. Es el campo armónico.",
+"En Do: C, Dm, Em, F, G, Am, B° (disminuido). Se numeran con romanos: I ii iii IV V vi vii°. Mayúscula = mayor; minúscula = menor.",
+"La fórmula es la misma en todos los tonos mayores: mayor, menor, menor, mayor, mayor, menor, disminuido. En Sol: G Am Bm C D Em F♯°. En Re: D Em F♯m G A Bm C♯°."
+],
+"ejercicio": "Decir qué acorde corresponde a cada grado en Do, Sol y Re.",
+"criterio": "14 aciertos de 14.",
+"p": {
+"gen": "campo",
+"tonos": [
+"C",
+"G",
+"D"
+]
+},
+"c": {
+"modo": "quiz",
+"n": 14,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"El acorde del vii (B° en Do) se usa poco en canciones populares; muchas veces aparece como parte del G7 (Sol-Si-Re-Fa contiene Si-Re-Fa)."
+],
+"ejemplos": [
+"Sol: G Am Bm C D Em F♯°. Re: D Em F♯m G A Bm C♯°. La: A Bm C♯m D E F♯m G♯°."
+],
+"errores": [
+"Hacer mayor el ii o el vi por costumbre.",
+"Escribir el campo sin las alteraciones de la escala."
+],
+"consejos": [
+"Memoriza solo la fórmula (M m m M M m dim) y aplícala a la escala: no hace falta memorizar cada tonalidad."
+]
+}
+},
+{
+"id": "c09-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Grados principales: I, IV y V",
+"tipo": "tarea",
+"min": 10,
+"explicacion": [
+"Los grados I, IV y V son los tres acordes mayores de una tonalidad y sostienen miles de canciones (folk, rock, rancheras, villancicos…).",
+"En Do: C – F – G. En Sol: G – C – D. En La: A – D – E.",
+"Practica a cambiar entre los tres sin mirar el mástil: I – IV – V – I, cuatro pulsos cada uno."
+],
+"ejercicio": "Tocar I – IV – V – I en Do, Sol y La sin mirar.",
+"criterio": "Los tocas en los tres tonos sin mirar.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"En Do: C – F – G – C sin mirar",
+"En Sol: G – C – D – G sin mirar",
+"En La: A – D – E – A sin mirar"
+]
+},
+"guitarra": true,
+"mas": {
+"fondo": [
+"Con I, IV y V se pueden tocar todas las notas de la escala mayor (entre los tres acordes las contienen todas), por eso sirven para acompañar casi cualquier melodía sencilla."
+],
+"ejemplos": [
+"En La: A – D – E (la base de muchísimos rock and roll y blues)."
+],
+"errores": [
+"Mirar el mástil en cada cambio: el objetivo es que la mano sepa ir sola."
+],
+"consejos": [
+"Practica los cambios en el aire (sin rasguear) y luego con un rasgueo lento en negras."
+]
+}
+},
+{
+"id": "c09-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "Funciones: reposo, alejamiento y tensión",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Cada grado tiene un papel. El I descansa: es la casa. El IV se aleja de casa, abre. El V crea tensión y pide volver al I.",
+"Por eso tantas canciones terminan con V – I: la tensión se resuelve y la música «llega». En Do, G → C; en Sol, D → G.",
+"Para practicarlo con el cancionero: busca en 3 canciones el V – I del final. En esta lección se practica reconociendo el grado de cada acorde dentro de progresiones típicas."
+],
+"ejercicio": "Decir qué grado es un acorde dentro de una progresión.",
+"criterio": "9 de 10 aciertos.",
+"p": {
+"gen": "grados"
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 90
+},
+"mas": {
+"fondo": [
+"La tensión del V viene de dos notas: la sensible (7.º grado), que quiere subir a la tónica, y la 4.ª, que quiere bajar a la 3.ª. En G7 → C: Si sube a Do y Fa baja a Mi.",
+"Una cadencia es un final de frase: V-I es la cadencia perfecta; IV-I, la plagal («amén»); acabar en V es una semicadencia (frase que queda abierta)."
+],
+"ejemplos": [
+"Final típico en Sol: … D7 – G.",
+"Plagal en Do: F – C (el «amén» de los himnos)."
+],
+"errores": [
+"Pensar que el IV crea tanta tensión como el V."
+],
+"consejos": [
+"Cuando escuches una canción, intenta notar el momento en que «vuelve a casa»: casi siempre es un V-I."
+]
+}
+},
+{
+"id": "c09-4.4",
+"nivel": 4,
+"num": "4.4",
+"titulo": "Los menores: ii, iii y vi",
+"tipo": "tarea",
+"min": 10,
+"explicacion": [
+"Los grados ii, iii y vi son menores. Pueden sustituir a un mayor con un color más triste: el vi comparte dos notas con el I (Am y C comparten Do y Mi).",
+"La progresión I – vi – IV – V es la de los años 50 (Stand by me, Blue moon…). En Do: C – Am – F – G. En Sol: G – Em – C – D."
+],
+"ejercicio": "Tocar I – vi – IV – V en Do y en Sol, cuatro pulsos cada acorde.",
+"criterio": "La tocas en Do y en Sol.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"En Do: C – Am – F – G, 4 vueltas sin parar",
+"En Sol: G – Em – C – D, 4 vueltas sin parar"
+]
+},
+"guitarra": true,
+"mas": {
+"fondo": [
+"El vi menor y el I mayor comparten dos notas (Am: La-Do-Mi; C: Do-Mi-Sol). Por eso el vi puede sustituir al I y dar un color más triste sin romper la tonalidad."
+],
+"ejemplos": [
+"I-vi-IV-V en Do: C-Am-F-G. En Sol: G-Em-C-D. En La: A-F♯m-D-E."
+],
+"errores": [
+"Hacer el vi mayor (A en vez de Am en Do)."
+],
+"consejos": [
+"Rasguea cada acorde 4 tiempos y canta encima cualquier canción de los años 50: verás que encaja."
+]
+}
+},
+{
+"id": "c09-4.5",
+"nivel": 4,
+"num": "4.5",
+"titulo": "Repaso del nivel 4: analizar canciones",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Analizar una canción es escribir sus acordes con números romanos. Así se ve que muchas canciones distintas usan la misma progresión, y se transportan solas.",
+"Pasos: 1) busca la tonalidad (primer y último acorde, armadura). 2) escribe su campo armónico. 3) cambia cada acorde por su número.",
+"Después de superarla, prueba con 3 canciones de tu cancionero."
+],
+"ejercicio": "Analizar progresiones de 4 acordes con números romanos.",
+"criterio": "3 progresiones sin error.",
+"p": {
+"gen": "analisis"
+},
+"c": {
+"modo": "quiz",
+"n": 3,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"Analizar con romanos permite comparar canciones: muchas que suenan distintas comparten progresión (I-V-vi-IV está en cientos de éxitos pop)."
+],
+"ejemplos": [
+"G – D – Em – C en Sol = I – V – vi – IV.",
+"C – Am – Dm – G en Do = I – vi – ii – V."
+],
+"errores": [
+"Analizar sin decidir antes la tonalidad."
+],
+"consejos": [
+"Escribe los romanos encima de los acordes de tu cancionero con lápiz: te ayudará a memorizar."
+]
+}
+},
+{
+"id": "c09-5.1",
+"nivel": 5,
+"num": "5.1",
+"titulo": "La tonalidad menor",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Cada tonalidad mayor tiene una relativa menor que usa las mismas notas y la misma armadura, pero con otra casa: el grado 6. La relativa de Do mayor es La menor; la de Sol, Mi menor.",
+"En La menor, los acordes principales son Am (i), Dm (iv) y E (V). El V se hace mayor (E en vez de Em) subiendo el Sol a Sol♯: así hay una nota a medio tono de La que empuja a volver a casa.",
+"Am – G – F – E es la cadencia andaluza del Curso 6; Am – Dm – E – Am es el «vuelta a casa» en menor."
+],
+"ejercicio": "Relativas mayores y menores, y los grados de Am – Dm – E – Am.",
+"criterio": "9 de 10 aciertos.",
+"p": {
+"gen": "menor"
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 90
+},
+"mas": {
+"fondo": [
+"Para encontrar la relativa menor, baja 3 semitonos desde la tónica mayor (Do → La). Para la relativa mayor, sube 3 desde la menor.",
+"En menor, los grados principales son i (menor), iv (menor) y V (mayor gracias a la sensible)."
+],
+"ejemplos": [
+"Sol mayor ↔ Mi menor. Re mayor ↔ Si menor. Fa mayor ↔ Re menor.",
+"En Mi menor: Em – Am – B7 – Em."
+],
+"errores": [
+"Pensar que Am y A son relativas: son la misma raíz con distinta 3.ª (homónimas), no relativas."
+],
+"consejos": [
+"Si una canción tiene armadura de Do pero empieza y acaba en Am, está en La menor."
+]
+}
+},
+{
+"id": "c09-5.2",
+"nivel": 5,
+"num": "5.2",
+"titulo": "El blues de 12 compases en grados",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"El blues clásico dura 12 compases y solo usa el I, el IV y el V, normalmente con séptima (7):",
+"I I I I · IV IV I I · V IV I V. El último V (el «turnaround») devuelve al principio.",
+"En La: A7 A7 A7 A7 · D7 D7 A7 A7 · E7 D7 A7 E7. En Mi: E7 E7 E7 E7 · A7 A7 E7 E7 · B7 A7 E7 B7. Enlaza con el curso de blues."
+],
+"ejercicio": "Decir el acorde de cada compás del blues en La y en Mi.",
+"criterio": "Los 12 compases sin error.",
+"p": {
+"gen": "blues"
+},
+"c": {
+"modo": "quiz",
+"n": 12,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"El blues usa acordes 7 en los tres grados, aunque en teoría solo el V debería llevarla: es parte de su sonido.",
+"Variante frecuente: el compás 2 en IV («quick change») y los dos últimos compases como «turnaround» I-V."
+],
+"ejemplos": [
+"En Mi: E7 E7 E7 E7 · A7 A7 E7 E7 · B7 A7 E7 B7."
+],
+"errores": [
+"Contar mal los compases y cambiar al IV en el 4 en vez del 5."
+],
+"consejos": [
+"Cuenta en voz alta los 12 compases con 4 pulsos cada uno mientras escuchas un blues."
+]
+}
+},
+{
+"id": "c09-5.3",
+"nivel": 5,
+"num": "5.3",
+"titulo": "El II-V-I",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"El II – V – I es la progresión base del jazz y de la bossa nova (Curso 7). Con séptimas: el II es m7, el V es 7 y el I es maj7.",
+"En Do: Dm7 – G7 – Cmaj7. En Fa: Gm7 – C7 – Fmaj7. Sin séptimas es el mismo camino: Dm – G – C.",
+"Suena a «preparar, tensar y llegar»."
+],
+"ejercicio": "Escribir el II-V-I en varias tonalidades.",
+"criterio": "4 de 4 sin error.",
+"p": {
+"gen": "iivi"
+},
+"c": {
+"modo": "quiz",
+"n": 4,
+"pct": 100
+},
+"mas": {
+"fondo": [
+"El II-V-I encadena tres acordes cuyas raíces bajan de 5.ª en 5.ª (Re → Sol → Do): es el movimiento más fuerte de la armonía tonal.",
+"En menor se usa ii°-V-i: Bm7♭5 – E7 – Am."
+],
+"ejemplos": [
+"En Sol: Am7 – D7 – Gmaj7. En Re: Em7 – A7 – Dmaj7."
+],
+"errores": [
+"Hacer menor el V (Dm7-Gm7-C)."
+],
+"consejos": [
+"En la guitarra, el II-V-I con raíces en las cuerdas 6 y 5 se toca sin mover casi la mano: es la base del Curso 7."
+]
+}
+},
+{
+"id": "c09-6.1",
+"nivel": 6,
+"num": "6.1",
+"titulo": "De la melodía a la tonalidad",
+"tipo": "test",
+"min": 5,
+"explicacion": [
+"Para sacar los acordes de una canción, lo primero es saber su tonalidad. Dos pistas: la armadura (las alteraciones del principio) y la nota final de la melodía, que casi siempre es la tónica.",
+"Ejemplo: 1 sostenido y la melodía acaba en Sol → Sol mayor. Sin alteraciones y acaba en Do → Do mayor."
+],
+"ejercicio": "Decir la tonalidad de melodías cortas por su armadura y su nota final.",
+"criterio": "3 de 4.",
+"p": {
+"gen": "tonmel"
+},
+"c": {
+"modo": "quiz",
+"n": 4,
+"pct": 75
+},
+"mas": {
+"fondo": [
+"La armadura da dos opciones (mayor o relativa menor); la nota final decide cuál.",
+"Si la melodía insiste en una nota con sensible justo antes (Sol♯ → La), está en La menor aunque no haya armadura."
+],
+"ejemplos": [
+"Sin armadura y acaba en La, con Sol♯ por el camino → La menor."
+],
+"errores": [
+"Decidir solo por la armadura."
+],
+"consejos": [
+"Canta la melodía y para en la última nota: la que suena a «fin» es la tónica."
+]
+}
+},
+{
+"id": "c09-6.2",
+"nivel": 6,
+"num": "6.2",
+"titulo": "Probar con I, IV y V",
+"tipo": "tarea",
+"min": 15,
+"explicacion": [
+"La mayoría de las canciones populares se acompañan con los grados I, IV y V. Con la tonalidad ya sabida, se prueba qué acorde encaja en cada compás: el que «suena bien» con la melodía.",
+"Método: canta o pon la canción, toca el I en cada compás y, donde chirríe, prueba el IV y luego el V. Apunta los acordes encima de la letra.",
+"Requisito: conviene haber hecho el nivel 3 del Curso 10 (intervalos)."
+],
+"ejercicio": "Sacar de oído una canción sencilla con I, IV y V.",
+"criterio": "Una canción sencilla sacada de oído.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Tonalidad encontrada",
+"Acordes probados compás a compás",
+"Canción entera acompañada sin parar"
+],
+"nota": true
+},
+"guitarra": true,
+"mas": {
+"fondo": [
+"Cada compás suele tener un acorde que contiene la nota principal de la melodía. Si la melodía está en Do (en tonalidad de Do), prueba C o F; si está en Si o Re, prueba G."
+],
+"ejemplos": [
+"Cumpleaños feliz en Do, frase a frase: C … G · G … C · C … F · C … G … C."
+],
+"errores": [
+"Cambiar de acorde en cada nota de la melodía: los acordes cambian mucho más despacio."
+],
+"consejos": [
+"Empieza por canciones infantiles o villancicos: casi siempre son I, IV y V."
+]
+}
+},
+{
+"id": "c09-6.3",
+"nivel": 6,
+"num": "6.3",
+"titulo": "Corregir un cancionero",
+"tipo": "tarea",
+"min": 20,
+"explicacion": [
+"Muchos cancioneros tienen acordes mal puestos o en un tono que no es el de la grabación. Con lo aprendido puedes corregirlos.",
+"Escucha la grabación, comprueba la tonalidad, revisa los acordes compás a compás y pásala a cajas de compás (un acorde por compás o por pulso)."
+],
+"ejercicio": "Revisar los acordes de una canción del cancionero comparándola con la grabación.",
+"criterio": "Una canción corregida y pasada a cajas de compás.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Canción elegida y grabación localizada",
+"Tonalidad comprobada",
+"Acordes corregidos compás a compás",
+"Pasada a cajas de compás"
+],
+"nota": true
+},
+"mas": {
+"fondo": [
+"Un cancionero bien hecho dice el tono, el compás y dónde cambia cada acorde. Pasar la canción a cajas de compás deja todo eso claro."
+],
+"ejemplos": [
+"Si la grabación está en La y el cancionero en Sol, o subes todo un tono o pones cejilla en el 2."
+],
+"errores": [
+"Corregir acordes sin comprobar antes la tonalidad de la grabación."
+],
+"consejos": [
+"Haz la corrección con lápiz y luego pásala a la app de Partituras."
+]
+}
+}
+],
+"glosario": [
+{
+"t": "Nota",
+"d": "Sonido con una altura concreta. Hay 7 nombres (Do Re Mi Fa Sol La Si) y 12 notas distintas contando las alteradas.",
+"lec": "c09-1.1"
+},
+{
+"t": "Cifrado",
+"d": "Forma de escribir acordes con letras: C, Am, G7…",
+"lec": "c09-1.1"
+},
+{
+"t": "Octava",
+"d": "La misma nota al doble (o la mitad) de frecuencia; en la guitarra, 12 trastes.",
+"lec": "c09-1.3"
+},
+{
+"t": "Semitono",
+"d": "La distancia más pequeña: un traste de la guitarra.",
+"lec": "c09-1.3"
+},
+{
+"t": "Tono",
+"d": "Dos semitonos: dos trastes.",
+"lec": "c09-1.3"
+},
+{
+"t": "Sostenido (♯)",
+"d": "Alteración que sube una nota un semitono.",
+"lec": "c09-1.2"
+},
+{
+"t": "Bemol (♭)",
+"d": "Alteración que baja una nota un semitono.",
+"lec": "c09-1.2"
+},
+{
+"t": "Becuadro (♮)",
+"d": "Anula un sostenido o bemol anterior y deja la nota natural.",
+"lec": "c09-1.2"
+},
+{
+"t": "Enarmónicas",
+"d": "Dos nombres para el mismo sonido, como Do♯ y Re♭.",
+"lec": "c09-1.2"
+},
+{
+"t": "Escala cromática",
+"d": "La serie de las 12 notas, de semitono en semitono.",
+"lec": "c09-1.4"
+},
+{
+"t": "Intervalo",
+"d": "Distancia entre dos notas, nombrada por número (2.ª, 3.ª…) y calidad (mayor, menor, justa).",
+"lec": "c09-2.1"
+},
+{
+"t": "Tritono",
+"d": "Intervalo de 6 semitonos (4.ª aumentada o 5.ª disminuida). Muy tenso.",
+"lec": "c09-2.1"
+},
+{
+"t": "Tríada",
+"d": "Acorde de tres notas: raíz, 3.ª y 5.ª.",
+"lec": "c09-2.2"
+},
+{
+"t": "Raíz",
+"d": "La nota que da nombre al acorde.",
+"lec": "c09-2.2"
+},
+{
+"t": "Acorde mayor",
+"d": "Raíz + 3.ª mayor (4 st) + 5.ª justa (7 st). Suena luminoso.",
+"lec": "c09-2.2"
+},
+{
+"t": "Acorde menor",
+"d": "Raíz + 3.ª menor (3 st) + 5.ª justa. Suena triste.",
+"lec": "c09-2.3"
+},
+{
+"t": "Acorde de séptima (7)",
+"d": "Tríada mayor + 7.ª menor. Tensión que pide resolver; típico del blues.",
+"lec": "c09-2.4"
+},
+{
+"t": "maj7",
+"d": "Tríada mayor + 7.ª mayor. Sonido suave de jazz y bossa.",
+"lec": "c09-2.4"
+},
+{
+"t": "m7",
+"d": "Tríada menor + 7.ª menor.",
+"lec": "c09-2.4"
+},
+{
+"t": "Disminuido (°)",
+"d": "Dos terceras menores: raíz, 3.ª menor y 5.ª disminuida.",
+"lec": "c09-2.4"
+},
+{
+"t": "Inversión",
+"d": "Acorde tocado con una nota que no es la raíz en el bajo (C/E).",
+"lec": "c09-2.2"
+},
+{
+"t": "Escala mayor",
+"d": "Siete notas con la fórmula T-T-S-T-T-T-S.",
+"lec": "c09-3.1"
+},
+{
+"t": "Grado",
+"d": "Posición de una nota o acorde dentro de la escala (1-7 o I-VII).",
+"lec": "c09-3.1"
+},
+{
+"t": "Tónica",
+"d": "La primera nota de la escala: el reposo de la tonalidad.",
+"lec": "c09-3.2"
+},
+{
+"t": "Tonalidad",
+"d": "Conjunto de notas de una escala con una tónica como centro.",
+"lec": "c09-3.2"
+},
+{
+"t": "Transportar",
+"d": "Cambiar una canción de tono manteniendo las distancias.",
+"lec": "c09-3.3"
+},
+{
+"t": "Cejilla (capo)",
+"d": "Pinza que acorta las cuerdas y transporta hacia arriba sin cambiar las posiciones.",
+"lec": "c09-3.3"
+},
+{
+"t": "Armadura",
+"d": "Alteraciones al principio del pentagrama que valen para toda la pieza.",
+"lec": "c09-3.4"
+},
+{
+"t": "Círculo de quintas",
+"d": "Orden de las tonalidades de 5.ª en 5.ª, que añade un sostenido (o quita un bemol) cada vez.",
+"lec": "c09-3.4"
+},
+{
+"t": "Campo armónico",
+"d": "Los siete acordes que se forman con las notas de una escala.",
+"lec": "c09-4.1"
+},
+{
+"t": "Números romanos",
+"d": "Forma de nombrar los acordes por su grado: I, ii, iii, IV, V, vi, vii°.",
+"lec": "c09-4.1"
+},
+{
+"t": "Dominante",
+"d": "El V grado: crea tensión y pide volver al I.",
+"lec": "c09-4.3"
+},
+{
+"t": "Subdominante",
+"d": "El IV grado: se aleja del reposo.",
+"lec": "c09-4.3"
+},
+{
+"t": "Sensible",
+"d": "El 7.º grado, a medio tono de la tónica, que empuja a resolver.",
+"lec": "c09-4.3"
+},
+{
+"t": "Cadencia",
+"d": "Final de frase: V-I (perfecta), IV-I (plagal), acabar en V (semicadencia).",
+"lec": "c09-4.3"
+},
+{
+"t": "Progresión",
+"d": "Serie de acordes que se repite.",
+"lec": "c09-4.4"
+},
+{
+"t": "Relativa menor",
+"d": "Tonalidad menor con las mismas notas que una mayor; empieza en su 6.º grado.",
+"lec": "c09-5.1"
+},
+{
+"t": "Menor armónica",
+"d": "Escala menor con el 7.º grado subido para que el V sea mayor.",
+"lec": "c09-5.1"
+},
+{
+"t": "Blues de 12 compases",
+"d": "Forma I I I I · IV IV I I · V IV I V.",
+"lec": "c09-5.2"
+},
+{
+"t": "Turnaround",
+"d": "Final del blues que vuelve al principio (normalmente al V).",
+"lec": "c09-5.2"
+},
+{
+"t": "II-V-I",
+"d": "Progresión de preparación, tensión y llegada; base del jazz.",
+"lec": "c09-5.3"
+},
+{
+"t": "Cajas de compás",
+"d": "Escritura de una canción con un cuadro por compás y su acorde.",
+"lec": "c09-6.3"
+}
+]
+}
