@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cursos de guitarra</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://script.google.com https://*.googleusercontent.com; manifest-src 'self'; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1f7a5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cursos">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+ <header><button class="ic" id="hback" hidden aria-label="Volver">←</button><h1 id="ht">Cursos de guitarra</h1><span id="hsub"></span></header>
+ <main id="main"></main>
+ <div id="lbar" hidden></div>
+ <nav id="tabs">
+  <a href="#hoy" data-tab="hoy"><span>☀️</span>Hoy</a>
+  <a href="#cursos" data-tab="cursos"><span>📚</span>Cursos</a>
+  <a href="#piezas" data-tab="piezas"><span>🎼</span>Piezas</a>
+  <a href="#progreso" data-tab="progreso"><span>📈</span>Progreso</a>
+  <a href="#mas" data-tab="mas"><span>⋯</span>Más</a>
+ </nav>
+</div>
+<div id="toast" role="status"></div>
+<div id="ov" hidden><div class="ovb" id="ovb"></div></div>
+<div id="sh" hidden><div class="shb" id="shBody"></div></div>
+<input type="file" id="impf" accept=".json,.gdc,application/json,application/octet-stream" hidden>
+<script src="lib/gen.js"></script>
+<script src="lib/sonido.js"></script>
+<script src="lib/partitura.js"></script>
+<script src="lib/diagramas.js"></script>
+<script src="lib/tablatura.js"></script>
+<script src="lib/pentagrama.js"></script>
+<script src="lib/oido.js"></script>
+<script src="lib/quiz.js"></script>
+<script src="lib/aprende.js"></script>
+<script src="app.js"></script>
+<script src="lib/puente.js"></script>
+</body></html>
