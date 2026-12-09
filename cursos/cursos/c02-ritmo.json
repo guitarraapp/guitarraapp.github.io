@@ -1,0 +1,2346 @@
+{
+"id": "c02",
+"num": 2,
+"titulo": "Ritmo y tempo: tocar con metrónomo",
+"corto": "Ritmo y tempo",
+"objetivo": "Tocar tus piezas y cambiar de acorde sin salirte del pulso. Es el curso que más desbloquea: 5 niveles y 22 lecciones, unos 5 minutos al día.",
+"requisitos": "Ninguno. Es la base de casi todos los demás cursos.",
+"rutina": "Rutina diaria tipo (5 min): 1 min de pulso con palmadas en la subdivisión de la lección, 2 min de la lección actual y 2 min de minuto de cambios (desde el nivel 4).",
+"comoSeUsa": [
+"Cada lección enseña una sola cosa nueva. No se abre la siguiente hasta superar la actual, y cada nivel termina con un repaso.",
+"Puedes empezar más lento que el tempo de la lección para coger confianza, pero el intento solo cuenta para superarla si lo haces al tempo marcado o más rápido.",
+"En las lecciones de ritmo tocas sobre el botón grande o con el pedal y la app comprueba sola cada toque. En las demás, al acabar marcas tú si ha salido limpio o con fallo: sé honesto, nadie más lo ve."
+],
+"niveles": [
+{
+"n": 1,
+"titulo": "El pulso",
+"tema": [
+{
+"h": "El pulso es la base de todo",
+"p": [
+"Toda la música que tocarás tiene un pulso regular, aunque no siempre se oiga. Tocar bien no es solo dar las notas correctas: es darlas en su momento.",
+"El metrónomo no es un juez, es un compañero: hace audible el pulso para que tu cuerpo lo aprenda. La meta final es llevarlo dentro."
+]
+},
+{
+"h": "Compás",
+"p": [
+"Los pulsos se agrupan en compases de 2, 3 o 4, y el primero de cada grupo es más fuerte. Saber dónde está el «1» es lo que permite tocar con otros y no perderse."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué es el pulso?",
+"a": "El latido regular de la música."
+},
+{
+"q": "Señal de que vas a tempo",
+"a": "La palmada tapa el clic."
+},
+{
+"q": "¿Cuántos pulsos tiene un compás de 3/4?",
+"a": "Tres."
+}
+]
+},
+{
+"n": 2,
+"titulo": "Subdivisiones (la clave de las corcheas y los tresillos)",
+"tema": [
+{
+"h": "Dividir el pulso",
+"p": [
+"Las figuras son divisiones del pulso: la negra es un pulso, la corchea medio, la semicorchea un cuarto. El tresillo divide el pulso en tres.",
+"La clave para leer ritmos es contar siempre la subdivisión («1-y-2-y» o «1-si-llo»), aunque no toques en todas: así cada nota cae en su sitio."
+]
+},
+{
+"h": "Cómo se escriben",
+"p": [
+"Cuantas más banderas o barras tiene la figura, más corta es. Las que se unen con una barra (corcheas) se leen de un vistazo como grupo."
+]
+}
+],
+"fichas": [
+{
+"q": "Cuenta de las corcheas",
+"a": "1-y-2-y."
+},
+{
+"q": "Cuenta del tresillo",
+"a": "1-si-llo."
+},
+{
+"q": "¿Cuántas semicorcheas por pulso?",
+"a": "Cuatro."
+}
+]
+},
+{
+"n": 3,
+"titulo": "El pulso con la guitarra",
+"tema": [
+{
+"h": "El pulso con la guitarra",
+"p": [
+"Con la guitarra aparecen dos problemas: llegar tarde a las notas que cambian de cuerda y hacer bien los silencios (hay que apagar la cuerda). Por eso se empieza con una cuerda al aire y una escala lenta."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Cómo se hace un silencio con la guitarra?",
+"a": "Apagando la cuerda en su pulso."
+}
+]
+},
+{
+"n": 4,
+"titulo": "Cambios de acorde a tempo",
+"tema": [
+{
+"h": "Cambios a tempo",
+"p": [
+"Los cambios de acorde son el principal motivo para pararse. Se entrenan por separado (el minuto de cambios) y después con metrónomo, con cada vez menos tiempo para cambiar.",
+"La regla de oro: el acorde nuevo tiene que sonar en el «1». Si no llegas, mejor tocar el bajo o cuerdas al aire que pararse."
+]
+}
+],
+"fichas": [
+{
+"q": "Meta del minuto de cambios",
+"a": "30 cambios por minuto."
+},
+{
+"q": "Regla de oro de los cambios",
+"a": "El acorde nuevo suena en el «1»."
+}
+]
+},
+{
+"n": 5,
+"titulo": "Tocar tus piezas a tempo",
+"tema": [
+{
+"h": "Tus piezas a tempo",
+"p": [
+"El tempo real es tu punto de partida honesto. Desde ahí se sube con método. La app lleva la cuenta y no te deja subir hasta que el tempo anterior está limpio."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué es el tempo real?",
+"a": "El más rápido al que la pieza sale limpia entera."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c02-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Qué es el pulso",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"El pulso es el latido regular de la música: lo que marcas con el pie sin pensar cuando oyes una canción. Todos los pulsos duran lo mismo.",
+"El metrónomo hace audible ese pulso con un clic. Su velocidad se mide en bpm (pulsos por minuto): a 60 bpm suena un clic cada segundo; a 120 bpm, dos por segundo.",
+"Tocar «a tempo» significa que lo que tocas cae exactamente encima de los clics. Cuando lo consigues, la palmada tapa el clic y deja de oírse: esa es la señal que buscamos."
+],
+"ejercicio": "Metrónomo a 60 bpm. Da una palmada con cada clic durante 1 minuto, sin mirar la pantalla: escucha.",
+"criterio": "La palmada tapa el clic (no se oyen dos sonidos) durante 1 minuto.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": false,
+"dur": 60
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Mirar la pantalla en vez de escuchar.",
+"Acelerar sin darte cuenta."
+],
+"consejos": [
+"Cierra los ojos: el oído es más preciso que la vista."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "El **pulso** es el latido regular de la música. El metrónomo lo hace audible; su velocidad se mide en **bpm** (pulsos por minuto)."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "60 bpm: un clic por segundo",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"acento": false
+},
+{
+"t": "90 bpm",
+"tipo": "ritmo",
+"bpm": 90,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"acento": false
+},
+{
+"t": "120 bpm: dos por segundo",
+"tipo": "ritmo",
+"bpm": 120,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"acento": false
+}
+]
+},
+{
+"t": "p",
+"x": "Tocar **a tempo** es que tu sonido caiga encima del clic. Compara:"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Palmadas encima del clic (se funden)",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0,
+1,
+2,
+3
+],
+"acento": false
+},
+{
+"t": "Palmadas tarde (se oyen dos sonidos)",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.18,
+1.18,
+2.18,
+3.18
+],
+"acento": false
+}
+]
+},
+{
+"t": "nota",
+"x": "La señal de que lo haces bien: **la palmada tapa el clic** y deja de oírse."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿Van a tempo las palmadas?",
+"ops": [
+"Sí",
+"No: van tarde"
+],
+"ok": 1,
+"oir": {
+"t": "",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.2,
+1.2,
+2.2,
+3.2
+],
+"acento": false
+}
+},
+{
+"x": "¿Y ahora?",
+"ops": [
+"Sí",
+"No"
+],
+"ok": 0,
+"oir": {
+"t": "",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0,
+1,
+2,
+3
+],
+"acento": false
+}
+}
+]
+}
+]
+},
+{
+"id": "c02-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "Pie y voz",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Marcar el pulso con el pie y contar en voz alta hace que el pulso esté dentro de ti y no solo en el metrónomo. Es lo que hacen los músicos cuando tocan sin metrónomo.",
+"Se cuenta «1-2-3-4, 1-2-3-4…»: un número en cada clic, y al llegar a 4 se vuelve a 1. El pie baja exactamente en el clic, no antes ni después.",
+"Se practica a tres tempos porque cada uno cuesta de forma distinta: el lento invita a adelantarse, el rápido a perder la cuenta."
+],
+"ejercicio": "Pie en cada clic y cuenta «1-2-3-4» en voz alta durante 1 minuto a 60, luego a 80 y luego a 100 bpm.",
+"criterio": "1 minuto a cada tempo sin perder la cuenta.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": false,
+"dur": 60
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "A 60 bpm",
+"bpm": 60,
+"n": 1
+},
+{
+"t": "A 80 bpm",
+"bpm": 80,
+"n": 1
+},
+{
+"t": "A 100 bpm",
+"bpm": 100,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "El pie marca el pulso y la voz cuenta «1, 2, 3, 4». Cuando el cuerpo lleva el pulso, la cabeza queda libre para las notas."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Cuenta en voz alta con el clic a 60",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"acento": false
+},
+{
+"t": "Y a 80",
+"tipo": "ritmo",
+"bpm": 80,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"acento": false
+}
+]
+}
+]
+},
+{
+"id": "c02-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "Compás",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Un compás es un grupo de pulsos que se repite. En 4/4 cada compás tiene 4 pulsos; en 3/4 tiene 3 (es el compás del vals).",
+"El primer pulso de cada compás, el «1», es el más fuerte: se acentúa. Por eso el metrónomo lo marca con un sonido distinto (campana).",
+"Saber dónde está el «1» es lo que te permite volver a entrar cuando te pierdes: basta con esperar al siguiente 1."
+],
+"ejercicio": "Metrónomo con acento en el 1. Cuenta en voz alta 8 compases de 4/4 («1-2-3-4») y luego 8 de 3/4 («1-2-3»), sin mirar la pantalla.",
+"criterio": "Identificas el «1» 8 compases seguidos en cada compás.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"acento": true,
+"compases": 8
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "8 compases en 4/4",
+"ts": "4/4",
+"n": 1
+},
+{
+"t": "8 compases en 3/4",
+"ts": "3/4",
+"n": 1
+}
+]
+},
+"mas": {
+"consejos": [
+"Da una palmada más fuerte en el 1 y más suaves en los demás."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Los pulsos se agrupan en **compases**. El primero de cada grupo (el «1») es más fuerte. En 4/4 se agrupan de 4 en 4; en 3/4, de 3 en 3 (vals, Romance)."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "4/4: UNO dos tres cuatro",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "4/4",
+"compases": 2,
+"golpes": []
+},
+{
+"t": "3/4: UNO dos tres",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "3/4",
+"compases": 3,
+"golpes": []
+},
+{
+"t": "2/4: UNO dos",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "2/4",
+"compases": 4,
+"golpes": []
+}
+]
+},
+{
+"t": "tabla",
+"cab": [
+"Compás",
+"Pulsos",
+"Ejemplos"
+],
+"filas": [
+[
+"4/4",
+"4",
+"Rock, pop, la mayoría de canciones"
+],
+[
+"3/4",
+"3",
+"Vals, Romance"
+],
+[
+"2/4",
+"2",
+"Marchas, pasodobles"
+],
+[
+"6/8",
+"2 (de 3 corcheas)",
+"Baladas lentas, sevillanas"
+]
+]
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿En qué compás está?",
+"ops": [
+"2/4",
+"3/4",
+"4/4"
+],
+"ok": 1,
+"oir": {
+"t": "",
+"tipo": "ritmo",
+"bpm": 80,
+"ts": "3/4",
+"compases": 3,
+"golpes": []
+}
+},
+{
+"x": "¿Y este?",
+"ops": [
+"2/4",
+"3/4",
+"4/4"
+],
+"ok": 2,
+"oir": {
+"t": "",
+"tipo": "ritmo",
+"bpm": 80,
+"ts": "4/4",
+"compases": 2,
+"golpes": []
+}
+}
+]
+}
+]
+},
+{
+"id": "c02-1.4",
+"nivel": 1,
+"num": "1.4",
+"titulo": "Silencios",
+"tipo": "ritmo",
+"min": 3,
+"explicacion": [
+"Un silencio es un pulso en el que no se toca, pero que dura exactamente lo mismo que uno con sonido. Se cuenta igual que los demás.",
+"El error típico es acortar el silencio y adelantar la siguiente nota. Para evitarlo, cuenta en voz alta también los pulsos en silencio (en la partitura aparecen entre paréntesis).",
+"El signo que ves en los pulsos 2 y 4 es el silencio de negra: dura un pulso."
+],
+"ejercicio": "Palmada (o toque en el botón grande) en el 1 y en el 3; silencio en el 2 y en el 4, contando todo en voz alta. A 60 bpm.",
+"criterio": "8 compases (2 vueltas de 4) sin adelantar las palmadas: 90 % o más en cada vuelta.",
+"p": {
+"bpm": 60,
+"meter": "4/4",
+"patrones": [
+"q rq q rq",
+"q rq q rq",
+"q rq q rq",
+"q rq q rq"
+]
+},
+"c": {
+"modo": "ritmo",
+"min": 90,
+"seguidos": 2
+},
+"mas": {
+"errores": [
+"Acortar los silencios."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Un **silencio** también dura: se cuenta igual que una nota, pero sin sonar. En «negra – silencio – negra – silencio» las palmadas caen en el 1 y en el 3."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Palmadas en 1 y 3",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [
+0,
+2,
+4,
+6
+]
+}
+]
+},
+{
+"t": "nota",
+"x": "El error típico es adelantar la palmada después del silencio: cuenta «uno-(dos)-tres-(cuatro)» por dentro."
+}
+]
+},
+{
+"id": "c02-1.5",
+"nivel": 1,
+"num": "1.5",
+"titulo": "Repaso del nivel 1",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Este repaso junta todo el nivel: pulso, pie, voz y compás. Al cambiar de 4/4 a 3/4 el «1» llega antes de lo que el cuerpo espera: hay que contar de verdad, no por inercia.",
+"El metrónomo cambia solo de compás: 4 compases en 4/4 y 4 en 3/4, y vuelta a empezar."
+],
+"ejercicio": "Pie en cada clic y cuenta en voz alta: 4 compases en 4/4 y 4 en 3/4, alternando. A 80 bpm, 2 vueltas.",
+"criterio": "2 vueltas seguidas sin error a 80 bpm.",
+"p": {
+"bpm": 80,
+"acento": true,
+"seg": [
+{
+"ts": "4/4",
+"bars": 4
+},
+{
+"ts": "3/4",
+"bars": 4
+}
+],
+"vueltas": 2
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Cambio de compás: 4 compases de 4/4 y 4 de 3/4. El «1» siempre más fuerte."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "4/4",
+"tipo": "ritmo",
+"bpm": 80,
+"ts": "4/4",
+"compases": 2,
+"golpes": []
+},
+{
+"t": "3/4",
+"tipo": "ritmo",
+"bpm": 80,
+"ts": "3/4",
+"compases": 2,
+"golpes": []
+}
+]
+}
+]
+},
+{
+"id": "c02-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "Negras",
+"tipo": "ritmo",
+"min": 3,
+"explicacion": [
+"Las figuras indican cuánto dura cada nota. La negra dura un pulso: es la figura del metrónomo, una nota por clic.",
+"Se dibuja con una cabeza negra y una plica (el palito). Debajo de cada figura verás cómo se cuenta: 1, 2, 3, 4.",
+"La app genera ritmos de negras al azar (a veces con blancas, que duran 2 pulsos, para que no sea siempre igual). Tú los tocas en el botón grande o con el pedal mientras suena el metrónomo."
+],
+"ejercicio": "Lee y toca ritmos de negras a 60 bpm. Antes de empezar suena un compás de entrada.",
+"criterio": "4 compases seguidos al 100 %.",
+"p": {
+"bpm": 60,
+"meter": "4/4",
+"compases": 4,
+"keys": [
+"q",
+"h"
+]
+},
+"c": {
+"modo": "ritmo",
+"min": 100,
+"seguidos": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "La **negra** dura un pulso; la **blanca**, dos. Son las figuras básicas."
+},
+{
+"t": "tabla",
+"cab": [
+"Figura",
+"Duración (en 4/4)",
+"Cómo contarla"
+],
+"filas": [
+[
+"Redonda",
+"4 pulsos",
+"1-2-3-4"
+],
+[
+"Blanca",
+"2 pulsos",
+"1-2"
+],
+[
+"Negra",
+"1 pulso",
+"1"
+],
+[
+"Corchea",
+"½ pulso",
+"1-y"
+],
+[
+"Semicorchea",
+"¼ pulso",
+"1-i-y-a"
+]
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Negras",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0,
+1,
+2,
+3
+]
+},
+{
+"t": "Blancas",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [
+0,
+2,
+4,
+6
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "Corcheas",
+"tipo": "ritmo",
+"min": 3,
+"explicacion": [
+"La corchea dura medio pulso: caben dos en cada clic. Cuando van juntas se unen con una barra.",
+"Se cuenta «1-y-2-y-3-y-4-y»: el número cae en el clic y la «y» justo en medio de dos clics.",
+"Truco: activa la subdivisión mental. Antes de tocar, di «1-y-2-y» en voz alta varias veces encima del metrónomo hasta que la «y» caiga sola en el centro."
+],
+"ejercicio": "Palmadas (o toques) en corcheas a 60 bpm, contando «1-y-2-y…».",
+"criterio": "4 compases al 100 %.",
+"p": {
+"bpm": 60,
+"meter": "4/4",
+"patrones": [
+"e e e e e e e e",
+"e e e e e e e e",
+"e e e e e e e e",
+"e e e e e e e e"
+]
+},
+"c": {
+"modo": "ritmo",
+"min": 100,
+"seguidos": 1
+},
+"mas": {
+"errores": [
+"Correr la segunda corchea."
+],
+"consejos": [
+"Di «1-y» en voz alta mientras tocas."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Dos **corcheas** por pulso. Se cuenta «**1**-y-**2**-y»: la primera cae en el clic y la segunda justo en medio."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Corcheas a 60",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.0,
+3.5
+]
+},
+{
+"t": "Negras y luego corcheas",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [
+0,
+1,
+2,
+3,
+4.0,
+4.5,
+5.0,
+5.5,
+6.0,
+6.5,
+7.0,
+7.5
+]
+}
+]
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿Negras o corcheas?",
+"ops": [
+"Negras",
+"Corcheas"
+],
+"ok": 1,
+"oir": {
+"t": "",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.0,
+3.5
+]
+}
+}
+]
+}
+]
+},
+{
+"id": "c02-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "Negras y corcheas mezcladas",
+"tipo": "ritmo",
+"min": 4,
+"explicacion": [
+"Ahora las negras y las corcheas aparecen mezcladas al azar. La clave es seguir contando «1-y-2-y» todo el rato, aunque en ese pulso haya una negra: la «y» se cuenta pero no se toca.",
+"Cada vuelta es un ritmo nuevo, para que leas de verdad y no lo aprendas de memoria."
+],
+"ejercicio": "Ritmos aleatorios de negras y corcheas a 70 bpm, uno nuevo en cada vuelta.",
+"criterio": "8 ejercicios seguidos sin fallo (ninguna nota fallada ni toques de más) a 70 bpm.",
+"p": {
+"bpm": 70,
+"meter": "4/4",
+"compases": 2,
+"keys": [
+"q",
+"e"
+]
+},
+"c": {
+"modo": "ritmo",
+"sinFallo": true,
+"seguidos": 8
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Mezcla de negras y corcheas: lee siempre contando «1-y-2-y», aunque no toques en todas las «y»."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "negra – 2 corcheas – negra – 2 corcheas",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "4/4",
+"compases": 2,
+"golpes": [
+0,
+1,
+1.5,
+2,
+3,
+3.5,
+4,
+5,
+5.5,
+6,
+7,
+7.5
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-2.4",
+"nivel": 2,
+"num": "2.4",
+"titulo": "Tresillos",
+"tipo": "ritmo",
+"min": 4,
+"explicacion": [
+"Un tresillo son tres notas iguales en un solo pulso. Se marca con un 3 encima del grupo.",
+"En esta app se cuenta «1-si-llo, 2-si-llo…» (algunos libros dicen «1-y-a»). Lo importante es que las tres sílabas duren lo mismo: no es «corchea-corchea-pausa».",
+"Es el ritmo de Romance: su arpegio son tresillos de principio a fin. Por eso conviene dominarlo antes del Curso 3.",
+"Si quieres, grábate con el móvil mientras lo haces y escúchalo después: los tresillos desiguales se notan mucho más al oírlos."
+],
+"ejercicio": "Toques en tresillo a 50 bpm, contando «1-si-llo».",
+"criterio": "4 compases iguales: 90 % o más.",
+"p": {
+"bpm": 50,
+"meter": "4/4",
+"patrones": [
+"t(e e e) t(e e e) t(e e e) t(e e e)",
+"t(e e e) t(e e e) t(e e e) t(e e e)",
+"t(e e e) t(e e e) t(e e e) t(e e e)",
+"t(e e e) t(e e e) t(e e e) t(e e e)"
+]
+},
+"c": {
+"modo": "ritmo",
+"min": 90,
+"seguidos": 1
+},
+"mas": {
+"errores": [
+"Tocar el tresillo como «corchea-corchea-y-un-poco»: las tres iguales."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "**Tresillo**: tres notas iguales en un pulso. Se cuenta «**1**-si-llo». Es el ritmo de Romance."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Tresillos a 50",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.0,
+0.3333333333333333,
+0.6666666666666666,
+1.0,
+1.3333333333333333,
+1.6666666666666667,
+2.0,
+2.3333333333333335,
+2.6666666666666665,
+3.0,
+3.3333333333333335,
+3.6666666666666665
+]
+},
+{
+"t": "Corcheas y luego tresillos (compara)",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "4/4",
+"compases": 2,
+"golpes": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.0,
+3.5,
+4.0,
+4.333333333333333,
+4.666666666666667,
+5.0,
+5.333333333333333,
+5.666666666666667,
+6.0,
+6.333333333333334,
+6.666666666666666,
+7.0,
+7.333333333333334,
+7.666666666666666
+]
+}
+]
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿Corcheas o tresillos?",
+"ops": [
+"Corcheas (2 por pulso)",
+"Tresillos (3 por pulso)"
+],
+"ok": 1,
+"oir": {
+"t": "",
+"tipo": "ritmo",
+"bpm": 55,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.0,
+0.3333333333333333,
+0.6666666666666666,
+1.0,
+1.3333333333333333,
+1.6666666666666667,
+2.0,
+2.3333333333333335,
+2.6666666666666665,
+3.0,
+3.3333333333333335,
+3.6666666666666665
+]
+}
+}
+]
+}
+]
+},
+{
+"id": "c02-2.5",
+"nivel": 2,
+"num": "2.5",
+"titulo": "Semicorcheas",
+"tipo": "ritmo",
+"min": 4,
+"explicacion": [
+"La semicorchea dura un cuarto de pulso: caben cuatro en cada clic. Se dibujan con dos barras.",
+"En esta app se cuenta «1-i-y-a, 2-i-y-a…» (en otros libros «1-e-y-a»). El número sigue cayendo en el clic y la «y» en el centro, igual que en las corcheas.",
+"A 50 bpm son 200 notas por minuto: no tengas prisa por subir el tempo."
+],
+"ejercicio": "Toques en semicorcheas a 50 bpm, contando «1-i-y-a».",
+"criterio": "4 compases al 100 %.",
+"p": {
+"bpm": 50,
+"meter": "4/4",
+"patrones": [
+"s s s s s s s s s s s s s s s s",
+"s s s s s s s s s s s s s s s s",
+"s s s s s s s s s s s s s s s s",
+"s s s s s s s s s s s s s s s s"
+]
+},
+"c": {
+"modo": "ritmo",
+"min": 100,
+"seguidos": 1
+},
+"mas": {
+"consejos": [
+"Empieza a 40-50 bpm; las semicorcheas a 60 ya son rápidas."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "**Semicorcheas**: cuatro por pulso, «**1**-i-y-a». Empieza muy lento."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Semicorcheas a 50",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0.0,
+0.25,
+0.5,
+0.75,
+1.0,
+1.25,
+1.5,
+1.75,
+2.0,
+2.25,
+2.5,
+2.75,
+3.0,
+3.25,
+3.5,
+3.75
+]
+},
+{
+"t": "Una negra, dos corcheas, cuatro semicorcheas",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "4/4",
+"compases": 1,
+"golpes": [
+0,
+1,
+1.5,
+2,
+2.25,
+2.5,
+2.75
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-2.6",
+"nivel": 2,
+"num": "2.6",
+"titulo": "Repaso del nivel 2",
+"tipo": "ritmo",
+"min": 4,
+"explicacion": [
+"El repaso cambia de subdivisión en cada compás: negras, corcheas, tresillos y semicorcheas. El pulso no cambia nunca; solo cambia en cuántos trozos lo partes.",
+"Antes de cada compás, piensa ya en la sílaba del siguiente: «1-y», «1-si-llo», «1-i-y-a»."
+],
+"ejercicio": "Un compás de cada subdivisión, en este orden: negras, corcheas, tresillos y semicorcheas. A 60 bpm.",
+"criterio": "2 vueltas seguidas al 90 % o más a 60 bpm.",
+"p": {
+"bpm": 60,
+"meter": "4/4",
+"patrones": [
+"q q q q",
+"e e e e e e e e",
+"t(e e e) t(e e e) t(e e e) t(e e e)",
+"s s s s s s s s s s s s s s s s"
+]
+},
+"c": {
+"modo": "ritmo",
+"min": 90,
+"seguidos": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Todas las figuras mezcladas. Mantén el pie en el pulso mientras lees."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Mezcla",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [
+0,
+1,
+1.5,
+2,
+2.3333333333333335,
+2.6666666666666665,
+3,
+4,
+4.25,
+4.5,
+4.75,
+5,
+6,
+7
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "Una cuerda al aire con el clic",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Ahora el pulso pasa a la guitarra. Empezamos con una cuerda al aire (sin pisar nada con la mano izquierda) para que toda la atención esté en el tiempo.",
+"Toca la 6ª cuerda (la más gruesa, Mi grave) con el pulgar (p). El ataque de la nota tiene que caer encima del clic, igual que la palmada.",
+"Primero en negras (una nota por clic) y después en corcheas (dos por clic, «1-y-2-y»)."
+],
+"ejercicio": "Cuerda 6 al aire con el pulgar: 1 minuto en negras y 1 minuto en corcheas, a 60 bpm.",
+"criterio": "1 minuto con la nota encima del clic en cada parte.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": true,
+"dur": 60,
+"guitarra": true
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Negras",
+"sub": 1,
+"partitura": "q q q q",
+"n": 1
+},
+{
+"t": "Corcheas",
+"sub": 2,
+"partitura": "e e e e e e e e",
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Ahora con la guitarra: una cuerda al aire con cada clic. La nota tiene que empezar exactamente en el clic."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "6.ª cuerda con el clic a 60",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+40
+],
+[
+1,
+40
+],
+[
+2,
+40
+],
+[
+3,
+40
+],
+[
+4,
+40
+],
+[
+5,
+40
+],
+[
+6,
+40
+],
+[
+7,
+40
+]
+]
+}
+]
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 3,
+"marcas": [
+{
+"c": 6,
+"f": 0,
+"x": "Mi"
+}
+]
+}
+]
+},
+{
+"id": "c02-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "Escala lenta",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Una escala es una serie de notas en orden. La de Do mayor es Do-Re-Mi-Fa-Sol-La-Si-Do.",
+"En primera posición se toca así (mira el diagrama): Do en la 5ª cuerda traste 3; Re (4ª al aire), Mi (4ª traste 2), Fa (4ª traste 3); Sol (3ª al aire), La (3ª traste 2); Si (2ª al aire) y Do (2ª traste 1).",
+"Dedo de la mano izquierda = número de traste: traste 1 dedo 1, traste 2 dedo 2, traste 3 dedo 3.",
+"Una nota por clic. Si una nota no está preparada cuando llega el clic, baja el tempo: es mejor lento y a tiempo que rápido y a trompicones."
+],
+"ejercicio": "Escala de Do mayor en primera posición, subiendo y bajando, una nota por clic a 60 bpm.",
+"criterio": "Subida y bajada sin parar.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": true,
+"compases": 4,
+"guitarra": true,
+"diagrama": "escalaDo"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Mira el dedo siguiente antes de que llegue el clic."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "La escala de Do lenta, una nota por pulso, sin parar entre cuerdas."
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 4,
+"marcas": [
+{
+"c": 5,
+"f": 3,
+"x": "Do"
+},
+{
+"c": 4,
+"f": 0,
+"x": "Re"
+},
+{
+"c": 4,
+"f": 2,
+"x": "Mi"
+},
+{
+"c": 4,
+"f": 3,
+"x": "Fa"
+},
+{
+"c": 3,
+"f": 0,
+"x": "Sol"
+},
+{
+"c": 3,
+"f": 2,
+"x": "La"
+},
+{
+"c": 2,
+"f": 0,
+"x": "Si"
+},
+{
+"c": 2,
+"f": 1,
+"x": "Do"
+}
+],
+"x": "Escala de Do en primera posición.",
+"sonarMarcas": true
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Subida a 60 bpm",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+48
+],
+[
+1,
+50
+],
+[
+2,
+52
+],
+[
+3,
+53
+],
+[
+4,
+55
+],
+[
+5,
+57
+],
+[
+6,
+59
+],
+[
+7,
+60
+]
+]
+}
+]
+},
+{
+"t": "nota",
+"x": "El cambio de cuerda (Fa → Sol, La → Si) es donde se suele llegar tarde: prepara el dedo antes."
+}
+]
+},
+{
+"id": "c02-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "Silencio con la guitarra",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"En la guitarra las notas siguen sonando hasta que las apagas. Para que un silencio suene a silencio hay que cortar el sonido a tiempo.",
+"Para cortar, apoya la palma o los dedos de la mano derecha sobre las cuerdas justo en el pulso del silencio. Cortar tarde es tan fallo como tocar tarde.",
+"Patrón: tocas en los pulsos 1 y 2 y apagas en el 3, que se queda en silencio hasta el 4."
+],
+"ejercicio": "Cuerda 6 al aire: 2 pulsos tocando y 2 apagando, a 70 bpm, 8 compases.",
+"criterio": "8 compases a 70 bpm con el apagado justo en el pulso 3.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"acento": true,
+"compases": 8,
+"guitarra": true,
+"partitura": "q q rh"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Apaga con el canto de la mano derecha sobre las cuerdas."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "El silencio con la guitarra se **hace**: hay que apagar la cuerda (con la palma derecha o soltando la izquierda) justo en el pulso del silencio."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Nota – nota – silencio (apagada en el 3)",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+45
+],
+[
+1,
+45
+],
+[
+4,
+45
+],
+[
+5,
+45
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "Repaso del nivel 3",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Repaso: la misma escala de Do mayor, ahora en corcheas (dos notas por clic). Es la primera vez que la mano izquierda tiene que ir al doble de velocidad que el pulso.",
+"Cuenta «1-y-2-y»: una nota en el número y otra en la «y»."
+],
+"ejercicio": "Escala de Do mayor subiendo y bajando en corcheas a 60 bpm.",
+"criterio": "2 veces seguidas sin parar.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": true,
+"sub": 2,
+"compases": 2,
+"guitarra": true,
+"diagrama": "escalaDo",
+"partitura": "e e e e e e e e"
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "La escala en corcheas: dos notas por clic."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Escala en corcheas a 60",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0.0,
+48
+],
+[
+0.5,
+50
+],
+[
+1.0,
+52
+],
+[
+1.5,
+53
+],
+[
+2.0,
+55
+],
+[
+2.5,
+57
+],
+[
+3.0,
+59
+],
+[
+3.5,
+60
+],
+[
+4.0,
+59
+],
+[
+4.5,
+57
+],
+[
+5.0,
+55
+],
+[
+5.5,
+53
+],
+[
+6.0,
+52
+],
+[
+6.5,
+50
+],
+[
+7.0,
+48
+],
+[
+7.5,
+48
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "El minuto de cambios",
+"tipo": "cronometro",
+"min": 4,
+"explicacion": [
+"Cambiar de acorde a tiempo es lo que más cuesta al principio. El «minuto de cambios» es la forma más eficaz de mejorarlo.",
+"Con un cronómetro de 1 minuto, cambias entre dos acordes una y otra vez y cuentas cuántos cambios completos salen. No hace falta rasguear bien: solo poner los dedos, tocar una vez y cambiar.",
+"Se apunta el número cada día y se intenta mejorarlo. Ver el número subir es lo que motiva.",
+"Mira los diagramas: las líneas verticales son las cuerdas (la 6ª a la izquierda), las horizontales los trastes, los puntos dónde pisar con el número de dedo, «o» cuerda al aire y «x» cuerda que no se toca."
+],
+"ejercicio": "Un minuto con cada pareja: Am ↔ Em, C ↔ G y Am ↔ Dm. Al acabar, apunta cuántos cambios has hecho.",
+"criterio": "30 cambios por minuto en cada pareja.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "Am ↔ Em",
+"acordes": [
+"Am",
+"Em"
+],
+"obj": 30
+},
+{
+"t": "C ↔ G",
+"acordes": [
+"C",
+"G"
+],
+"obj": 30
+},
+{
+"t": "Am ↔ Dm",
+"acordes": [
+"Am",
+"Dm"
+],
+"obj": 30
+}
+]
+},
+"mas": {
+"consejos": [
+"Hazlo dos veces al día: los resultados se notan en una semana."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "El **minuto de cambios**: cambia entre dos acordes tantas veces como puedas en un minuto, sin rasguear. Mide tu progreso: la meta es 30."
+},
+{
+"t": "acordes",
+"lista": [
+"Am",
+"Em"
+],
+"x": "Primera pareja: Am ↔ Em."
+},
+{
+"t": "acordes",
+"lista": [
+"C",
+"G"
+],
+"x": "Segunda: C ↔ G."
+},
+{
+"t": "acordes",
+"lista": [
+"D",
+"A"
+],
+"x": "Tercera: D ↔ A."
+},
+{
+"t": "nota",
+"x": "Busca los dedos que no se mueven o se deslizan: son el atajo del cambio."
+}
+]
+},
+{
+"id": "c02-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Cambio en 4 pulsos",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Ahora el cambio va con metrónomo. Rasgueas el acorde una vez en el pulso 1 y tienes los pulsos 2, 3 y 4 para preparar el siguiente.",
+"Es mucho tiempo a propósito: el objetivo es llegar al siguiente «1» con el acorde ya puesto, sin prisas.",
+"La app resalta el acorde que toca en cada compás."
+],
+"ejercicio": "Am y Em alternando: un rasgueo en el 1 de cada compás, a 50 bpm, 8 compases.",
+"criterio": "8 cambios seguidos sin llegar tarde al «1».",
+"p": {
+"bpm": 50,
+"ts": "4/4",
+"acento": true,
+"compases": 8,
+"guitarra": true,
+"acordes": [
+"Am",
+"Em"
+],
+"partitura": "q rq rh"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Cambio cada 4 pulsos: tocas en el 1 y tienes 3 pulsos para cambiar. El acorde nuevo tiene que sonar en el siguiente 1."
+},
+{
+"t": "acordes",
+"lista": [
+"Am",
+"Em"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Am (1) … Em (1) … a 50 bpm",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "4/4",
+"compases": 4,
+"golpes": [],
+"notas": [
+[
+0,
+[
+45,
+52,
+57,
+60,
+64
+]
+],
+[
+4,
+[
+40,
+47,
+52,
+55,
+59,
+64
+]
+],
+[
+8,
+[
+45,
+52,
+57,
+60,
+64
+]
+],
+[
+12,
+[
+40,
+47,
+52,
+55,
+59,
+64
+]
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "Cambio en 2 pulsos",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Se reduce el tiempo para cambiar: rasgueas en el 1 y en el 2, y cambias durante el 3 y el 4.",
+"Usamos C y G, otra de las parejas del minuto de cambios."
+],
+"ejercicio": "C y G alternando: rasgueo en 1 y 2, cambio en 3-4, a 60 bpm, 8 compases.",
+"criterio": "8 cambios a 60 bpm sin llegar tarde.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": true,
+"compases": 8,
+"guitarra": true,
+"acordes": [
+"C",
+"G"
+],
+"partitura": "q q rh"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "p",
+"x": "Cambio cada 2 pulsos: menos tiempo para cambiar."
+},
+{
+"t": "acordes",
+"lista": [
+"C",
+"G"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "C – C – G – G…",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+[
+48,
+52,
+55,
+60,
+64
+]
+],
+[
+1,
+[
+48,
+52,
+55,
+60,
+64
+]
+],
+[
+2,
+[
+43,
+47,
+50,
+55,
+59,
+67
+]
+],
+[
+3,
+[
+43,
+47,
+50,
+55,
+59,
+67
+]
+],
+[
+4,
+[
+48,
+52,
+55,
+60,
+64
+]
+],
+[
+5,
+[
+48,
+52,
+55,
+60,
+64
+]
+],
+[
+6,
+[
+43,
+47,
+50,
+55,
+59,
+67
+]
+],
+[
+7,
+[
+43,
+47,
+50,
+55,
+59,
+67
+]
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c02-4.4",
+"nivel": 4,
+"num": "4.4",
+"titulo": "Cambio en el último momento",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"En las canciones no hay pulsos libres para cambiar: se toca hasta el pulso 4 y se cambia en la «y» del 4, justo antes del siguiente «1».",
+"El último rasgueo del compás se puede soltar un poco antes (incluso con cuerdas al aire): es normal y no se nota.",
+"Ahora con dos parejas seguidas: Am, Em, C y G, un acorde por compás."
+],
+"ejercicio": "4 negras por acorde (Am, Em, C, G, y vuelta a empezar), cambiando en la «y» del 4, a 60 bpm, 16 compases.",
+"criterio": "16 compases sin parar.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"acento": true,
+"compases": 16,
+"guitarra": true,
+"acordes": [
+"Am",
+"Em",
+"C",
+"G"
+],
+"partitura": "q q q q"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Los dedos que no cambian, no se levantan."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Cambiar **en el último momento**: tocas el acorde los 4 pulsos y cambias justo al final, en la última corchea. Es como suenan las canciones de verdad."
+},
+{
+"t": "acordes",
+"lista": [
+"Am",
+"Em",
+"C",
+"G"
+]
+}
+]
+},
+{
+"id": "c02-4.5",
+"nivel": 4,
+"num": "4.5",
+"titulo": "Repaso del nivel 4",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"La secuencia de Hotel California: Bm, F#, A, E, G, D, Em y F#. Un acorde por compás, 4 negras cada uno.",
+"Bm y F# llevan cejilla (el dedo 1 pisa varias cuerdas en el traste 2). Si aún no la tienes, sirven versiones parciales: lo que se evalúa aquí es llegar a tiempo, no el acorde perfecto.",
+"50 bpm es lento a propósito. Mejor 2 vueltas lentas sin parar que una rápida a trompicones."
+],
+"ejercicio": "La secuencia completa en negras a 50 bpm, 2 vueltas (16 compases).",
+"criterio": "2 vueltas completas sin parar, aunque sea lento.",
+"p": {
+"bpm": 50,
+"ts": "4/4",
+"acento": true,
+"compases": 16,
+"guitarra": true,
+"acordes": [
+"Bm",
+"F#",
+"A",
+"E",
+"G",
+"D",
+"Em",
+"F#"
+],
+"partitura": "q q q q"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Progresión larga con cejilla (Bm, F♯) a tempo lento: lo importante es no parar."
+},
+{
+"t": "acordes",
+"lista": [
+"Bm",
+"A",
+"E",
+"G",
+"D",
+"Em"
+]
+}
+]
+},
+{
+"id": "c02-5.1",
+"nivel": 5,
+"num": "5.1",
+"titulo": "Encontrar tu tempo real",
+"tipo": "pulso",
+"min": 5,
+"explicacion": [
+"El tempo de trabajo de una pieza es el más rápido al que te sale entera sin parar. No es el de la grabación ni el que te gustaría.",
+"Para encontrarlo se prueba de menos a más: 8 compases a 40 bpm; si salen, a 45; luego a 50… hasta el primer tempo en que falles. Tu tempo real es el último que salió.",
+"Usa los 8 primeros compases de Romance, con tu partitura de siempre. La app guarda el resultado para la lección siguiente y para el Curso 3."
+],
+"ejercicio": "Romance, compases 1 a 8: empieza a 40 bpm y sube de 5 en 5 mientras salga sin parar.",
+"criterio": "Tienes tu tempo real de Romance apuntado.",
+"p": {
+"bpm": 40,
+"ts": "3/4",
+"acento": true,
+"compases": 8,
+"guitarra": true,
+"pieza": "romance",
+"piezaNombre": "Romance"
+},
+"c": {
+"modo": "escalera",
+"desde": 40,
+"paso": 5
+},
+"mas": {
+"errores": [
+"Apuntar el tempo de un día bueno: debe salir limpio también hoy."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Tu **tempo real** es el más rápido al que la pieza sale limpia de principio a fin. No es el de la grabación: es el tuyo de hoy, y lo apuntas en Piezas."
+},
+{
+"t": "tabla",
+"cab": [
+"Paso",
+"Qué haces"
+],
+"filas": [
+[
+"1",
+"Empiezas lento (40 bpm) con metrónomo"
+],
+[
+"2",
+"Subes de 5 en 5 mientras salga limpia"
+],
+[
+"3",
+"El último tempo limpio es tu tempo real"
+]
+]
+}
+]
+},
+{
+"id": "c02-5.2",
+"nivel": 5,
+"num": "5.2",
+"titulo": "Subir el tempo con método",
+"tipo": "pulso",
+"min": 5,
+"explicacion": [
+"Para subir el tempo sin estropear lo aprendido se usa siempre la misma regla:",
+"3 veces limpias seguidas → sube 5 bpm. Un fallo → mantén el tempo. Dos fallos seguidos → baja 10 bpm.",
+"La app aplica la regla sola: tú solo marcas «Limpio» o «Fallo» al acabar cada intento. Hazlo cada día con una sección; no hace falta terminarlo en un día."
+],
+"ejercicio": "Romance, compases 1 a 8, empezando en tu tempo real y aplicando la regla.",
+"criterio": "Subes 10 bpm desde tu tempo real.",
+"p": {
+"bpm": 50,
+"ts": "3/4",
+"acento": true,
+"compases": 8,
+"guitarra": true,
+"pieza": "romance",
+"piezaNombre": "Romance"
+},
+"c": {
+"modo": "metodo",
+"sube": 10
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Desde tu tempo real, subes con método: +5 bpm tras 3 limpias, −10 si fallas. La meta: tempo real + 10."
+},
+{
+"t": "tabla",
+"cab": [
+"Si…",
+"Entonces"
+],
+"filas": [
+[
+"3 limpias seguidas",
+"+5 bpm"
+],
+[
+"Fallo",
+"−10 bpm"
+]
+]
+}
+]
+}
+],
+"glosario": [
+{
+"t": "Pulso",
+"d": "Latido regular de la música.",
+"lec": "c02-1.1"
+},
+{
+"t": "bpm",
+"d": "Pulsos por minuto: la velocidad del metrónomo.",
+"lec": "c02-1.1"
+},
+{
+"t": "A tempo",
+"d": "Tocar encima del pulso.",
+"lec": "c02-1.1"
+},
+{
+"t": "Compás",
+"d": "Grupo de pulsos (2, 3 o 4) con el primero más fuerte.",
+"lec": "c02-1.3"
+},
+{
+"t": "Silencio",
+"d": "Tiempo sin sonido que se cuenta igual que una nota.",
+"lec": "c02-1.4"
+},
+{
+"t": "Negra",
+"d": "Figura de un pulso.",
+"lec": "c02-2.1"
+},
+{
+"t": "Blanca",
+"d": "Figura de dos pulsos.",
+"lec": "c02-2.1"
+},
+{
+"t": "Corchea",
+"d": "Medio pulso; dos por pulso.",
+"lec": "c02-2.2"
+},
+{
+"t": "Tresillo",
+"d": "Tres notas iguales en un pulso.",
+"lec": "c02-2.4"
+},
+{
+"t": "Semicorchea",
+"d": "Un cuarto de pulso; cuatro por pulso.",
+"lec": "c02-2.5"
+},
+{
+"t": "Subdivisión",
+"d": "Contar las partes del pulso (1-y, 1-si-llo).",
+"lec": "c02-2.2"
+},
+{
+"t": "Tempo real",
+"d": "El más rápido al que la pieza sale limpia de principio a fin.",
+"lec": "c02-5.1"
+}
+]
+}
