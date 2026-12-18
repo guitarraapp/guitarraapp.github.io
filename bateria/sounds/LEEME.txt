@@ -1,2 +1,0 @@
-Sonidos de batería y percusión sacados del banco FluidR3 GM (Frank Wen), licencia MIT (ver LICENCIA_FluidR3.txt).
-Grabados sin efectos, recortados y comprimidos en Opus (.ogg) para la Caja de ritmos. kits.json dice qué archivo usa cada batería.
