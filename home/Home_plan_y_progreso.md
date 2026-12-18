@@ -1,13 +1,14 @@
 # Mi guitarra (home) · plan y progreso
 
-**Versión actual:** 3.2.1 (5 dic 2026: Plan de práctica, Solfeo y Entrenador auditivo, ya publicado) · carpeta `/home` de guitarraapp.github.io
+**Versión actual:** 3.3.0 (18 dic 2026: Caja de ritmos y Cursos de guitarra; grupos reordenados) · carpeta `/home` de guitarraapp.github.io
 
 ## Qué es
 Portada instalable (PWA) que enlaza todas las apps de guitarra. Las apps siguen en su carpeta de la raíz.
 
 | App | Carpeta | Grupo |
 |---|---|---|
-| Plan de práctica | /plandepractica/ | Mi práctica (ficha ancha, arriba) |
+| Plan de práctica | /plandepractica/ | Mi práctica |
+| Cursos de guitarra | /cursos/ | Mi práctica |
 | Metrónomo | /metronomo/ | Practicar |
 | Afinador | /afinador/ | Practicar |
 | Ritmos | /ritmos/ | Practicar |
@@ -16,7 +17,10 @@ Portada instalable (PWA) que enlaza todas las apps de guitarra. Las apps siguen 
 | Solfeo | /solfeo/ | Aprender |
 | Entrenador auditivo | /oido/ | Aprender |
 | Bucles | /loop/ | Aprender |
-| Partituras | /editorpartituras/ (cuando pase a /partituras/, cambiar `href` en GROUPS) | Repertorio |
+| Partituras | /editorpartituras/ (cuando pase a /partituras/, cambiar `href` en GROUPS) | Tocar |
+| Caja de ritmos | /bateria/ | Tocar |
+
+3.3.0: «Repertorio» pasa a llamarse «Tocar» (Partituras + Caja de ritmos). El Plan de práctica deja de ir a todo el ancho y comparte fila con Cursos, para que en el móvil las 12 apps sigan cabiendo sin desplazar (comprobado a 390 × 844 y 360 × 740).
 
 Para añadir una app: en `index.html`, lista `GROUPS`, copiar una línea y cambiar id, href, nombre, descripción, color e icono. `wide:1` = ficha a todo el ancho; `soon:1` = «próximamente» (quitarlo cuando la app esté publicada).
 
@@ -30,9 +34,9 @@ Para añadir una app: en `index.html`, lista `GROUPS`, copiar una línea y cambi
 
 ## Funciones
 - Fichas por grupos; «Seguir con…» abre la última app usada.
-- **Móvil:** fichas en 2 columnas (solo icono y nombre) para que las 10 apps quepan sin desplazar (comprobado a 390 × 844 y 360 × 740). El Plan de práctica va a todo el ancho, con descripción. Tablet y ordenador: como antes.
+- **Móvil:** fichas en 2 columnas (solo icono y nombre) para que las 12 apps quepan sin desplazar (comprobado a 390 × 844 y 360 × 740). Tablet y ordenador: fichas grandes con descripción.
 - Abrir las apps «Aquí mismo» (por defecto) o «Aparte» (ventana nueva).
-- Botón «Instalar» cuando el navegador lo ofrece. Accesos directos en el icono (pulsación larga): Plan de práctica, Metrónomo, Afinador, Ritmos, Gimnasio, Partituras.
+- Botón «Instalar» cuando el navegador lo ofrece. Accesos directos en el icono (pulsación larga): Plan de práctica, Metrónomo, Afinador, Ritmos, Gimnasio, Caja de ritmos, Cursos de guitarra, Partituras (Android muestra solo los primeros).
 - Funciona sin conexión.
 
 ## Pendiente / ideas

@@ -220,7 +220,7 @@ label.ln{display:flex;align-items:center;gap:10px;justify-content:space-between;
 
 <script>
 'use strict';
-const VER='3.2.1';
+const VER='3.3.0';
 const APP='guitarra-home';
 
 /* ============================================================
@@ -237,11 +237,14 @@ const IC={
  gym:'<path d="M6.5 7v10"/><path d="M17.5 7v10"/><path d="M3.5 9.5v5"/><path d="M20.5 9.5v5"/><path d="M6.5 12h11"/>',
  plan:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16"/><path d="M9 3v4"/><path d="M15 3v4"/><path d="m9 15 2 2 4-4"/>',
  solfeo:'<path d="M3 8h18M3 12h18M3 16h18"/><circle cx="9" cy="14" r="2" fill="currentColor"/><path d="M11 14V5"/><circle cx="16" cy="10" r="2" fill="currentColor"/><path d="M18 10V3"/>',
- oido:'<path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.6 2.3"/>'
+ oido:'<path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.6 2.3"/>',
+ bateria:'<ellipse cx="12" cy="10" rx="8" ry="3"/><path d="M4 10v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/><path d="M7 12.6v5M12 13v6M17 12.6v5"/><path d="m9 7-4-5"/><path d="m15 7 4-5"/>',
+ cursos:'<path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/>'
 };
 const GROUPS=[
  {t:'Mi práctica',apps:[
-  {id:'plan',href:'../plandepractica/',n:'Plan de práctica',d:'Qué toca hoy, temporizador por bloques y diario de práctica.',c:'#e07a4f',i:'plan',wide:1}]},
+  {id:'plan',href:'../plandepractica/',n:'Plan de práctica',d:'Qué toca hoy, temporizador por bloques y diario de práctica.',c:'#e07a4f',i:'plan'},
+  {id:'cursos',href:'../cursos/',n:'Cursos de guitarra',d:'Lecciones con ejemplos que suenan, práctica guiada y apuntes.',c:'#7fc4a8',i:'cursos'}]},
  {t:'Practicar',apps:[
   {id:'metronomo',href:'../metronomo/',n:'Metrónomo',d:'Practica con un pulso constante a tu ritmo.',c:'#d9ac58',i:'metro'},
   {id:'afinador',href:'../afinador/',n:'Afinador',d:'Afina cada cuerda con el micrófono.',c:'#9cc59a',i:'tuner'},
@@ -252,8 +255,9 @@ const GROUPS=[
   {id:'solfeo',href:'../solfeo/',n:'Solfeo',d:'Lee notas en clave de Sol y encuéntralas en el mástil.',c:'#b9c97a',i:'solfeo'},
   {id:'oido',href:'../oido/',n:'Entrenador auditivo',d:'Entrena el oído desde cero: intervalos, acordes y grados.',c:'#a3a8e0',i:'oido'},
   {id:'loop',href:'../loop/',n:'Bucles',d:'Repite un trozo de vídeo, compás a compás.',c:'#86b6cc',i:'loop'}]},
- {t:'Repertorio',apps:[
-  {id:'partituras',href:'../editorpartituras/',n:'Partituras',d:'Edita, anota y practica tus piezas con acompañamiento.',c:'#e3a385',i:'score'}]}
+ {t:'Tocar',apps:[
+  {id:'partituras',href:'../editorpartituras/',n:'Partituras',d:'Edita, anota y practica tus piezas con acompañamiento.',c:'#e3a385',i:'score'},
+  {id:'bateria',href:'../bateria/',n:'Caja de ritmos',d:'Batería para tocar encima: estilos, tus ritmos y canciones.',c:'#ef8a4c',i:'bateria'}]}
 ];
 const ALL=GROUPS.flatMap(g=>g.apps);
 
