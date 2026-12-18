@@ -1,0 +1,3 @@
+Sonidos de batería y percusión sacados del banco FluidR3 GM (Frank Wen), licencia MIT (ver LICENCIA_FluidR3.txt).
+Grabados sin efectos, recortados y comprimidos en Opus. Van todos juntos en sonidos.bin (un solo archivo):
+«BRSND1», la cabecera JSON con las baterías y la posición de cada sonido, y después los sonidos.
