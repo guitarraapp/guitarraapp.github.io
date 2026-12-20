@@ -1,0 +1,4723 @@
+{
+"id": "c04",
+"num": 4,
+"titulo": "Acompañar canciones",
+"corto": "Acompañar",
+"objetivo": "Coger una canción de tu cancionero y acompañarla a tempo, cantando o con otros. 7 niveles y 30 lecciones: los acordes se introducen de uno en uno, cada ritmo nuevo se aprende primero con un acorde ya dominado y las canciones se trabajan en cajas de compás con la letra repartida en pulsos.",
+"requisitos": "Curso 2 hasta la lección 4.1 (minuto de cambios). Para la cejilla (nivel 5), Curso 1 nivel 5. Para transportar (6.2), Curso 9 lección 3.3.",
+"rutina": "Con la guitarra, 15-20 minutos: un minuto de cambios, el rasgueo de la lección y una canción de tu lista. La pantalla Hoy te propone cada día una canción.",
+"comoSeUsa": [
+"Cada lección tiene pasos: primero Aprende (diagramas que suenan, patrones de rasgueo con cursor, cajas de compás), después la práctica con metrónomo y, por último, la comprobación.",
+"En las lecciones de rasgueo la app puede rasguear contigo con sonido de guitarra (casilla «La app toca conmigo»). Úsalo para coger el patrón y quítalo cuando ya te salga: la comprobación de verdad es tocar solo con el metrónomo.",
+"Tus canciones viven en Piezas → Canciones. Allí las escribes (o las pegas de un cancionero), eliges rasgueo, tempo, tono y cejuela, y las tocas con el reproductor: compás de entrada, cursor por pulso, letra grande y transporte. Van en las copias de seguridad.",
+"Las canciones de ejemplo son inventadas para practicar. Las tuyas se quedan solo en tu aparato y en tus copias: son para tu uso personal."
+],
+"niveles": [
+{
+"n": 1,
+"titulo": "Leer acordes y diagramas",
+"tema": [
+{
+"h": "Qué es acompañar",
+"p": [
+"Acompañar es tocar los acordes de una canción mientras alguien canta (tú mismo, un compañero o el grupo de la asociación). No hace falta tocar la melodía: la voz la lleva. La guitarra pone la armonía (qué acordes suenan) y el ritmo (cómo y cuándo se rasguean).",
+"Para acompañar bien hacen falta tres cosas que este curso trabaja por separado y luego junta: poner los acordes sin pensar, cambiar de uno a otro a tiempo y mantener un rasgueo regular aunque cambies de acorde. La cuarta, que llega al final, es hacerlo con otros: entrar, seguir y terminar juntos."
+]
+},
+{
+"h": "Los tres papeles: diagrama, cifrado y caja",
+"p": [
+"Un diagrama te dice cómo poner los dedos para un acorde. El cifrado (Am, G, C7…) te dice qué acorde es. Y la caja de compás te dice cuándo suena y cuánto dura dentro de la canción.",
+"Los cancioneros de internet suelen traer solo el cifrado encima de la letra. Les falta lo más importante para acompañar: cuántos pulsos dura cada acorde. Por eso en este curso pasarás tus canciones a cajas de compás, con la letra repartida en pulsos. Con eso ya no dependes de acordarte de la grabación."
+]
+},
+{
+"h": "Cómo se lee un diagrama",
+"p": [
+"Imagina la guitarra de pie, frente a ti, con el mástil hacia arriba. Las líneas verticales son las 6 cuerdas: la 6.ª (Mi grave, la más gruesa) a la izquierda y la 1.ª (Mi agudo) a la derecha. Las líneas horizontales son los trastes; la línea gruesa de arriba es la cejuela de la guitarra (el traste 0).",
+"Los círculos llenos dicen dónde pisar, y el número de dentro, con qué dedo: 1 índice, 2 medio, 3 anular, 4 meñique. Un círculo vacío encima de una cuerda (○) quiere decir que suena al aire; una × quiere decir que esa cuerda no se toca. Si el acorde está más arriba del mástil, un número a la izquierda dice en qué traste empieza el dibujo, y una barra que cruza varias cuerdas es una cejilla: el dedo 1 pisa varias cuerdas a la vez."
+]
+},
+{
+"h": "Cómo se nombran los acordes",
+"p": [
+"La letra es la nota que da nombre al acorde (la raíz): C Do, D Re, E Mi, F Fa, G Sol, A La, B Si. Si va sola, el acorde es mayor (suena «alegre», luminoso). Con una m detrás es menor (suena más triste u oscuro): Am es La menor.",
+"Un 7 detrás añade una nota más que crea tensión y pide ir a otro acorde (E7 tira hacia Am o A). «maj7» es una séptima distinta, más suave. Un ♯ (sostenido, a veces escrito #) sube la raíz medio tono, y un ♭ (bemol, a veces escrito b) la baja: F♯m es Fa sostenido menor, B♭ es Si bemol mayor. En los cancioneros en español verás también Lam, Do, Sol7… Es lo mismo con otros nombres."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel leerás cualquier diagrama sin dudar (qué cuerdas suenan, qué dedo va en cada sitio), traducirás cifrados entre los dos sistemas y sabrás cuánto dura cada acorde mirando las cajas de una canción. Y tendrás tu primera canción en el cancionero de la app."
+]
+}
+],
+"fichas": [
+{
+"q": "En un diagrama, ¿dónde está la 6.ª cuerda?",
+"a": "A la izquierda: es la más gruesa (Mi grave)."
+},
+{
+"q": "¿Qué quiere decir una × encima de una cuerda?",
+"a": "Que esa cuerda no se toca."
+},
+{
+"q": "¿Y un círculo vacío (○)?",
+"a": "Que la cuerda suena al aire, sin pisar."
+},
+{
+"q": "¿Qué dedo es el 3?",
+"a": "El anular (1 índice, 2 medio, 3 anular, 4 meñique)."
+},
+{
+"q": "¿Qué acorde es G?",
+"a": "Sol mayor."
+},
+{
+"q": "¿Qué quiere decir la «m» de Am?",
+"a": "Menor: Am es La menor."
+},
+{
+"q": "¿Cómo se escribe Re menor en cifrado americano?",
+"a": "Dm."
+},
+{
+"q": "¿Qué es una caja de compás?",
+"a": "Un recuadro por compás con el acorde dentro y los pulsos marcados debajo (y la letra repartida en esos pulsos)."
+},
+{
+"q": "Dos acordes dentro de una caja de 4/4, ¿cuánto dura cada uno?",
+"a": "Medio compás: 2 pulsos cada uno (salvo que se indique otra cosa)."
+}
+]
+},
+{
+"n": 2,
+"titulo": "Los primeros acordes (de uno en uno)",
+"tema": [
+{
+"h": "Por qué de uno en uno",
+"p": [
+"Aprender ocho acordes a la vez es la forma más rápida de no dominar ninguno. En este nivel entran de uno en uno o de dos en dos, y cada uno se trabaja hasta que suena limpio antes de pasar al siguiente. Lo importante no es saber cómo es el acorde, sino ponerlo sin mirar y que suenen todas sus cuerdas.",
+"El orden no es casual: Em y Am son los más fáciles y comparten forma (los mismos dedos, una cuerda más abajo). C comparte dos dedos con Am. G aparece con C en cientos de canciones. D y Dm, E y A completan los acordes con los que se acompaña la mayoría del repertorio popular."
+]
+},
+{
+"h": "Cómo conseguir que suene limpio",
+"p": [
+"Un acorde suena sucio por tres motivos casi siempre: un dedo pisa poco (la cuerda «zumba»), un dedo toca la cuerda de al lado (la apaga) o el dedo está lejos del traste. Las soluciones: pisa con la punta del dedo, con la uña corta; arquea los dedos como si sujetaras una pelota pequeña; pon el dedo justo detrás del traste, no en medio de la casilla.",
+"El pulgar va detrás del mástil, más o menos a la altura del dedo 2, sin apretar como una pinza. La muñeca, recta o ligeramente adelantada. Si te duele la mano, aprietas de más: prueba a aflojar hasta que la cuerda zumbe y luego aprieta solo lo justo para que deje de zumbar.",
+"El método para corregir es tocar el acorde cuerda a cuerda, despacio, de la 6.ª a la 1.ª. La que no suena te dice qué dedo hay que mover. Es lo primero que harás con cada acorde nuevo."
+]
+},
+{
+"h": "El minuto de cambios",
+"p": [
+"Un acorde aislado no sirve de mucho: hay que llegar a él a tiempo. El minuto de cambios (ya lo conoces del Curso 2) consiste en cambiar entre dos acordes durante un minuto y contar cuántos cambios completos salen. No hace falta rasguear: pon el acorde, toca una vez, cambia.",
+"La cifra de referencia para acompañar con soltura es 30 cambios por minuto (uno cada dos segundos); para parejas más difíciles, 25. Apunta cada día tu número: verlo subir es lo que motiva. Dos minutos al día por pareja dan resultados en una semana."
+]
+},
+{
+"h": "Atajos entre acordes: el dedo guía",
+"p": [
+"Muchos acordes comparten dedos. Si un dedo está en el mismo sitio en los dos acordes, no lo levantes: es el «dedo guía» y los demás se ordenan alrededor de él. Entre Am y C, los dedos 1 y 2 no se mueven; entre Em y Am, la forma entera baja una cuerda; entre G y D, el dedo 3 se queda en la 2.ª cuerda.",
+"Cuando no hay dedo común, mueve todos los dedos a la vez como un bloque, no uno detrás de otro. Practícalo en el aire: levanta la mano un centímetro, forma el acorde nuevo en el aire y apóyala entera."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tendrás 8 acordes abiertos (Em, Am, C, G, D, Dm, E, A) más una versión fácil de F, y podrás encadenar progresiones de cuatro acordes a un acorde por compás a 60 bpm. Con eso ya se acompañan muchísimas canciones."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Cómo se corrige un acorde que suena sucio?",
+"a": "Tocándolo cuerda a cuerda: la que no suena dice qué dedo mover."
+},
+{
+"q": "¿Dónde se pone el dedo respecto al traste?",
+"a": "Justo detrás del traste, con la punta, no en medio de la casilla."
+},
+{
+"q": "¿Qué es el dedo guía?",
+"a": "Un dedo que está en el mismo sitio en dos acordes: no se levanta al cambiar."
+},
+{
+"q": "¿Qué dedos comparten Am y C?",
+"a": "El 1 (2.ª cuerda, traste 1) y el 2 (4.ª cuerda, traste 2)."
+},
+{
+"q": "¿Qué cuerdas no se tocan en D?",
+"a": "La 6.ª y la 5.ª: se tocan solo las 4 agudas."
+},
+{
+"q": "¿Cuántos cambios por minuto son una buena meta?",
+"a": "30 en las parejas fáciles, 25 en las difíciles."
+},
+{
+"q": "¿Qué diferencia hay entre E y Em?",
+"a": "Em no lleva el dedo 1 (3.ª cuerda, traste 1); E sí. Ese dedo convierte el menor en mayor."
+},
+{
+"q": "¿Cómo es la F fácil sin cejilla?",
+"a": "Solo las 4 cuerdas agudas: xx3210 (Fmaj7). Sirve mientras no tienes la cejilla."
+}
+]
+},
+{
+"n": 3,
+"titulo": "Rasgueos básicos",
+"tema": [
+{
+"h": "La mano derecha es un péndulo",
+"p": [
+"El secreto del rasgueo es que la mano derecha nunca se para: sube y baja todo el rato al ritmo de las corcheas, como un péndulo. Baja en cada número (1, 2, 3, 4) y sube en cada «y». Un patrón de rasgueo solo decide en qué de esos movimientos tocas las cuerdas y en cuáles pasas por encima sin tocarlas.",
+"Si paras la mano para «esperar» al siguiente golpe, el ritmo se tuerce. Si la mantienes en movimiento, los golpes caen solos en su sitio. Por eso en todos los patrones de la app verás las casillas vacías (·): la mano pasa, aunque no toque."
+]
+},
+{
+"h": "Desde la muñeca, no desde el codo",
+"p": [
+"El movimiento sale de la muñeca, suelto, como si sacudieras agua de la mano. El antebrazo acompaña un poco, pero no empuja. La púa (si la usas) se sujeta entre el pulgar y el lado del índice, asomando poco y sin apretar: debe ceder un poco al tocar las cuerdas.",
+"Sin púa, hacia abajo se toca con la uña del índice (o de varios dedos), y hacia arriba con la yema del pulgar o la uña del índice. Lo que suena hacia abajo es todo el acorde; hacia arriba se tocan sobre todo las 3-4 cuerdas agudas: es normal y es lo que da el carácter del rasgueo."
+]
+},
+{
+"h": "Cómo se cuenta y cómo se escribe",
+"p": [
+"En 4/4 se cuenta «1 y 2 y 3 y 4 y». En la app cada patrón se dibuja con una flecha por casilla: ↓ abajo, ↑ arriba, ↓ fina = suave, ✕ = golpe de palma (apagado), B = bajo con el pulgar y · = la mano pasa sin tocar. Debajo va la cuenta.",
+"El patrón más usado en pop, rock suave y baladas es «↓ · ↓ ↑ · ↑ ↓ ↑» (abajo, abajo-arriba, arriba-abajo-arriba). Se aprende diciendo la cuenta en voz alta: «UNO, DOS y, y CUA-tro y». Si puedes decirlo, puedes tocarlo."
+]
+},
+{
+"h": "Acentos y apagados: el carácter",
+"p": [
+"Un mismo patrón suena muy distinto según dónde pongas la fuerza. Acentuar el 2 y el 4 (el «backbeat») es lo que hace que una canción de pop «empuje». Cambiar ese acento por un golpe de palma que apaga las cuerdas (el chasquido) imita la caja de una batería: es el truco con el que un solo guitarrista suena a grupo.",
+"Ninguna de estas cosas requiere tocar más deprisa: requiere controlar la fuerza de cada golpe con la mano en movimiento constante."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás corcheas regulares sin parar el brazo, el patrón pop con cambios de acorde, con acentos y con golpe de palma, y acompañarás una canción entera de tu cancionero sin pararte."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Cuándo baja la mano en corcheas?",
+"a": "En cada número (1, 2, 3, 4). Sube en cada «y»."
+},
+{
+"q": "¿Qué hace la mano en una casilla vacía (·)?",
+"a": "Pasa por encima sin tocar: no se para."
+},
+{
+"q": "¿De dónde sale el movimiento del rasgueo?",
+"a": "De la muñeca, suelta, como sacudiendo agua."
+},
+{
+"q": "¿Cómo es el patrón pop?",
+"a": "↓ · ↓ ↑ · ↑ ↓ ↑ : abajo, abajo-arriba, arriba-abajo-arriba."
+},
+{
+"q": "¿Qué pulsos se acentúan en pop?",
+"a": "El 2 y el 4 (backbeat)."
+},
+{
+"q": "¿Qué es el golpe de palma?",
+"a": "Dejar caer la palma (o el canto de la mano) sobre las cuerdas para un golpe seco, normalmente en el 2 y el 4."
+},
+{
+"q": "Hacia arriba, ¿qué cuerdas suenan sobre todo?",
+"a": "Las 3-4 más agudas."
+}
+]
+},
+{
+"n": 4,
+"titulo": "Estilos",
+"tema": [
+{
+"h": "Un ritmo, un estilo",
+"p": [
+"Lo que distingue un vals de una ranchera o una rumba no son los acordes, sino el ritmo de la mano derecha. Con los mismos tres acordes puedes hacer seis canciones que no se parecen en nada. En este nivel aprendes seis patrones típicos, uno por lección, y siempre primero con un acorde que ya dominas (Em) para que toda la atención vaya a la mano derecha.",
+"Cada lección tiene tres pasos: el patrón con Em, el patrón con una progresión típica del estilo y una canción de tu cancionero en ese estilo. La meta de cada paso es 16 compases a 70 bpm (en vals, a su tempo propio) sin pararte."
+]
+},
+{
+"h": "Bajos con el pulgar",
+"p": [
+"Varios estilos alternan un bajo (una sola nota grave, tocada con el pulgar) con rasgueos. El bajo es la raíz del acorde: la cuerda que da nombre al acorde. En Em, Am, C, D y E es fácil: Em 6.ª al aire, Am 5.ª al aire, C 5.ª traste 3, D 4.ª al aire, E 6.ª al aire, G 6.ª traste 3.",
+"El bajo alterno es otra nota grave del acorde (normalmente la quinta), en la cuerda de al lado: en Am, la 6.ª traste 0 (Mi); en C, la 6.ª traste 3 (Sol, moviendo el dedo 3) o la 4.ª al aire; en G, la 4.ª al aire (Re); en D, la 5.ª al aire (La); en Em y E, la 5.ª traste 2 (Si)."
+]
+},
+{
+"h": "Los seis estilos",
+"p": [
+"Balada: bajo en el 1 y rasgueo suave en corcheas en el resto; sirve para casi cualquier canción lenta. Vals (3/4): «pum-chas-chas», bajo en el 1 y rasgueo en el 2 y el 3. Ranchera: bajo en el 1, rasgueo en el 2, bajo alterno en el 3, rasgueo en el 4; el «bajo-chas» de la música mexicana y de muchas canciones populares.",
+"Bolero: bajo, abajo-arriba, chasquido, abajo-arriba; el patrón básico (el Curso 7 lo detalla). Rumba: abajo, chasquido, arriba, abajo-arriba, chasquido, arriba; la base de la rumba y del pop latino (el Curso 6 la detalla). Pop moderno: corcheas hacia abajo con el canto de la mano apoyado en las cuerdas junto al puente (palm mute) y abiertas en el 2 y el 4."
+]
+},
+{
+"h": "Cómo elegir el estilo de una canción",
+"p": [
+"Primero mira el compás: si al contar te sale «1-2-3, 1-2-3», es un vals (3/4) y el resto de estilos no sirven. Si es de 4, escucha la batería o el bajo de la grabación: un golpe seco en el 2 y el 4 pide pop o palma; un bajo que va y viene pide ranchera; un aire caribeño pide bolero (lento) o rumba (rápido). Si no lo tienes claro, la balada casi siempre funciona."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tendrás seis ritmos en la mano y sabrás cuál usar para cada canción. Tu cancionero dejará de sonar todo igual."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué distingue un estilo de otro al acompañar?",
+"a": "El ritmo de la mano derecha, no los acordes."
+},
+{
+"q": "¿Cómo es el patrón de vals?",
+"a": "Bajo en el 1 y rasgueo en el 2 y el 3 (pum-chas-chas), en 3/4."
+},
+{
+"q": "¿Cómo es el patrón de ranchera?",
+"a": "Bajo en el 1, rasgueo en el 2, bajo alterno en el 3 y rasgueo en el 4."
+},
+{
+"q": "¿Qué es el bajo alterno?",
+"a": "Otra nota grave del acorde (normalmente la quinta) en la cuerda de al lado de la raíz."
+},
+{
+"q": "¿Cuál es el bajo de C?",
+"a": "5.ª cuerda, traste 3 (Do)."
+},
+{
+"q": "¿Qué es el palm mute?",
+"a": "Apoyar el canto de la mano derecha sobre las cuerdas junto al puente para que suenen apagadas."
+},
+{
+"q": "Si una canción se cuenta 1-2-3, ¿qué estilo usas?",
+"a": "Vals (3/4)."
+}
+]
+},
+{
+"n": 5,
+"titulo": "Cejilla y cejuela",
+"tema": [
+{
+"h": "Qué es la cejilla",
+"p": [
+"La cejilla es pisar varias cuerdas a la vez con el dedo 1 estirado, como si fuera una cejuela de la guitarra que puedes mover. Encima de ella, los otros tres dedos forman un acorde abierto conocido. Ya la trabajaste en el Curso 1 (lección 5.3): aquí la usas para acompañar.",
+"La gran ventaja es que una forma con cejilla es móvil: la misma forma en otro traste da otro acorde. Con dos formas (la de Mi y la de La) puedes tocar cualquier acorde mayor o menor en cualquier sitio del mástil."
+]
+},
+{
+"h": "Las dos formas móviles",
+"p": [
+"Forma de Mi: es el acorde E con la cejilla detrás. La raíz está en la 6.ª cuerda, bajo la cejilla. En el traste 1 es F, en el 2 F♯, en el 3 G, en el 5 A… Quitando el dedo 2 sale la menor (Fm, F♯m, Gm…).",
+"Forma de La: es el acorde A con la cejilla detrás. La raíz está en la 5.ª cuerda. En el traste 1 es B♭, en el 2 B, en el 3 C… La menor es la forma de Am (Bm en el traste 2, Cm en el 3…). Para saber qué acorde sale, solo necesitas saber las notas de la 6.ª y la 5.ª cuerda, que ya practicaste en el Curso 9."
+]
+},
+{
+"h": "La cejuela (capo)",
+"p": [
+"La cejuela es una pinza que se pone sobre el mástil y hace de cejilla mecánica: sube el tono de toda la guitarra tantos semitonos como trastes. Con la cejuela en el traste 2, la forma de C suena como D, la de G como A y la de Am como Bm.",
+"Sirve para dos cosas: tocar una canción en un tono difícil (con muchos acordes de cejilla) usando formas fáciles, y ajustar el tono a tu voz sin cambiar las posturas que ya sabes. Es la herramienta más útil del acompañante y no es «hacer trampa»: la usan profesionales de todos los estilos."
+]
+},
+{
+"h": "Cómo se calcula",
+"p": [
+"Forma + trastes de cejuela = lo que suena. Cada traste sube medio tono: C con cejuela en el 1 suena C♯, en el 2 D, en el 3 E♭, en el 4 E, en el 5 F. Y al revés: si la canción está en A y quieres tocarla con la forma de G, de G a A hay 2 semitonos: cejuela en el 2.",
+"La serie de 12 notas que memorizaste en el Curso 9 es todo lo que hace falta: C C♯ D E♭ E F F♯ G A♭ A B♭ B."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel cambiarás entre acordes abiertos y de cejilla (C ↔ F, G ↔ Bm), sabrás qué acorde sale de cada forma en cada traste y calcularás de cabeza dónde poner la cejuela para tocar en el tono que necesites."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué ventaja tiene una forma con cejilla?",
+"a": "Es móvil: la misma forma en otro traste da otro acorde."
+},
+{
+"q": "Forma de Mi con cejilla en el traste 1: ¿qué acorde es?",
+"a": "F (Fa mayor)."
+},
+{
+"q": "Forma de La con cejilla en el traste 2, ¿y su menor?",
+"a": "B (Si mayor) y Bm (Si menor)."
+},
+{
+"q": "¿Cuánto sube la cejuela en el traste 3?",
+"a": "3 semitonos (tono y medio)."
+},
+{
+"q": "Forma de C con cejuela en el 2: ¿qué suena?",
+"a": "D."
+},
+{
+"q": "La canción está en A y quieres la forma de G: ¿dónde va la cejuela?",
+"a": "En el traste 2."
+}
+]
+},
+{
+"n": 6,
+"titulo": "Elegir el tono para cantar",
+"tema": [
+{
+"h": "Por qué cambiar el tono",
+"p": [
+"Cada voz tiene una zona cómoda. Si una canción te obliga a gritar en el estribillo o a susurrar en la estrofa, no es que cantes mal: el tono no es el tuyo. Cambiar el tono (subir o bajar toda la canción el mismo número de semitonos) la pone en tu zona sin cambiar nada más.",
+"Hay dos formas de hacerlo: con la cejuela (subes el tono sin cambiar las formas) o transportando los acordes (cambias las formas por otras). La primera es inmediata; la segunda permite bajar el tono y evita acordes incómodos."
+]
+},
+{
+"h": "Encontrar tu tono con la cejuela",
+"p": [
+"Coge una canción que conozcas y cántala con la cejuela en el traste 0, 1, 2… hasta el 5. Fíjate en la nota más alta (casi siempre en el estribillo) y en la más baja (casi siempre al principio de la estrofa). El traste bueno es aquel en el que las dos salen sin forzar. Apúntalo en la canción (la app tiene un campo para la cejuela) y ya no tendrás que volver a buscarlo.",
+"Si te pasa que incluso sin cejuela la canción es demasiado aguda, la cejuela no sirve (solo sube): hay que transportar hacia abajo."
+]
+},
+{
+"h": "Transportar con la tabla",
+"p": [
+"Transportar es cambiar cada acorde por el que está en la misma posición (el mismo grado) en otra tonalidad. Con la tabla de transporte del Curso 9 es mecánico: buscas la fila de la tonalidad original, la de la nueva, y cambias cada acorde por el de su columna.",
+"Las tonalidades cómodas para la guitarra con acordes abiertos son C, G, D, A, E y sus relativas menores (Am, Em, Bm, F♯m, C♯m). Si una canción está en otra (por ejemplo E♭), lo normal es transportarla a una de estas o usar la cejuela."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel sabrás en qué tono cantas cómodo cada canción, lo tendrás apuntado y podrás pasar una canción de un tono a otro con la tabla."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué cambia al transportar una canción?",
+"a": "Todos los acordes suben o bajan el mismo número de semitonos; la canción es la misma, más aguda o más grave."
+},
+{
+"q": "¿Puede la cejuela bajar el tono?",
+"a": "No: solo sube. Para bajar hay que transportar."
+},
+{
+"q": "¿Cómo se encuentra el traste cómodo?",
+"a": "Cantando con la cejuela del 0 al 5 y viendo dónde salen sin forzar la nota más alta y la más baja."
+},
+{
+"q": "Tonalidades cómodas con acordes abiertos",
+"a": "C, G, D, A, E (y Am, Em, Bm…)."
+}
+]
+},
+{
+"n": 7,
+"titulo": "Tocar con otros",
+"tema": [
+{
+"h": "El pulso es de todos",
+"p": [
+"Tocando solo, si te equivocas puedes parar. Tocando con otros, no: el grupo sigue y tú tienes que seguir con él. La regla de oro es que el pulso no se para nunca. Si te pierdes, deja de tocar acordes pero sigue marcando el pulso con la mano derecha (o con el pie), escucha y vuelve a entrar en el siguiente «1» o en el principio de la siguiente frase.",
+"Es más importante tocar a tiempo un acorde sencillo que tocar tarde el acorde correcto. Si un cambio no te da tiempo, toca solo el primer golpe del compás o quita el acorde difícil (un F puede ser F fácil, un B7 puede ser solo el bajo)."
+]
+},
+{
+"h": "Entradas",
+"p": [
+"Alguien cuenta en voz alta «un, dos, tres, cua(tro)» al tempo de la canción y todos entran en el siguiente 1. Si la canción es de 3, se cuenta «un, dos, tres». A veces se cuentan dos compases: el primero despacio («uuun, dooos») y el segundo con el ritmo. Si la canción empieza con una anacrusa (la voz entra antes del 1), la guitarra entra igualmente en el 1.",
+"Cuando cuentas tú, cuenta al tempo real de la canción, no más deprisa: los nervios aceleran. Una buena costumbre es cantar mentalmente la primera frase antes de contar."
+]
+},
+{
+"h": "Finales",
+"p": [
+"Hay tres finales típicos: el golpe final (todos tocan un rasgueo en el 1 del último compás y paran), el calderón (el último acorde se deja sonar hasta que quien dirige hace un gesto) y el ritardando (el último par de compases se van frenando). Antes de tocar con un grupo, pregunta qué final se hace. Si no hay nadie dirigiendo, el golpe final es el más seguro."
+]
+},
+{
+"h": "Escuchar mientras tocas",
+"p": [
+"Tocar con otros es, sobre todo, escuchar. Pon el volumen de tu guitarra por debajo de la voz, fíjate en el bajo de la grabación o del grupo y en la batería si la hay, y ajusta tu rasgueo a ellos, no al revés. Practicar con grabaciones es el mejor entrenamiento, porque la grabación no te espera."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel entrarás y terminarás a la vez que una grabación, seguirás una canción completa aunque te pierdas y tendrás un repertorio de 5 canciones preparadas para tocar con la asociación."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué haces si te pierdes tocando con otros?",
+"a": "Sigues marcando el pulso, escuchas y vuelves a entrar en el siguiente 1 o en la siguiente frase."
+},
+{
+"q": "¿Cómo se cuenta la entrada de una canción de 4?",
+"a": "«Un, dos, tres, cuatro» al tempo de la canción, y se entra en el siguiente 1."
+},
+{
+"q": "¿Qué es un calderón al final?",
+"a": "Dejar sonar el último acorde hasta que quien dirige da la señal."
+},
+{
+"q": "¿Qué es más importante, el acorde exacto o el tiempo?",
+"a": "El tiempo: mejor un acorde sencillo a tiempo que el correcto tarde."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c04-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Cómo se lee un diagrama de acorde",
+"tipo": "test",
+"min": 8,
+"explicacion": [
+"Un diagrama de acorde es un dibujo del trozo del mástil que vas a usar, visto de frente con la guitarra de pie. Las líneas verticales son las cuerdas: la 6.ª (Mi grave, la más gruesa) a la izquierda y la 1.ª (Mi agudo) a la derecha. Las líneas horizontales son los trastes; la raya gruesa de arriba es la cejuela de la guitarra.",
+"Los círculos llenos son los sitios donde pisas, y el número de dentro es el dedo: 1 índice, 2 medio, 3 anular, 4 meñique. El pulgar nunca lleva número porque va detrás del mástil.",
+"Encima de la cejuela, un círculo vacío (○) indica que la cuerda suena al aire y una × que no se toca. Si al rasguear tocas una cuerda con ×, el acorde suena raro aunque los dedos estén bien.",
+"Cuando el acorde está más arriba del mástil, un número al lado del dibujo dice en qué traste empieza, y una barra que cruza varias cuerdas es una cejilla (el dedo 1 pisa todas esas cuerdas)."
+],
+"ejercicio": "Leer diagramas: qué acorde es, qué cuerdas no se tocan y qué dedo pisa cada cuerda. La app te pregunta 5.",
+"criterio": "5 de 5 sin error.",
+"p": {
+"gen": "diagrama"
+},
+"c": {
+"modo": "quiz",
+"n": 5,
+"pct": 100
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Este es el diagrama de **Em** (Mi menor), el acorde más fácil de la guitarra. Pulsa sobre él para oírlo."
+},
+{
+"t": "acordes",
+"lista": [
+"Em"
+],
+"x": "Dos dedos: el 2 en la 5.ª cuerda, traste 2, y el 3 en la 4.ª cuerda, traste 2. Las otras cuatro cuerdas suenan al aire (○)."
+},
+{
+"t": "tabla",
+"cab": [
+"Lo que ves",
+"Qué quiere decir"
+],
+"filas": [
+[
+"Líneas verticales",
+"Cuerdas: 6.ª a la izquierda, 1.ª a la derecha"
+],
+[
+"Líneas horizontales",
+"Trastes (la gruesa de arriba es la cejuela)"
+],
+[
+"● con un número",
+"Pisa ahí con ese dedo (1 índice … 4 meñique)"
+],
+[
+"○ encima",
+"Cuerda al aire: suena sin pisar"
+],
+[
+"× encima",
+"Esa cuerda no se toca"
+],
+[
+"Barra horizontal",
+"Cejilla: el dedo 1 pisa varias cuerdas"
+]
+]
+},
+{
+"t": "paso",
+"x": "Compara"
+},
+{
+"t": "p",
+"x": "Fíjate en qué cambia de un diagrama a otro: **D** solo usa las 4 cuerdas agudas (×× en la 6.ª y la 5.ª); **C** no toca la 6.ª; **G** usa las 6."
+},
+{
+"t": "acordes",
+"lista": [
+"D",
+"C",
+"G"
+],
+"x": "Pulsa cada uno para oírlo. Debajo tienes las notas que suenan."
+},
+{
+"t": "nota",
+"x": "Cuenta siempre las × antes de rasguear: te dicen desde qué cuerda empezar. En D empieza en la 4.ª, en C en la 5.ª, en G en la 6.ª."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "En el diagrama de **D**, ¿qué cuerdas no se tocan?",
+"ops": [
+"La 6.ª y la 5.ª",
+"Solo la 6.ª",
+"La 1.ª",
+"Ninguna"
+],
+"ok": 0,
+"por": "D lleva × en la 6.ª y la 5.ª: se rasguea desde la 4.ª."
+},
+{
+"x": "El número **3** dentro de un círculo quiere decir…",
+"ops": [
+"Dedo anular",
+"Traste 3",
+"Cuerda 3",
+"Dedo índice"
+],
+"ok": 0,
+"por": "Los números de los círculos son dedos: 3 = anular."
+},
+{
+"x": "Un **○** encima de una cuerda quiere decir…",
+"ops": [
+"Que suena al aire",
+"Que no se toca",
+"Que se pisa con el pulgar",
+"Que se apaga con la palma"
+],
+"ok": 0,
+"por": "○ = al aire; × = no se toca."
+}
+]
+}
+],
+"mas": {
+"fondo": [
+"Este tipo de diagrama se usa desde principios del siglo XX en los cancioneros para ukelele y guitarra. Es el mismo en todos los idiomas, así que podrás leer cualquier cancionero aunque no entiendas la letra.",
+"Algunos libros dibujan los diagramas tumbados (con las cuerdas en horizontal, como una tablatura). Si te encuentras uno, fíjate en qué lado está la 6.ª cuerda: suele llevar una E o un 6."
+],
+"ejemplos": [
+"Em: ○ en la 6.ª, 3.ª, 2.ª y 1.ª; dedos 2 y 3 en el traste 2 de la 5.ª y la 4.ª.",
+"D: ×× en la 6.ª y 5.ª; ○ en la 4.ª; dedos 1, 3 y 2 en la 3.ª, 2.ª y 1.ª."
+],
+"errores": [
+"Leer el diagrama al revés (la 1.ª cuerda a la izquierda). La 6.ª, la gruesa, siempre a la izquierda.",
+"Confundir el número del dedo con el número del traste. El traste se cuenta por la fila; el número es el dedo."
+],
+"consejos": [
+"Cuando aprendas un acorde nuevo, dilo en voz alta: «dedo 2, 5.ª cuerda, traste 2». Se fija mucho mejor."
+]
+}
+},
+{
+"id": "c04-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "Nombres de los acordes (cifrado)",
+"tipo": "test",
+"min": 8,
+"explicacion": [
+"El cifrado es la forma corta de escribir un acorde. La letra es la nota que le da nombre: A La, B Si, C Do, D Re, E Mi, F Fa, G Sol. Truco: A es La (la nota de afinar) y a partir de ahí se sigue el abecedario.",
+"Si la letra va sola, el acorde es mayor: G es Sol mayor. Si lleva una m, es menor: Gm es Sol menor. Un 7 añade la séptima (G7, Sol séptima), un acorde con tensión que pide resolver. «maj7» (Cmaj7) es la séptima mayor, más suave y soñadora.",
+"Las alteraciones van pegadas a la letra: F♯m (o F#m) es Fa sostenido menor; B♭ (o Bb) es Si bemol mayor. Ojo: la b minúscula detrás de una letra es bemol, no menor.",
+"En cancioneros en español verás Lam, Do, Sol7, Fa#m… Es exactamente lo mismo. La app entiende los dos y te los enseña como elijas en Ajustes → Cifrado."
+],
+"ejercicio": "Traducir cifrados en las dos direcciones y decir qué tipo de acorde es cada uno.",
+"criterio": "10 de 10.",
+"p": {
+"gen": "cifrado"
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 100
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Las 7 letras"
+},
+{
+"t": "tabla",
+"cab": [
+"A",
+"B",
+"C",
+"D",
+"E",
+"F",
+"G"
+],
+"filas": [
+[
+"La",
+"Si",
+"Do",
+"Re",
+"Mi",
+"Fa",
+"Sol"
+]
+],
+"x": "Arriba, el cifrado americano; abajo, el nombre en español."
+},
+{
+"t": "nota",
+"x": "Truco: **A es La**. Desde ahí, abecedario: A La, B Si, C Do, D Re, E Mi, F Fa, G Sol."
+},
+{
+"t": "paso",
+"x": "Mayor, menor y séptima"
+},
+{
+"t": "p",
+"x": "Escucha la diferencia entre mayor, menor y séptima con la misma raíz:"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "A (La mayor)",
+"tipo": "acordeG",
+"a": "A"
+},
+{
+"t": "Am (La menor)",
+"tipo": "acordeG",
+"a": "Am"
+},
+{
+"t": "A7 (La séptima)",
+"tipo": "acordeG",
+"a": "A7"
+}
+],
+"x": "Mayor suena luminoso; menor, más oscuro; la séptima, con ganas de ir a otro acorde."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "E (Mi mayor)",
+"tipo": "acordeG",
+"a": "E"
+},
+{
+"t": "Em (Mi menor)",
+"tipo": "acordeG",
+"a": "Em"
+},
+{
+"t": "E7 (Mi séptima)",
+"tipo": "acordeG",
+"a": "E7"
+}
+]
+},
+{
+"t": "tabla",
+"cab": [
+"Se escribe",
+"Se lee",
+"Tipo"
+],
+"filas": [
+[
+"C",
+"Do",
+"mayor"
+],
+[
+"Cm",
+"Do menor",
+"menor"
+],
+[
+"C7",
+"Do séptima",
+"séptima (dominante)"
+],
+[
+"Cmaj7",
+"Do séptima mayor",
+"séptima mayor"
+],
+[
+"C♯m o C#m",
+"Do sostenido menor",
+"menor, raíz ♯"
+],
+[
+"B♭ o Bb",
+"Si bemol",
+"mayor, raíz ♭"
+]
+]
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿Qué es **Dm**?",
+"ops": [
+"Re menor",
+"Re mayor",
+"Do menor",
+"Re séptima"
+],
+"ok": 0,
+"por": "D = Re; m = menor."
+},
+{
+"x": "¿Cómo se escribe **Sol séptima**?",
+"ops": [
+"G7",
+"Gm",
+"S7",
+"Gmaj7"
+],
+"ok": 0,
+"por": "Sol = G, séptima = 7."
+},
+{
+"x": "**Bb** es…",
+"ops": [
+"Si bemol mayor",
+"Si menor",
+"Si mayor",
+"Si bemol menor"
+],
+"ok": 0,
+"por": "La b pegada a la letra es bemol. El menor lleva m: Bbm.",
+"pista": "La b minúscula no es «menor»."
+}
+]
+}
+],
+"mas": {
+"fondo": [
+"El cifrado con letras es el estándar internacional del jazz y la música popular. En partituras clásicas españolas, en cambio, se usan los nombres Do, Re, Mi… Por eso conviene leer los dos sin pensar.",
+"En alemán y en algunos países del norte, B es Si bemol y H es Si. Si un cancionero dice «H7», es B7."
+],
+"ejemplos": [
+"G – D – Em – C = Sol – Re – Mi menor – Do.",
+"Am – F – C – G = La menor – Fa – Do – Sol."
+],
+"errores": [
+"Leer «Bb» como «B menor». Es Si bemol mayor.",
+"Pensar que «m» y «maj» son lo mismo. «m» es menor; «maj7» es séptima mayor (el acorde es mayor)."
+],
+"consejos": [
+"Coge un cancionero de los que usas y lee los acordes de una canción en voz alta en español. En dos días te sale solo."
+]
+}
+},
+{
+"id": "c04-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "La caja de compás",
+"tipo": "test",
+"min": 12,
+"explicacion": [
+"Una caja de compás es un recuadro por cada compás de la canción, con el acorde dentro y los pulsos numerados debajo (1 2 3 4). Es la forma más clara de saber cuánto dura cada acorde: cada caja de 4/4 son 4 pulsos.",
+"Si una caja tiene dos acordes, se reparten el compás: el primero en los pulsos 1 y 2 y el segundo en el 3 y el 4. Si una caja no tiene acorde (o lleva %), sigue el mismo de antes.",
+"En la app las cajas llevan además la letra repartida en pulsos: así ves en qué sílaba exacta cambia el acorde. Es lo que le falta a los cancioneros de internet, que ponen el acorde encima de la letra pero no dicen cuánto dura.",
+"Las canciones se escriben con un formato sencillo: «|» separa los compases, «/» separa los pulsos y los acordes van entre corchetes donde cambian. En «Canciones» (pestaña Piezas) tienes tres canciones inventadas de ejemplo y puedes crear las tuyas."
+],
+"ejercicio": "Leer cajas de compás: cuánto dura cada acorde, en qué pulso cambia y cuántos golpes das. Después, crea tu primera canción en la pestaña Piezas → Canciones.",
+"criterio": "6 de 6 preguntas sobre cajas.",
+"p": {
+"gen": "caja"
+},
+"c": {
+"modo": "quiz",
+"n": 6,
+"pct": 100
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "Cuatro cajas, cuatro compases. Pulsa «Oír» y sigue el cursor: el recuadro iluminado es el compás y el número iluminado, el pulso."
+},
+{
+"t": "cajas",
+"lista": [
+"Am",
+"Am",
+"Dm",
+"E"
+],
+"x": "Am dura 2 compases (8 pulsos); Dm y E, uno cada uno."
+},
+{
+"t": "p",
+"x": "Dos acordes en una caja se reparten el compás:"
+},
+{
+"t": "cajas",
+"lista": [
+[
+"C"
+],
+[
+"G",
+"Am"
+],
+[
+"F"
+],
+[
+"G"
+]
+],
+"x": "En el compás 2, G suena en el 1 y el 2; Am en el 3 y el 4."
+},
+{
+"t": "paso",
+"x": "Con letra"
+},
+{
+"t": "p",
+"x": "Esta es una canción inventada en cajas. La letra va repartida en los 4 pulsos de cada compás y el acorde cambia justo en la sílaba en la que está escrito."
+},
+{
+"t": "cajas",
+"texto": "[C]Tar- / de de / do- / min- | [Am]go en / la / pla- / za |\n[F]suena u- / na gui- / ta- / rra | [G]le- / jos / de mi / bar- |",
+"x": "Así se escribe en la app: [C]Tar- / de de / do- / min- | … Cada «/» es un pulso y cada «|» un compás."
+},
+{
+"t": "nota",
+"x": "En «Canciones» (pestaña Piezas) tienes esta y otras dos de ejemplo. Puedes crear las tuyas pegando el texto de un cancionero: la app pone los acordes entre corchetes y tú solo añades las «|» escuchando la canción."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "Cajas: | C | C | G | Am |. ¿Cuántos pulsos dura C?",
+"ops": [
+"8",
+"4",
+"2",
+"16"
+],
+"ok": 0,
+"por": "Dos cajas de 4 pulsos = 8."
+},
+{
+"x": "Una caja de 4/4 con «F G». ¿Cuándo entra G?",
+"ops": [
+"En el pulso 3",
+"En el pulso 2",
+"En el pulso 4",
+"En el compás siguiente"
+],
+"ok": 0,
+"por": "Dos acordes en una caja: 2 pulsos cada uno."
+}
+]
+}
+],
+"mas": {
+"fondo": [
+"Las cajas de compás (en inglés «chord charts» o «slash notation») son el formato con el que trabajan los músicos de sesión y las bandas de baile: no necesitan la melodía, solo saber qué acorde suena en cada compás.",
+"En los cancioneros de jazz (Real Book) verás barras «/» dentro del compás: cada barra es un pulso. Es la misma idea que la «/» de la app."
+],
+"ejemplos": [
+"| G | G | C | D | : Sol dos compases, Do uno, Re uno.",
+"| Am / / / | Dm / G / | : Am entero; Dm y G medio compás cada uno."
+],
+"errores": [
+"Cambiar de acorde donde está escrito en el cancionero, sin contar: el acorde de internet suele estar encima de la sílaba aproximada, no del pulso exacto.",
+"Olvidar que un compás vacío sigue con el acorde anterior."
+],
+"consejos": [
+"Para pasar una canción a cajas, escucha la grabación contando 1-2-3-4 y escribe una «|» cada vez que dices «1». Después, pon cada acorde en la caja donde suena."
+]
+}
+},
+{
+"id": "c04-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "Mi menor (Em)",
+"tipo": "pulso",
+"min": 8,
+"explicacion": [
+"Em es el acorde más fácil: dos dedos en el traste 2. Dedo 2 en la 5.ª cuerda y dedo 3 en la 4.ª, uno junto al otro. Las seis cuerdas suenan.",
+"Coloca los dedos con la punta, arqueados, justo detrás del traste 2. El pulgar detrás del mástil, más o menos frente al dedo 2. No aprietes más de lo necesario.",
+"El método para que suene limpio es tocar cuerda a cuerda, de la 6.ª a la 1.ª, despacio. Si una cuerda no suena o zumba, para y corrige: o el dedo pisa poco, o está lejos del traste, o toca la cuerda de al lado (casi siempre es el dedo 3 rozando la 3.ª cuerda).",
+"En el ejercicio la app marca el pulso y te enseña la tablatura con un cursor: una cuerda por pulso y, al final, el acorde entero de un golpe."
+],
+"ejercicio": "Con Em puesto: una cuerda por pulso de la 6.ª a la 1.ª y luego el acorde entero, a 60 bpm, 2 compases.",
+"criterio": "Las 6 cuerdas limpias, 5 veces seguidas.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"acordes": [
+"Em"
+],
+"tab": {
+"notas": [
+"6-0",
+"5-2@2",
+"4-2@3",
+"3-0",
+"2-0",
+"1-0",
+"6-0+5-2+4-2+3-0+2-0+1-0",
+"-"
+],
+"npb": 1
+}
+},
+"c": {
+"modo": "limpias",
+"n": 5
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Em"
+],
+"x": "Em: dedos 2 y 3 en el traste 2 de la 5.ª y la 4.ª cuerda. Las seis cuerdas suenan."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+0
+],
+[
+5,
+2
+],
+[
+4,
+2
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+],
+[
+[
+6,
+0
+],
+[
+5,
+2
+],
+[
+4,
+2
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+]
+]
+],
+"x": "Cuerda a cuerda y, al final, todas juntas: así debe sonar.",
+"paso": 0.55
+},
+{
+"t": "paso",
+"x": "Corrige"
+},
+{
+"t": "lista",
+"items": [
+"**La 5.ª o la 4.ª zumban**: el dedo pisa poco o está lejos del traste. Acércalo al traste 2.",
+"**La 3.ª no suena**: el dedo 3 la está rozando. Arquéalo más, que caiga con la punta.",
+"**Te duele**: aprietas de más. Afloja hasta que zumbe y aprieta solo lo justo."
+]
+},
+{
+"t": "nota",
+"x": "Haz el ejercicio mirando los dedos las primeras veces. Cuando salga limpio tres veces, prueba a poner el acorde sin mirar: levanta la mano, ponla, comprueba."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Ahora con la app: una cuerda por pulso, a 60 bpm. Después de cada intento dirás si ha salido limpio (todas las cuerdas sonando) o con fallo."
+}
+],
+"mas": {
+"fondo": [
+"Em es tan cómodo porque usa cuatro cuerdas al aire. Es el acorde de partida de cientos de canciones en Mi menor y la «casa» de muchas canciones de rock."
+],
+"ejemplos": [
+"Em – C – G – D es una de las progresiones más usadas del pop.",
+"Em – Am – Em – B7 es la base de muchas canciones populares en Mi menor."
+],
+"errores": [
+"Poner los dedos en el centro de la casilla: suena peor y cansa más.",
+"Dejar la muñeca doblada hacia abajo: tensa la mano."
+],
+"consejos": [
+"Puedes poner Em con los dedos 1 y 2 en vez de 2 y 3. Usa 2 y 3: dejan libre el dedo 1 para pasar a E (Mi mayor) añadiendo un solo dedo."
+]
+}
+},
+{
+"id": "c04-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "La menor (Am) y el cambio Em ↔ Am",
+"tipo": "cronometro",
+"min": 8,
+"explicacion": [
+"Am tiene la misma forma que E (Mi mayor) bajada una cuerda: dedo 1 en la 2.ª cuerda traste 1, dedo 2 en la 4.ª traste 2 y dedo 3 en la 3.ª traste 2. La 6.ª cuerda no se toca (×): el rasgueo empieza en la 5.ª, al aire.",
+"Comprueba Am cuerda a cuerda igual que Em. El punto delicado es el dedo 1: tiene que caer con la punta para no apagar la 1.ª cuerda.",
+"Entre Em y Am, los dedos 2 y 3 se mueven juntos: bajan una cuerda cada uno (de la 5.ª y 4.ª a la 4.ª y 3.ª) y el dedo 1 se añade. Mueve los tres a la vez, como un bloque.",
+"El minuto de cambios: un minuto cambiando entre Em y Am, tocando una vez cada acorde. Cuenta los cambios completos (Em→Am = 1, Am→Em = 2…)."
+],
+"ejercicio": "Primero Am cuerda a cuerda hasta que suene limpio. Después, minutos de cambios Em ↔ Am; apunta cuántos cambios salen.",
+"criterio": "30 cambios por minuto Em ↔ Am.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "Em ↔ Am",
+"acordes": [
+"Em",
+"Am"
+],
+"obj": 30
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Am"
+],
+"x": "Am: dedo 1 en la 2.ª (traste 1), dedos 2 y 3 en la 4.ª y la 3.ª (traste 2). La 6.ª no se toca."
+},
+{
+"t": "tab",
+"notas": [
+[
+5,
+0
+],
+[
+4,
+2
+],
+[
+3,
+2
+],
+[
+2,
+1
+],
+[
+1,
+0
+],
+[
+[
+5,
+0
+],
+[
+4,
+2
+],
+[
+3,
+2
+],
+[
+2,
+1
+],
+[
+1,
+0
+]
+]
+],
+"x": "Cuerda a cuerda desde la 5.ª: compruébalo así.",
+"paso": 0.55
+},
+{
+"t": "paso",
+"x": "El cambio"
+},
+{
+"t": "acordes",
+"lista": [
+"Em",
+"Am"
+],
+"x": "Compara: los dedos 2 y 3 bajan una cuerda y el 1 se añade."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Em – Am, un golpe por compás",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Am",
+"Em",
+"Am"
+],
+"patron": "uno",
+"bpm": 70,
+"vueltas": 1
+}
+]
+},
+{
+"t": "nota",
+"x": "Prueba en el aire: forma Am con la mano levantada un centímetro y apóyala entera de una vez. Los tres dedos deben llegar a la vez."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto, contando cambios. No rasguees bonito: pon, toca una vez, cambia. La meta es 30."
+}
+],
+"mas": {
+"fondo": [
+"Am y Em son relativas menores de C y G: aparecen juntas en muchísimas canciones. Por eso es la primera pareja que se practica."
+],
+"ejemplos": [
+"Am – Em – Am – Em: la base de muchas canciones melancólicas.",
+"Am – G – F – E: la «cadencia andaluza», que verás en el Curso 6."
+],
+"errores": [
+"Rasguear la 6.ª cuerda en Am: suena a otro acorde (Am con Mi en el bajo).",
+"Mover los dedos uno a uno: tarda el triple."
+],
+"consejos": [
+"Haz el minuto dos veces al día durante una semana: es normal empezar en 12-15 y llegar a 30."
+]
+}
+},
+{
+"id": "c04-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "Do mayor (C) y el dedo guía",
+"tipo": "cronometro",
+"min": 8,
+"explicacion": [
+"C: dedo 3 en la 5.ª cuerda traste 3, dedo 2 en la 4.ª traste 2, dedo 1 en la 2.ª traste 1. La 3.ª y la 1.ª suenan al aire; la 6.ª no se toca.",
+"Es el primer acorde en el que los dedos se separan (del traste 1 al 3). Arquéalos bien: el dedo 3 tiende a apagar la 4.ª cuerda y el 2 a apagar la 3.ª.",
+"Am y C comparten dos dedos: el 1 en la 2.ª cuerda (traste 1) y el 2 en la 4.ª (traste 2). Al cambiar, esos dos no se levantan: es el «dedo guía». Solo se mueve el dedo 3, de la 3.ª cuerda traste 2 a la 5.ª traste 3.",
+"Practica el cambio dejando los dedos 1 y 2 pegados a las cuerdas. Si notas que los levantas, hazlo muy despacio hasta que la mano lo aprenda."
+],
+"ejercicio": "C cuerda a cuerda hasta que suene limpio. Después, minutos de cambios Am ↔ C sin levantar los dedos 1 y 2.",
+"criterio": "30 cambios por minuto Am ↔ C.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "Am ↔ C",
+"acordes": [
+"Am",
+"C"
+],
+"obj": 30
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"C"
+],
+"x": "C: dedos 3, 2 y 1 en los trastes 3, 2 y 1 de la 5.ª, 4.ª y 2.ª cuerda."
+},
+{
+"t": "tab",
+"notas": [
+[
+5,
+3
+],
+[
+4,
+2
+],
+[
+3,
+0
+],
+[
+2,
+1
+],
+[
+1,
+0
+],
+[
+[
+5,
+3
+],
+[
+4,
+2
+],
+[
+3,
+0
+],
+[
+2,
+1
+],
+[
+1,
+0
+]
+]
+],
+"x": "Cuerda a cuerda desde la 5.ª.",
+"paso": 0.55
+},
+{
+"t": "paso",
+"x": "El dedo guía"
+},
+{
+"t": "acordes",
+"lista": [
+"Am",
+"C"
+],
+"x": "Fíjate: el dedo 1 (2.ª cuerda) y el dedo 2 (4.ª cuerda) están en el mismo sitio en los dos. Solo viaja el 3."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Am – C, un golpe por compás",
+"tipo": "rasgueo",
+"acordes": [
+"Am",
+"C",
+"Am",
+"C"
+],
+"patron": "uno",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "C – Am en negras",
+"tipo": "rasgueo",
+"acordes": [
+"C",
+"Am"
+],
+"patron": "negras",
+"bpm": 70,
+"vueltas": 1
+}
+]
+},
+{
+"t": "nota",
+"x": "Al cambiar, deja que los dedos 1 y 2 rocen la cuerda sin soltarla del todo. Es el atajo más importante del nivel."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto de cambios Am ↔ C. Meta: 30."
+}
+],
+"mas": {
+"fondo": [
+"C es la tonalidad de referencia de la teoría (no tiene sostenidos ni bemoles). En guitarra se usa muchísimo con Am, F y G."
+],
+"ejemplos": [
+"C – Am – F – G: la progresión de los años 50 («doo-wop»).",
+"C – G – Am – F: la progresión pop más famosa del siglo XXI."
+],
+"errores": [
+"Apagar la 1.ª cuerda con la palma de la mano izquierda: deja un hueco entre la palma y el mástil.",
+"Tocar la 6.ª cuerda: suena un Mi grave que no pertenece al acorde de la misma forma."
+],
+"consejos": [
+"Si la 3.ª cuerda no suena en C, mueve el codo izquierdo un poco hacia el cuerpo: los dedos caen más verticales."
+]
+}
+},
+{
+"id": "c04-2.4",
+"nivel": 2,
+"num": "2.4",
+"titulo": "Sol mayor (G)",
+"tipo": "cronometro",
+"min": 8,
+"explicacion": [
+"G usa las seis cuerdas: dedo 2 en la 6.ª traste 3, dedo 1 en la 5.ª traste 2 y dedo 3 en la 1.ª traste 3. Las cuerdas 4.ª, 3.ª y 2.ª suenan al aire.",
+"Hay otras digitaciones de G (con el dedo 4 en la 1.ª, o con 3 y 4 en la 2.ª y la 1.ª); la de la app es la más fácil para empezar. Más adelante, la de 3 y 4 facilita el cambio a C y a Cadd9.",
+"El cambio C ↔ G no tiene dedo guía: los tres dedos cambian. Muévelos como un bloque. Una ayuda: el dedo 3 de C (5.ª, traste 3) y el dedo 2 de G (6.ª, traste 3) están en el mismo traste, uno junto al otro: deslízalo pensando en esa línea.",
+"C y G son el corazón de cientos de canciones. Merece la pena que este cambio sea muy fluido."
+],
+"ejercicio": "G cuerda a cuerda hasta que suene limpio. Minutos de cambios C ↔ G.",
+"criterio": "25 cambios por minuto C ↔ G.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "C ↔ G",
+"acordes": [
+"C",
+"G"
+],
+"obj": 25
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"G"
+],
+"x": "G: dedo 2 en la 6.ª (traste 3), dedo 1 en la 5.ª (traste 2), dedo 3 en la 1.ª (traste 3)."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+3
+],
+[
+5,
+2
+],
+[
+4,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+3
+],
+[
+[
+6,
+3
+],
+[
+5,
+2
+],
+[
+4,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+3
+]
+]
+],
+"x": "",
+"paso": 0.55
+},
+{
+"t": "paso",
+"x": "El cambio"
+},
+{
+"t": "acordes",
+"lista": [
+"C",
+"G"
+],
+"x": "No comparten dedos: los tres se mueven a la vez."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "C – G, negras",
+"tipo": "rasgueo",
+"acordes": [
+"C",
+"G",
+"C",
+"G"
+],
+"patron": "negras",
+"bpm": 70,
+"vueltas": 1
+}
+]
+},
+{
+"t": "nota",
+"x": "El dedo 1 de G (5.ª traste 2) cae casi donde estaba el 2 de C (4.ª traste 2), una cuerda más arriba: úsalo como referencia."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto C ↔ G. Meta: 25."
+}
+],
+"mas": {
+"fondo": [
+"Sol mayor es probablemente la tonalidad más tocada en guitarra acústica: G, C, D y Em están todos en primera posición."
+],
+"ejemplos": [
+"G – C – D: el blues de tres acordes en Sol, y miles de canciones folk.",
+"G – D – Em – C: la versión en Sol de la progresión pop."
+],
+"errores": [
+"Que el dedo 2 de la 6.ª cuerda apague la 5.ª: arquéalo.",
+"Que la palma apague la 1.ª cuerda."
+],
+"consejos": [
+"Si te cuesta mucho, practica primero solo el movimiento de los dedos sin rasguear, 10 veces lentas, antes de cada minuto."
+]
+}
+},
+{
+"id": "c04-2.5",
+"nivel": 2,
+"num": "2.5",
+"titulo": "Re mayor (D) y Re menor (Dm)",
+"tipo": "cronometro",
+"min": 10,
+"explicacion": [
+"D usa solo las 4 cuerdas agudas (×× en la 6.ª y la 5.ª): dedo 1 en la 3.ª traste 2, dedo 3 en la 2.ª traste 3, dedo 2 en la 1.ª traste 2. Forman un triángulo.",
+"Dm también usa solo las 4 agudas: dedo 2 en la 3.ª traste 2, dedo 3 en la 2.ª traste 3, dedo 1 en la 1.ª traste 1. La diferencia con D es solo la 1.ª cuerda: traste 2 en D (mayor), traste 1 en Dm (menor).",
+"Entre G y D, el dedo 3 se queda en el traste 3 (de la 1.ª pasa a la 2.ª cuerda: se desliza una cuerda). Entre Dm y Am, el dedo 2 y el 3 tienen un recorrido corto.",
+"Rasguea desde la 4.ª cuerda: empezar la bajada en la 6.ª o la 5.ª es el error típico con D y Dm. Apunta la púa a la 4.ª."
+],
+"ejercicio": "D y Dm cuerda a cuerda. Minutos de cambios D ↔ G y Dm ↔ Am.",
+"criterio": "25 cambios por minuto en D ↔ G y en Dm ↔ Am.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "D ↔ G",
+"acordes": [
+"D",
+"G"
+],
+"obj": 25
+},
+{
+"t": "Dm ↔ Am",
+"acordes": [
+"Dm",
+"Am"
+],
+"obj": 25
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"D",
+"Dm"
+],
+"x": "Solo la 1.ª cuerda cambia: traste 2 en D, traste 1 en Dm. Y con ella, los dedos."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "D (mayor)",
+"tipo": "acordeG",
+"a": "D"
+},
+{
+"t": "Dm (menor)",
+"tipo": "acordeG",
+"a": "Dm"
+}
+],
+"x": "Escucha la diferencia de color."
+},
+{
+"t": "tab",
+"notas": [
+[
+4,
+0
+],
+[
+3,
+2
+],
+[
+2,
+3
+],
+[
+1,
+2
+],
+[
+[
+4,
+0
+],
+[
+3,
+2
+],
+[
+2,
+3
+],
+[
+1,
+2
+]
+]
+],
+"x": "D cuerda a cuerda, desde la 4.ª.",
+"paso": 0.55
+},
+{
+"t": "paso",
+"x": "Los cambios"
+},
+{
+"t": "acordes",
+"lista": [
+"G",
+"D"
+],
+"x": "G → D: el dedo 3 se queda en el traste 3 y baja de la 1.ª a la 2.ª cuerda."
+},
+{
+"t": "acordes",
+"lista": [
+"Dm",
+"Am"
+],
+"x": "Dm → Am: la mano baja hacia las cuerdas graves."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "G – D – G – D",
+"tipo": "rasgueo",
+"acordes": [
+"G",
+"D",
+"G",
+"D"
+],
+"patron": "negras",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "Am – Dm – Am – Dm",
+"tipo": "rasgueo",
+"acordes": [
+"Am",
+"Dm",
+"Am",
+"Dm"
+],
+"patron": "negras",
+"bpm": 70,
+"vueltas": 1
+}
+]
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Dos minutos: D ↔ G y Dm ↔ Am. Meta: 25 en cada pareja."
+}
+],
+"mas": {
+"fondo": [
+"D es la base de la tonalidad de Re mayor (D, G, A, Bm, Em), muy cómoda en guitarra. Dm aparece en casi todas las canciones en La menor (Am, Dm, E)."
+],
+"ejemplos": [
+"D – A – Bm – G: la progresión pop en Re.",
+"Am – Dm – E – Am: el acompañamiento típico en La menor."
+],
+"errores": [
+"Rasguear la 5.ª o la 6.ª cuerda.",
+"En Dm, que el dedo 1 (1.ª cuerda) quede plano y apague."
+],
+"consejos": [
+"Para no tocar las graves en D, apoya un momento el pulgar derecho en la 5.ª cuerda al empezar la bajada."
+]
+}
+},
+{
+"id": "c04-2.6",
+"nivel": 2,
+"num": "2.6",
+"titulo": "Mi mayor (E) y La mayor (A)",
+"tipo": "cronometro",
+"min": 10,
+"explicacion": [
+"E es Em más un dedo: el 1 en la 3.ª cuerda, traste 1. Suenan las seis cuerdas. Ese dedo convierte el menor en mayor: es la tercera del acorde.",
+"A: los tres dedos en el traste 2 de la 4.ª, 3.ª y 2.ª cuerda (dedos 1, 2 y 3). La 6.ª no se toca. Es un acorde «apretado»: los tres dedos no caben bien uno junto al otro, así que se escalonan un poco (el 1 más atrás, el 3 más cerca del traste).",
+"E y A juntos están en todas las canciones en La mayor y en Mi mayor. El cambio no tiene dedo guía, pero la mano se desplaza poco: E tiene dedos en la 5.ª, 4.ª y 3.ª; A en la 4.ª, 3.ª y 2.ª. La forma baja una cuerda.",
+"También existe la digitación de A con un solo dedo haciendo media cejilla en el traste 2. Si tienes dedos gruesos, pruébala."
+],
+"ejercicio": "E y A cuerda a cuerda. Minutos de cambios E ↔ A.",
+"criterio": "25 cambios por minuto E ↔ A.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "E ↔ A",
+"acordes": [
+"E",
+"A"
+],
+"obj": 25
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Em",
+"E"
+],
+"x": "Em → E: solo se añade el dedo 1 en la 3.ª cuerda, traste 1."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Em",
+"tipo": "acordeG",
+"a": "Em"
+},
+{
+"t": "E",
+"tipo": "acordeG",
+"a": "E"
+}
+],
+"x": "El dedo 1 cambia el color: de menor a mayor."
+},
+{
+"t": "acordes",
+"lista": [
+"A"
+],
+"x": "A: tres dedos en el traste 2 (4.ª, 3.ª y 2.ª). La 6.ª no se toca."
+},
+{
+"t": "paso",
+"x": "El cambio"
+},
+{
+"t": "acordes",
+"lista": [
+"E",
+"A"
+],
+"x": "La forma baja una cuerda: muévela entera."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "E – A – E – A",
+"tipo": "rasgueo",
+"acordes": [
+"E",
+"A",
+"E",
+"A"
+],
+"patron": "negras",
+"bpm": 70,
+"vueltas": 1
+}
+]
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto E ↔ A. Meta: 25."
+}
+],
+"mas": {
+"fondo": [
+"E – A – B7 es el blues en Mi, y A – D – E el blues en La: los verás en el Curso 11."
+],
+"ejemplos": [
+"A – D – E – A: tres acordes, cientos de canciones.",
+"E – A – E – B7: rock and roll de los 50."
+],
+"errores": [
+"En A, que el dedo 3 apague la 1.ª cuerda: arquéalo o deja la 1.ª sin tocar.",
+"En E, que el dedo 1 se tumbe y apague la 2.ª."
+],
+"consejos": [
+"Si A no te cabe, prueba la digitación 2-1-3 (dedo 2 en la 4.ª, 1 en la 3.ª, 3 en la 2.ª): deja más sitio."
+]
+}
+},
+{
+"id": "c04-2.7",
+"nivel": 2,
+"num": "2.7",
+"titulo": "Repaso: progresiones y F fácil",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Ahora se encadenan cuatro acordes seguidos, un acorde por compás y un golpe por pulso (negras), con el metrónomo a 60 bpm. Es la primera vez que el cambio tiene que llegar a tiempo al «1».",
+"El truco es empezar a cambiar en el pulso 4: el último golpe de cada compás puede ser «al aire» (levantas los dedos y rasgueas las cuerdas libres) mientras la mano va hacia el siguiente acorde. Suena bien y te da tiempo.",
+"Para la segunda progresión hace falta F. El F completo lleva cejilla (nivel 5). Hasta entonces usa la F fácil: solo las 4 cuerdas agudas, dedo 3 en la 4.ª traste 3, dedo 2 en la 3.ª traste 2, dedo 1 en la 2.ª traste 1 y la 1.ª al aire (técnicamente es Fmaj7, y en las canciones funciona).",
+"La app puede rasguear contigo (puedes quitarlo cuando ya te salga) y te enseña las cajas con el cursor."
+],
+"ejercicio": "Am – Dm – E – Am y C – G – Am – F (fácil), en negras, un acorde por compás, 4 vueltas a 60 bpm.",
+"criterio": "Las dos progresiones, 4 vueltas cada una a 60 bpm sin pararte.",
+"p": {
+"bpm": 60,
+"patron": "negras",
+"acordes": [
+"Am",
+"Dm",
+"E",
+"Am"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Am – Dm – E – Am",
+"acordes": [
+"Am",
+"Dm",
+"E",
+"Am"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "C – G – Am – F",
+"acordes": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"compases": 16,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La F fácil"
+},
+{
+"t": "acordes",
+"lista": [
+"Fmaj7"
+],
+"x": "F fácil (Fmaj7): solo las 4 cuerdas agudas. Rasguea desde la 4.ª."
+},
+{
+"t": "nota",
+"x": "Cuando llegues al nivel 5 cambiarás esta F por la de cejilla. De momento, en un cancionero, donde ponga F toca esta."
+},
+{
+"t": "paso",
+"x": "Escucha las progresiones"
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"Am",
+"Dm",
+"E",
+"Am"
+],
+"bpm": 60,
+"x": "Am – Dm – E – Am: un acorde por compás, un golpe por pulso."
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"bpm": 60,
+"x": "C – G – Am – F: la progresión pop más famosa."
+},
+{
+"t": "nota",
+"x": "Cambia en el pulso 4: suelta los dedos un poco antes y deja que el último golpe suene al aire. Llegarás al «1» del siguiente compás a tiempo."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Con el metrónomo a 60 bpm, 16 compases (4 vueltas). Primero la de Am y después la de C."
+}
+],
+"mas": {
+"fondo": [
+"Am – Dm – E – Am es la progresión «i – iv – V – i» de La menor, la más usada en música popular en menor. C – G – Am – F es «I – V – vi – IV» de Do mayor: miles de canciones de los últimos 40 años la usan entera."
+],
+"ejemplos": [
+"Con C – G – Am – F puedes acompañar el estribillo de muchísimas canciones pop.",
+"Am – Dm – E – Am suena a canción española, a tango y a balada."
+],
+"errores": [
+"Parar el pulso para cambiar: mejor un golpe al aire a tiempo que un acorde limpio tarde.",
+"Mirar la mano izquierda todo el rato: mira el siguiente acorde en la caja."
+],
+"consejos": [
+"Si 60 bpm es demasiado, baja a 50 con el botón −5: el intento se guarda, aunque para superarla hace falta 60."
+]
+}
+},
+{
+"id": "c04-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "Rasgueo hacia abajo en negras",
+"tipo": "rasgueo",
+"min": 8,
+"explicacion": [
+"El primer rasgueo: un golpe hacia abajo en cada pulso, de las graves a las agudas. Con Em, para no pensar en la mano izquierda.",
+"El movimiento sale de la muñeca, suelto, como si sacudieras agua de la mano. El antebrazo acompaña un poco. No es un golpe con el brazo entero ni un empujón con el codo.",
+"Busca que los cuatro golpes suenen iguales: mismo volumen, misma duración, justo con el clic. Es más difícil de lo que parece: el primero suele salir más fuerte y el cuarto, con prisa.",
+"Con púa: sujétala entre la yema del pulgar y el lado del índice, asomando unos milímetros, sin apretar. Sin púa: con la uña del índice o de los dedos índice, medio y anular juntos."
+],
+"ejercicio": "Em, cuatro golpes hacia abajo por compás, 8 compases a 70 bpm.",
+"criterio": "8 compases parejos a 70 bpm, 3 veces.",
+"p": {
+"bpm": 70,
+"patron": "negras",
+"acordes": [
+"Em"
+],
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70,
+"x": "Un golpe ↓ en cada número. Escucha cómo suenan todos iguales."
+},
+{
+"t": "p",
+"x": "Fíjate en el movimiento: la mano baja en el 1, vuelve arriba sin tocar y baja otra vez en el 2. Esa subida «en el aire» es la base de todo lo que viene después."
+},
+{
+"t": "paso",
+"x": "Prueba la diferencia"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Negras parejas",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "negras",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "Un golpe por compás",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "uno",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "Dos golpes por compás",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "dos",
+"bpm": 70,
+"vueltas": 1
+}
+],
+"x": "Con menos golpes hay más tiempo para cambiar: útil para empezar una canción nueva."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "8 compases a 70 bpm. Al terminar, valora: ¿han sonado parejos y con el clic?"
+}
+],
+"mas": {
+"fondo": [
+"El rasgueo en negras es el más antiguo del acompañamiento: el «rasgueado» de la guitarra barroca española ya lo usaba en el siglo XVII."
+],
+"ejemplos": [
+"Cualquier canción lenta puede acompañarse en negras mientras aprendes los cambios."
+],
+"errores": [
+"Tocar solo con el brazo: cansa y suena duro.",
+"Apretar la púa: suena a golpe y se engancha en las cuerdas."
+],
+"consejos": [
+"Grábate con el móvil 8 compases y escucha: es la mejor forma de saber si los golpes son parejos."
+]
+}
+},
+{
+"id": "c04-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "Abajo y arriba en corcheas",
+"tipo": "rasgueo",
+"min": 10,
+"explicacion": [
+"Ahora la mano toca también al subir: abajo en el número (1, 2, 3, 4) y arriba en la «y». Ocho golpes por compás: «1 y 2 y 3 y 4 y».",
+"Hacia arriba no hace falta tocar las seis cuerdas: basta con las 3 o 4 agudas. Por eso el golpe hacia arriba suena más ligero, y eso es lo que da el balanceo al rasgueo.",
+"La regla de oro: el brazo no se para nunca. Baja-sube-baja-sube como un péndulo, al ritmo de las corcheas. Todo lo que harás en los rasgueos siguientes es este movimiento, saltándote algunos golpes.",
+"Empieza a 60 bpm. Cuenta en voz alta «uno y dos y…» las primeras veces."
+],
+"ejercicio": "Em en corcheas (↓↑↓↑↓↑↓↑), 8 compases a 60 bpm.",
+"criterio": "8 compases sin parar el brazo, 3 veces.",
+"p": {
+"bpm": 60,
+"patron": "corcheas",
+"acordes": [
+"Em"
+],
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "corcheas",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 60,
+"x": "Abajo en el número, arriba en la «y». El cursor marca cada movimiento."
+},
+{
+"t": "nota",
+"x": "Fíjate en que el golpe hacia arriba suena más fino: solo toca las cuerdas agudas. Es correcto."
+},
+{
+"t": "paso",
+"x": "El péndulo"
+},
+{
+"t": "p",
+"x": "Prueba sin guitarra: mueve la mano derecha arriba y abajo con el metrónomo, diciendo «1 y 2 y». Cuando el movimiento sea automático, coge la guitarra."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Corcheas a 60",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "corcheas",
+"bpm": 60,
+"vueltas": 1
+},
+{
+"t": "Corcheas a 80",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "corcheas",
+"bpm": 80,
+"vueltas": 1
+}
+]
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "8 compases a 60 bpm. Valora: ¿el brazo se ha movido todo el rato sin pararse?"
+}
+],
+"mas": {
+"fondo": [
+"Las corcheas continuas son la base del rasgueo de rock y de country. Las bandas de punk las tocan todas hacia abajo; en acústica se alterna abajo-arriba."
+],
+"ejemplos": [
+"Muchas canciones rápidas de pop-rock se acompañan con corcheas continuas en todo el estribillo."
+],
+"errores": [
+"Tocar las seis cuerdas hacia arriba con fuerza: suena pesado.",
+"Hacer el movimiento hacia arriba más corto que el de bajada: el ritmo cojea."
+],
+"consejos": [
+"Si se te escapa el ritmo, toca un compás de negras (solo abajo) y vuelve a las corcheas sin parar."
+]
+}
+},
+{
+"id": "c04-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "El rasgueo pop: ↓ ↓↑ ↑↓↑",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El patrón más usado en pop y baladas: abajo, abajo-arriba, arriba-abajo-arriba. En la cuenta: «1, 2 y, y 4 y» (se salta el golpe del 3 y el de la «y» del 1).",
+"Es el de corcheas saltándose dos golpes: la mano sigue el péndulo completo y en el «y» del 1 y en el 3 pasa por encima de las cuerdas sin tocarlas. Si paras la mano en esos huecos, el patrón se descuadra.",
+"Se aprende diciéndolo en voz alta: «UNO, DOS-y, y-CUA-tro-y». Primero sin guitarra, luego con Em y, cuando salga sin pensar, con cambio Am – C.",
+"El cambio de acorde se hace en el último golpe (la «y» del 4): ese golpe hacia arriba puede salir medio al aire mientras la mano izquierda viaja. Nadie lo nota."
+],
+"ejercicio": "El patrón con Em; después con Am – C (dos compases cada acorde). A 70 bpm.",
+"criterio": "8 compases de Em y 8 de Am – C a 70 bpm.",
+"p": {
+"bpm": 70,
+"patron": "pop",
+"acordes": [
+"Em"
+],
+"compases": 8
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 8,
+"n": 2
+},
+{
+"t": "Con cambio Am – C",
+"acordes": [
+"Am",
+"Am",
+"C",
+"C"
+],
+"compases": 8,
+"n": 2
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "pop",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70,
+"x": "↓ · ↓ ↑ · ↑ ↓ ↑ — los puntos son golpes en el aire: la mano pasa sin tocar."
+},
+{
+"t": "rasgueo",
+"patron": "corcheas",
+"cajas": [
+"Em"
+],
+"bpm": 70,
+"x": "Corcheas completas: el pop es esto quitando el golpe del «y» del 1 y el del 3."
+},
+{
+"t": "paso",
+"x": "Dilo y tócalo"
+},
+{
+"t": "p",
+"x": "Di en voz alta: **«UNO, DOS-y, y-CUA-tro-y»** mientras mueves la mano sin tocar. Cuando salga diez veces seguidas, coge la guitarra."
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "Escucha: ¿qué patrón es?",
+"oir": {
+"t": "",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "pop",
+"bpm": 70,
+"vueltas": 1
+},
+"ops": [
+"Pop ↓ ↓↑ ↑↓↑",
+"Corcheas ↓↑↓↑",
+"Negras ↓↓↓↓"
+],
+"ok": 0,
+"por": "Es el pop: fíjate en el hueco del 3."
+},
+{
+"x": "¿Y este?",
+"oir": {
+"t": "",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "corcheas",
+"bpm": 70,
+"vueltas": 1
+},
+"ops": [
+"Pop ↓ ↓↑ ↑↓↑",
+"Corcheas ↓↑↓↑",
+"Negras ↓↓↓↓"
+],
+"ok": 1,
+"por": "Corcheas: ocho golpes seguidos sin hueco."
+}
+]
+},
+{
+"t": "paso",
+"x": "Con cambio"
+},
+{
+"t": "rasgueo",
+"patron": "pop",
+"cajas": [
+"Am",
+"Am",
+"C",
+"C"
+],
+"bpm": 70,
+"x": "Am dos compases, C dos compases. Cambia en el último golpe."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Primero Em (8 compases, 2 veces limpias), luego Am – C."
+}
+],
+"mas": {
+"fondo": [
+"Este patrón (a veces llamado «Old faithful» en inglés) sirve para casi cualquier canción pop en 4/4 a tempo medio, de 70 a 110 bpm."
+],
+"ejemplos": [
+"C – G – Am – F con este patrón ya suena a canción de radio."
+],
+"errores": [
+"Parar la mano en el hueco del 3: el siguiente golpe hacia arriba sale tarde.",
+"Tocar el «y» del 2 hacia abajo: tiene que ser hacia arriba."
+],
+"consejos": [
+"Si te pierdes, vuelve a corcheas completas un compás y quita los golpes otra vez."
+]
+}
+},
+{
+"id": "c04-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "Acentos en el 2 y el 4",
+"tipo": "rasgueo",
+"min": 10,
+"explicacion": [
+"El mismo patrón pop, pero tocando más fuerte los golpes del 2 y del 4. Es el «backbeat»: el sitio donde la batería da el golpe de caja. Un acompañamiento con el acento ahí suena a grupo.",
+"No toques todo más fuerte: el 1 y los golpes hacia arriba se quedan suaves, y solo el 2 y el 4 destacan. La diferencia tiene que ser clara.",
+"Para comprobarlo, grábate con el móvil: al escucharte, el acento debe oírse sin buscarlo. Es el criterio del temario y por eso la lección incluye grabarte.",
+"La app marca los golpes acentuados con «>» en el patrón y, si rasguea contigo, los toca más fuertes."
+],
+"ejercicio": "Patrón pop con acento en 2 y 4: primero Em, después C – G – Am – F. Grábate un intento y escúchalo.",
+"criterio": "8 compases con el acento claro, con Em y con la progresión.",
+"p": {
+"bpm": 70,
+"patron": "popAcento",
+"acordes": [
+"Em"
+],
+"compases": 8
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 8,
+"n": 2
+},
+{
+"t": "C – G – Am – F (grábalo)",
+"acordes": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"compases": 8,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha la diferencia"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Sin acentos",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "pop",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "Con acentos en 2 y 4",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "popAcento",
+"bpm": 70,
+"vueltas": 1
+}
+],
+"x": "Escucha las dos versiones: la segunda «empuja»."
+},
+{
+"t": "rasgueo",
+"patron": "popAcento",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70,
+"x": "Los golpes del 2 y del 4 llevan «>»: más fuertes."
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "popAcento",
+"cajas": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"bpm": 70
+},
+{
+"t": "nota",
+"x": "Graba un intento con el móvil y escúchalo sin la guitarra. Si no notas el acento, exagéralo más."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Primero con Em, luego la progresión. El último paso, grabándote."
+}
+],
+"mas": {
+"fondo": [
+"El backbeat en 2 y 4 viene del rhythm and blues y del rock and roll de los años 50. Antes, en la música de baile, el acento iba en el 1 y el 3."
+],
+"ejemplos": [
+"Da palmas en el 2 y el 4 mientras escuchas cualquier canción pop: casi siempre coinciden con la batería."
+],
+"errores": [
+"Acentuar también el 1: el efecto se pierde.",
+"Acelerar en los acentos."
+],
+"consejos": [
+"Piensa el acento como dejar caer la mano con más peso, no como empujar más."
+]
+}
+},
+{
+"id": "c04-3.5",
+"nivel": 3,
+"num": "3.5",
+"titulo": "Apagar con la palma (golpe seco)",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"En el 2 y el 4, en vez de rasguear con acento, la mano derecha cae sobre las cuerdas y las apaga: suena un «chas» seco, como la caja de una batería. Es lo que hace que una guitarra sola suene rítmica.",
+"Cómo se hace: en el movimiento de bajada del 2, deja caer la parte carnosa de la palma (o el canto de la mano) sobre las cuerdas, cerca de la boca, a la vez que los dedos rozan las cuerdas. El golpe para el sonido de golpe. Inmediatamente, la mano sube para el siguiente golpe.",
+"Al principio sonará a golpe sordo o a acorde mal tocado. Busca el punto: un poco más de palma y menos uña. No hace falta fuerza; es un gesto de peso.",
+"En el patrón de la app se marca con ✕. La mano izquierda puede ayudar aflojando un poco la presión en ese momento, pero no es necesario."
+],
+"ejercicio": "Patrón pop con golpe de palma (↓ · ✕ ↑ · ↑ ✕ ↑): primero Em, luego Am – F – C – G.",
+"criterio": "8 compases a 70 bpm con Em y con la progresión.",
+"p": {
+"bpm": 70,
+"patron": "palma",
+"acordes": [
+"Em"
+],
+"compases": 8
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 8,
+"n": 2
+},
+{
+"t": "Am – F – C – G",
+"acordes": [
+"Am",
+"Fmaj7",
+"C",
+"G"
+],
+"compases": 8,
+"n": 2
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Pop con acentos",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "popAcento",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "Pop con golpe de palma",
+"tipo": "rasgueo",
+"acordes": [
+"Em",
+"Em"
+],
+"patron": "palma",
+"bpm": 70,
+"vueltas": 1
+}
+],
+"x": "El acento se convierte en un chasquido seco."
+},
+{
+"t": "rasgueo",
+"patron": "palma",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70,
+"x": "✕ = la palma cae sobre las cuerdas y las apaga."
+},
+{
+"t": "paso",
+"x": "El gesto"
+},
+{
+"t": "lista",
+"items": [
+"Deja caer la palma (parte carnosa, cerca de la muñeca) sobre las cuerdas, por encima de la boca.",
+"A la vez, los dedos rozan las cuerdas hacia abajo: el sonido es «chas».",
+"La mano sube enseguida para el golpe siguiente: el péndulo no se para."
+]
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "palma",
+"cajas": [
+"Am",
+"Fmaj7",
+"C",
+"G"
+],
+"bpm": 70
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Em primero; después Am – F – C – G."
+}
+],
+"mas": {
+"fondo": [
+"En flamenco y rumba este golpe se llama «chasquido» o «golpe» y tiene técnicas propias que verás en el Curso 6."
+],
+"ejemplos": [
+"Con este patrón, una canción de pop acústico suena como si tuviera batería."
+],
+"errores": [
+"Dejar la palma apoyada: el golpe siguiente sale apagado.",
+"Pegar demasiado fuerte: no hace falta, es peso."
+],
+"consejos": [
+"Practica el gesto solo, sin rasgueos, 20 veces: «palma-arriba, palma-arriba»."
+]
+}
+},
+{
+"id": "c04-3.6",
+"nivel": 3,
+"num": "3.6",
+"titulo": "Repaso: una canción entera",
+"tipo": "cancion",
+"min": 15,
+"explicacion": [
+"Primera canción completa: elige una de tu cancionero (o una de las de ejemplo) con 3 o 4 acordes y acompáñala con el patrón pop de la 3.3, de principio a fin, sin pararte.",
+"La app te enseña la canción en cajas con la letra repartida en pulsos, marca el compás de entrada y lleva un cursor por pulso. Puedes dejar que rasguee contigo o tocar solo con el metrónomo.",
+"Si un cambio no te da tiempo, simplifica: en ese compás toca solo el primer golpe y prepara el acorde. Lo importante es no parar.",
+"Para crear una canción tuya: pestaña Piezas → Canciones → Canción nueva (o «Pegar de un cancionero»)."
+],
+"ejercicio": "Una canción de 3-4 acordes con el patrón pop, entera, al tempo que elijas (60 bpm o más).",
+"criterio": "La canción entera sin parar, 2 veces.",
+"p": {
+"bpm": 60,
+"patron": "pop"
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prepara la canción"
+},
+{
+"t": "p",
+"x": "Elige una canción con pocos acordes. Si es tuya, créala en **Piezas → Canciones**: escribe cada compás entre «|» y pon los acordes entre corchetes. Si prefieres empezar con una de ejemplo, «Tarde de domingo» tiene C, Am, F y G."
+},
+{
+"t": "cajas",
+"texto": "## Ejemplo\n[C]Can- / ta / con- / mi- | [G]go sin / pri- / sa / nin- |\n[Am]gu- / na, / to- / do | [F]cabe en / u- / na / can- |",
+"x": "Así se ve una canción en cajas: el acorde arriba, la letra repartida en pulsos y los números de pulso debajo."
+},
+{
+"t": "nota",
+"x": "Antes de tocar con el metrónomo, lee la canción entera cantándola por dentro y mirando dónde cambian los acordes."
+},
+{
+"t": "paso",
+"x": "Tócala"
+},
+{
+"t": "p",
+"x": "Elige la canción en la lista, ajusta el tempo y toca. Cuando salga entera dos veces sin pararte, superada."
+}
+],
+"mas": {
+"fondo": [
+"Llegar al final sin pararse es la habilidad más importante del acompañante: el público perdona un acorde mal puesto, pero no un parón."
+],
+"ejemplos": [
+"Canciones de 4 acordes: casi todo el pop con I-V-vi-IV (C – G – Am – F)."
+],
+"errores": [
+"Pararse a corregir un acorde: síguele aunque suene mal, y corrígelo en el siguiente intento.",
+"Elegir una canción con 7 acordes para la primera."
+],
+"consejos": [
+"Baja el tempo todo lo que haga falta (−5): mejor entera a 55 que a trozos a 80."
+]
+}
+},
+{
+"id": "c04-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "Balada en 4/4",
+"tipo": "rasgueo",
+"min": 15,
+"explicacion": [
+"La balada es el estilo de acompañamiento más versátil para canciones lentas: el pulgar toca el bajo del acorde en el 1 y la mano rasguea suave, en corcheas, el resto del compás.",
+"El bajo es la nota que da nombre al acorde (la raíz): Em, 6.ª al aire; Am, 5.ª al aire; C, 5.ª traste 3; G, 6.ª traste 3; D, 4.ª al aire. Tócalo con el pulgar (o con la púa) con algo de fuerza y deja que suene.",
+"Después, el rasgueo va suave, casi acariciando las cuerdas agudas. El contraste entre el bajo profundo y el rasgueo ligero es lo que da el aire de balada.",
+"En el patrón de la app: B es el bajo, y las flechas finas son golpes suaves."
+],
+"ejercicio": "El patrón con Em (16 compases a 70 bpm), con Am – Dm – G – C y en una canción tuya.",
+"criterio": "16 compases a 70 bpm con Em y con la progresión, y una canción en ese estilo entera.",
+"p": {
+"bpm": 70,
+"patron": "balada",
+"acordes": [
+"Em"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Am – Dm – G – C",
+"acordes": [
+"Am",
+"Dm",
+"G",
+"C"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Una canción tuya en este estilo",
+"cancion": true,
+"bpm": 50,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el estilo"
+},
+{
+"t": "rasgueo",
+"patron": "balada",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70
+},
+{
+"t": "tabla",
+"cab": [
+"Acorde",
+"Bajo (pulgar)"
+],
+"filas": [
+[
+"Em, E",
+"6.ª al aire"
+],
+[
+"Am, A",
+"5.ª al aire"
+],
+[
+"C",
+"5.ª traste 3"
+],
+[
+"G",
+"6.ª traste 3"
+],
+[
+"D, Dm",
+"4.ª al aire"
+]
+],
+"x": "El bajo de cada acorde: la cuerda de su raíz."
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "balada",
+"cajas": [
+"Am",
+"Dm",
+"G",
+"C"
+],
+"bpm": 70,
+"x": "Am – Dm – G – C"
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Tres pasos: el patrón con Em (16 compases), con la progresión (16 compases) y con una canción tuya en este estilo (elígela en la lista; si no tienes, crea una o usa una de ejemplo del mismo compás)."
+}
+],
+"mas": {
+"fondo": [
+"Este acompañamiento viene de la canción de autor y del folk: guitarra y voz, sin batería."
+],
+"ejemplos": [
+"Muchas canciones lentas de cantautor en 4/4 se acompañan así."
+],
+"errores": [
+"Tocar el bajo en la cuerda equivocada: suena a otro acorde. Mira la raíz en el diagrama.",
+"Rasguear fuerte: la balada pide suavidad."
+],
+"consejos": [
+"Practica solo los bajos con el metrónomo (un bajo por compás) antes de añadir el rasgueo."
+]
+}
+},
+{
+"id": "c04-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Vals en 3/4",
+"tipo": "rasgueo",
+"min": 15,
+"explicacion": [
+"El vals se cuenta de 3 en 3: «UN-dos-tres, UN-dos-tres». El acompañamiento es el clásico «pum-chas-chas»: bajo con el pulgar en el 1 y un rasgueo corto en el 2 y otro en el 3.",
+"El bajo del 1 tiene que destacar; los dos rasgueos son más cortos y ligeros. Si quieres, puedes apagar un poco el sonido después de cada rasgueo para que suene más «saltarín».",
+"Canciones tipo: «Cielito lindo» y muchas canciones populares, rancheras lentas, valses peruanos y jotas lentas. Cualquier canción que cuentes «1-2-3» va con este patrón.",
+"El tempo del vals se mide en negras: un vals tranquilo va a unos 90-120 bpm. La app trabaja a 96."
+],
+"ejercicio": "El patrón con Em (16 compases a 96 bpm), con G – D – D – G (dos compases cada uno) y en una canción tuya.",
+"criterio": "16 compases a 96 bpm con Em y con la progresión, y una canción en ese estilo entera.",
+"p": {
+"bpm": 96,
+"patron": "vals",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"ts": "3/4"
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "G – D – D – G (dos compases cada uno)",
+"acordes": [
+"G",
+"G",
+"D",
+"D",
+"D",
+"D",
+"G",
+"G"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Una canción tuya en 3/4",
+"cancion": true,
+"bpm": 50,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el estilo"
+},
+{
+"t": "rasgueo",
+"patron": "vals",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 96,
+"ts": "3/4"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Vals con negras",
+"tipo": "rasgueo",
+"acordes": [
+"G",
+"D"
+],
+"patron": "vals",
+"bpm": 96,
+"vueltas": 1,
+"ts": "3/4"
+},
+{
+"t": "Vals con corcheas en 2 y 3",
+"tipo": "rasgueo",
+"acordes": [
+"G",
+"D"
+],
+"patron": "valsCorch",
+"bpm": 96,
+"vueltas": 1,
+"ts": "3/4"
+}
+],
+"x": "Dos variantes: la segunda añade un golpe arriba en el 2 y el 3."
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "vals",
+"cajas": [
+"G",
+"G",
+"D",
+"D",
+"D",
+"D",
+"G",
+"G"
+],
+"bpm": 96,
+"x": "G – D – D – G (dos compases cada uno)",
+"ts": "3/4"
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Tres pasos: el patrón con Em (16 compases), con la progresión (16 compases) y con una canción tuya en este estilo (elígela en la lista; si no tienes, crea una o usa una de ejemplo del mismo compás)."
+}
+],
+"mas": {
+"fondo": [
+"El vals nació en Austria a finales del siglo XVIII y se extendió por toda Europa y América. En Latinoamérica dio lugar al vals criollo peruano, al pasillo y a muchas canciones populares."
+],
+"ejemplos": [
+"«Cielito lindo» se acompaña con vals en Sol: G y D, con C en el estribillo."
+],
+"errores": [
+"Contar de 4 en vez de 3: el cambio de acorde cae a destiempo.",
+"Hacer los tres golpes iguales: el 1 debe ser el bajo."
+],
+"consejos": [
+"Cuenta en voz alta «UN-dos-tres» exagerando el UN."
+]
+}
+},
+{
+"id": "c04-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "Ranchera",
+"tipo": "rasgueo",
+"min": 15,
+"explicacion": [
+"La ranchera alterna bajos y rasgueos: bajo en el 1, rasgueo en el 2, bajo alterno en el 3, rasgueo en el 4. Es el «bum-chas-bum-chas» de la música mexicana, del country y de muchas canciones populares.",
+"El bajo alterno es otra nota grave del acorde (la quinta), en la cuerda de al lado: en Am, la 6.ª al aire (Mi); en C, la 6.ª traste 3 (Sol, moviendo el dedo 3) o la 4.ª al aire; en G, la 4.ª al aire (Re); en D, la 5.ª al aire (La); en Em y E, la 5.ª traste 2 (Si) o la 4.ª traste 2 (Mi).",
+"El pulgar va y viene entre las dos cuerdas mientras la mano rasguea en el 2 y el 4. Al principio, toca solo los bajos con el metrónomo, alternando, y añade después los rasgueos.",
+"Es un ritmo alegre: va bien entre 70 y 120 bpm."
+],
+"ejercicio": "El patrón con Em (16 compases a 70 bpm), con G – D – C – G (dos compases cada uno) y en una canción tuya.",
+"criterio": "16 compases a 70 bpm con Em y con la progresión, y una canción en ese estilo entera.",
+"p": {
+"bpm": 70,
+"patron": "ranchera",
+"acordes": [
+"Em"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "G – D – C – G (dos compases cada uno)",
+"acordes": [
+"G",
+"G",
+"D",
+"D",
+"C",
+"C",
+"G",
+"G"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Una canción tuya en este estilo",
+"cancion": true,
+"bpm": 50,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el estilo"
+},
+{
+"t": "rasgueo",
+"patron": "ranchera",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70
+},
+{
+"t": "tabla",
+"cab": [
+"Acorde",
+"Bajo (1)",
+"Bajo alterno (3)"
+],
+"filas": [
+[
+"Em",
+"6.ª al aire",
+"5.ª traste 2"
+],
+[
+"Am",
+"5.ª al aire",
+"6.ª al aire"
+],
+[
+"C",
+"5.ª traste 3",
+"4.ª al aire (o 6.ª traste 3)"
+],
+[
+"G",
+"6.ª traste 3",
+"4.ª al aire"
+],
+[
+"D",
+"4.ª al aire",
+"5.ª al aire"
+],
+[
+"E",
+"6.ª al aire",
+"5.ª traste 2"
+]
+],
+"x": "Bajo y bajo alterno de los acordes del nivel 2."
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "ranchera",
+"cajas": [
+"G",
+"G",
+"D",
+"D",
+"C",
+"C",
+"G",
+"G"
+],
+"bpm": 70,
+"x": "G – D – C – G (dos compases cada uno)"
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Tres pasos: el patrón con Em (16 compases), con la progresión (16 compases) y con una canción tuya en este estilo (elígela en la lista; si no tienes, crea una o usa una de ejemplo del mismo compás)."
+}
+],
+"mas": {
+"fondo": [
+"El bajo alterno es la base del acompañamiento del country (el «boom-chick») y de la ranchera mexicana; también de muchas canciones populares españolas."
+],
+"ejemplos": [
+"Cualquier canción alegre en 4/4 con dos o tres acordes mayores encaja con la ranchera."
+],
+"errores": [
+"Tocar los dos bajos en la misma cuerda.",
+"Mover toda la mano para buscar el bajo: solo se mueve el pulgar."
+],
+"consejos": [
+"Practica la mano derecha sobre un solo acorde hasta que sea automática; después, cambia."
+]
+}
+},
+{
+"id": "c04-4.4",
+"nivel": 4,
+"num": "4.4",
+"titulo": "Bolero",
+"tipo": "rasgueo",
+"min": 15,
+"explicacion": [
+"El bolero básico: bajo en el 1, abajo-arriba en el 2 («y»), chasquido en el 3 y abajo-arriba en el 4. Es lento y sensual, entre 60 y 80 bpm.",
+"El chasquido del 3 es el golpe de palma que aprendiste en la 3.5. En el bolero hace de «clave»: marca el pulso fuerte de la segunda mitad del compás.",
+"Este es el patrón de base. El Curso 7 (Bossa nova y bolero) lo desarrolla con más variantes, bajos que se mueven y acordes de séptima.",
+"Los boleros suelen ir en tonalidades menores con séptimas: Am, Dm, E7… Con lo que sabes ya puedes acompañar muchos."
+],
+"ejercicio": "El patrón con Em (16 compases a 70 bpm), con Am – Dm – E – Am (dos compases cada uno) y en una canción tuya.",
+"criterio": "16 compases a 70 bpm con Em y con la progresión, y una canción en ese estilo entera.",
+"p": {
+"bpm": 70,
+"patron": "bolero",
+"acordes": [
+"Em"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Am – Dm – E – Am (dos compases cada uno)",
+"acordes": [
+"Am",
+"Am",
+"Dm",
+"Dm",
+"E",
+"E",
+"Am",
+"Am"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Una canción tuya en este estilo",
+"cancion": true,
+"bpm": 50,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el estilo"
+},
+{
+"t": "rasgueo",
+"patron": "bolero",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "bolero",
+"cajas": [
+"Am",
+"Am",
+"Dm",
+"Dm",
+"E",
+"E",
+"Am",
+"Am"
+],
+"bpm": 70,
+"x": "Am – Dm – E – Am (dos compases cada uno)"
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Tres pasos: el patrón con Em (16 compases), con la progresión (16 compases) y con una canción tuya en este estilo (elígela en la lista; si no tienes, crea una o usa una de ejemplo del mismo compás)."
+}
+],
+"mas": {
+"fondo": [
+"El bolero nació en Cuba a finales del siglo XIX y se convirtió en el estilo romántico por excelencia de Latinoamérica."
+],
+"ejemplos": [
+"Muchos boleros clásicos usan Am – Dm – E7 – Am o progresiones con séptimas."
+],
+"errores": [
+"Correr: el bolero pide calma.",
+"Olvidar el bajo del 1."
+],
+"consejos": [
+"Si te cuesta el chasquido, sustitúyelo al principio por un golpe suave hacia abajo."
+]
+}
+},
+{
+"id": "c04-4.5",
+"nivel": 4,
+"num": "4.5",
+"titulo": "Rumba",
+"tipo": "rasgueo",
+"min": 15,
+"explicacion": [
+"La rumba básica: abajo en el 1, chasquido en el 2, arriba, abajo-arriba en el 3, chasquido en el 4 y arriba. Es rápida y alegre, entre 90 y 120 bpm, pero se aprende a 70.",
+"Los chasquidos del 2 y del 4 son el corazón del ritmo: tienen que sonar secos y regulares. Entre ellos, la mano rellena con golpes ligeros.",
+"Es el ritmo de la rumba catalana, de la rumba flamenca y de mucho pop latino. El Curso 6 (Rumba y flamenco) lo desarrolla con el «ventilador» y otras técnicas.",
+"Las rumbas suelen usar progresiones en menor con la cadencia andaluza: Am – G – F – E."
+],
+"ejercicio": "El patrón con Em (16 compases a 70 bpm), con Am – G – F – E (cadencia andaluza) y en una canción tuya.",
+"criterio": "16 compases a 70 bpm con Em y con la progresión, y una canción en ese estilo entera.",
+"p": {
+"bpm": 70,
+"patron": "rumba",
+"acordes": [
+"Em"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Am – G – F – E (cadencia andaluza)",
+"acordes": [
+"Am",
+"G",
+"Fmaj7",
+"E"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Una canción tuya en este estilo",
+"cancion": true,
+"bpm": 50,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el estilo"
+},
+{
+"t": "rasgueo",
+"patron": "rumba",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "rumba",
+"cajas": [
+"Am",
+"G",
+"Fmaj7",
+"E"
+],
+"bpm": 70,
+"x": "Am – G – F – E (cadencia andaluza)"
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Tres pasos: el patrón con Em (16 compases), con la progresión (16 compases) y con una canción tuya en este estilo (elígela en la lista; si no tienes, crea una o usa una de ejemplo del mismo compás)."
+}
+],
+"mas": {
+"fondo": [
+"La rumba flamenca nació de la mezcla de ritmos cubanos con el flamenco en el siglo XX. La rumba catalana, en Barcelona, en los años 50 y 60."
+],
+"ejemplos": [
+"Am – G – F – E con este patrón es el sonido de la rumba."
+],
+"errores": [
+"Que el chasquido suene a acorde: la palma tiene que apagar del todo.",
+"Acelerar."
+],
+"consejos": [
+"A 70 bpm parece lento; cuando salga, súbelo de 5 en 5 hasta 100."
+]
+}
+},
+{
+"id": "c04-4.6",
+"nivel": 4,
+"num": "4.6",
+"titulo": "Pop moderno: corcheas apagadas",
+"tipo": "rasgueo",
+"min": 15,
+"explicacion": [
+"Corcheas todas hacia abajo con el canto de la mano derecha apoyado sobre las cuerdas, justo junto al puente (palm mute): suenan apagadas, como un «chug-chug». En el 2 y el 4, la mano se levanta y el golpe suena abierto.",
+"El apoyo de la mano es el punto delicado: si la apoyas demasiado hacia la boca, apagas del todo; si la apoyas sobre el puente, no apaga nada. Busca el sitio en que el sonido es corto pero aún se oye la nota.",
+"Este patrón da energía constante sin llenar demasiado: es el de muchas canciones de pop y rock actuales en guitarra acústica.",
+"Todas las corcheas van hacia abajo; para no cansarte, la muñeca hace el trabajo y el movimiento es pequeño."
+],
+"ejercicio": "El patrón con Em (16 compases a 70 bpm), con C – G – Am – F y en una canción tuya.",
+"criterio": "16 compases a 70 bpm con Em y con la progresión, y una canción en ese estilo entera.",
+"p": {
+"bpm": 70,
+"patron": "popModerno",
+"acordes": [
+"Em"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Con Em",
+"acordes": [
+"Em"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "C – G – Am – F",
+"acordes": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "Una canción tuya en este estilo",
+"cancion": true,
+"bpm": 50,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el estilo"
+},
+{
+"t": "rasgueo",
+"patron": "popModerno",
+"cajas": [
+"Em",
+"Em"
+],
+"bpm": 70
+},
+{
+"t": "paso",
+"x": "Con la progresión"
+},
+{
+"t": "rasgueo",
+"patron": "popModerno",
+"cajas": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"bpm": 70,
+"x": "C – G – Am – F"
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Tres pasos: el patrón con Em (16 compases), con la progresión (16 compases) y con una canción tuya en este estilo (elígela en la lista; si no tienes, crea una o usa una de ejemplo del mismo compás)."
+}
+],
+"mas": {
+"fondo": [
+"El palm mute se popularizó con el rock de los 70 y 80 en guitarra eléctrica; en acústica se usa en pop desde los 90."
+],
+"ejemplos": [
+"Con C – G – Am – F y este patrón, una estrofa suena contenida y el estribillo (con el patrón pop abierto) explota."
+],
+"errores": [
+"Apoyar demasiado la mano: no se oye el acorde.",
+"Que los golpes abiertos del 2 y 4 salgan tarde por levantar la mano."
+],
+"consejos": [
+"Combínalo: estrofa en pop moderno y estribillo en pop abierto (3.3). Es un recurso de arreglo muy eficaz."
+]
+}
+},
+{
+"id": "c04-5.1",
+"nivel": 5,
+"num": "5.1",
+"titulo": "Fa mayor con cejilla",
+"tipo": "cronometro",
+"min": 12,
+"explicacion": [
+"El F completo es la forma de E con cejilla en el traste 1: dedo 1 estirado pisando las seis cuerdas en el traste 1, dedo 3 en la 5.ª traste 3, dedo 4 en la 4.ª traste 3 y dedo 2 en la 3.ª traste 2. Requisito: la lección 5.3 del Curso 1 (la cejilla).",
+"La cejilla no se hace con fuerza del pulgar, sino con el peso del brazo: deja que el brazo «cuelgue» de la mano. Pon el dedo 1 un poco de lado (el lado del hueso, no la yema), justo detrás del traste.",
+"Comprueba cuerda a cuerda. Lo normal al principio es que fallen la 2.ª y la 3.ª (caen en el pliegue del dedo): mueve el dedo un poco arriba o abajo hasta que los pliegues no coincidan con las cuerdas.",
+"El cambio C ↔ F: el dedo 1 pasa de la 2.ª cuerda a hacer la cejilla en el mismo traste. Úsalo de guía."
+],
+"ejercicio": "F con cejilla cuerda a cuerda; minutos de cambios C ↔ F.",
+"criterio": "20 cambios por minuto C ↔ F con la F de cejilla.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "C ↔ F",
+"acordes": [
+"C",
+"F"
+],
+"obj": 20
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"E",
+"F"
+],
+"x": "F es la forma de E subida un traste, con el dedo 1 haciendo de cejuela."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "F fácil (4 cuerdas)",
+"tipo": "acordeG",
+"a": "Fmaj7"
+},
+{
+"t": "F con cejilla (6 cuerdas)",
+"tipo": "acordeG",
+"a": "F"
+}
+],
+"x": "La de cejilla suena más llena: tiene el bajo."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+1
+],
+[
+5,
+3
+],
+[
+4,
+3
+],
+[
+3,
+2
+],
+[
+2,
+1
+],
+[
+1,
+1
+],
+[
+[
+6,
+1
+],
+[
+5,
+3
+],
+[
+4,
+3
+],
+[
+3,
+2
+],
+[
+2,
+1
+],
+[
+1,
+1
+]
+]
+],
+"x": "Cuerda a cuerda: encuentra la que no suena.",
+"paso": 0.55
+},
+{
+"t": "paso",
+"x": "El cambio"
+},
+{
+"t": "acordes",
+"lista": [
+"C",
+"F"
+],
+"x": "El dedo 1 está en el traste 1 en los dos: en C pisa la 2.ª cuerda; en F se tumba sobre todas."
+},
+{
+"t": "nota",
+"x": "Si después de una semana sigue sin salir limpio, no pasa nada: sigue usando la F fácil en las canciones y practica la de cejilla aparte unos minutos al día."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto C ↔ F. Meta: 20."
+}
+],
+"mas": {
+"fondo": [
+"La F con cejilla es el «muro» clásico de quien aprende guitarra. Casi todo el mundo tarda varias semanas. Después, todos los acordes de cejilla salen solos."
+],
+"ejemplos": [
+"C – F – G – C: la progresión básica en Do, ahora con F completa."
+],
+"errores": [
+"Apretar con el pulgar como una pinza: cansa y duele. Usa el peso del brazo.",
+"Dedo 1 en el centro de la casilla: tiene que estar pegado al traste."
+],
+"consejos": [
+"Empieza con la cejilla en el traste 5 (más fácil, las cuerdas están más blandas) y ve bajando un traste cada día."
+]
+}
+},
+{
+"id": "c04-5.2",
+"nivel": 5,
+"num": "5.2",
+"titulo": "Si bemol y Si menor (formas móviles)",
+"tipo": "cronometro",
+"min": 12,
+"explicacion": [
+"La forma de A con cejilla es la segunda forma móvil. Con el dedo 1 haciendo cejilla en el traste 1 (de la 5.ª a la 1.ª) y los dedos 2, 3 y 4 (o media cejilla del dedo 3) en el traste 3 de la 4.ª, 3.ª y 2.ª, sale B♭ (Si bemol).",
+"La forma de Am con cejilla en el traste 2 da Bm: dedo 1 en cejilla en el traste 2, dedo 3 en la 4.ª traste 4, dedo 4 en la 3.ª traste 4, dedo 2 en la 2.ª traste 3. La 6.ª cuerda no se toca.",
+"La idea clave: la misma forma, en otro traste, es otro acorde. La raíz de la forma de La está en la 5.ª cuerda bajo la cejilla: traste 1 B♭, 2 B, 3 C, 5 D, 7 E. La de la forma de Mi, en la 6.ª: traste 1 F, 3 G, 5 A, 7 B.",
+"El cambio G ↔ Bm aparece en todas las canciones en Sol y en Re: es la pareja de esta lección."
+],
+"ejercicio": "B♭ y Bm cuerda a cuerda; minutos de cambios G ↔ Bm.",
+"criterio": "20 cambios por minuto G ↔ Bm.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "G ↔ Bm",
+"acordes": [
+"G",
+"Bm"
+],
+"obj": 20
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La forma de La"
+},
+{
+"t": "acordes",
+"lista": [
+"A",
+"Bb"
+],
+"x": "B♭ es la forma de A subida un traste, con cejilla."
+},
+{
+"t": "acordes",
+"lista": [
+"Am",
+"Bm"
+],
+"x": "Bm es la forma de Am subida dos trastes, con cejilla en el 2."
+},
+{
+"t": "paso",
+"x": "Formas móviles"
+},
+{
+"t": "tabla",
+"cab": [
+"Traste de la cejilla",
+"Forma de Mi (raíz en 6.ª)",
+"Forma de La (raíz en 5.ª)"
+],
+"filas": [
+[
+"1",
+"F / Fm",
+"B♭ / B♭m"
+],
+[
+"2",
+"F♯ / F♯m",
+"B / Bm"
+],
+[
+"3",
+"G / Gm",
+"C / Cm"
+],
+[
+"5",
+"A / Am",
+"D / Dm"
+],
+[
+"7",
+"B / Bm",
+"E / Em"
+]
+],
+"x": "Con dos formas, cualquier acorde mayor o menor."
+},
+{
+"t": "acordes",
+"lista": [
+"Cm",
+"F#m",
+"Gm",
+"C#m"
+],
+"x": "Algunos ejemplos: Cm (forma de Am en el 3), F♯m (forma de Em en el 2), Gm (forma de Em en el 3), C♯m (forma de Am en el 4)."
+},
+{
+"t": "paso",
+"x": "El cambio"
+},
+{
+"t": "acordes",
+"lista": [
+"G",
+"Bm"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "G – Bm – C – D",
+"tipo": "rasgueo",
+"acordes": [
+"G",
+"Bm",
+"C",
+"D"
+],
+"patron": "pop",
+"bpm": 70,
+"vueltas": 1
+}
+],
+"x": "Una progresión típica en Sol con Bm."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto G ↔ Bm. Meta: 20."
+}
+],
+"mas": {
+"fondo": [
+"Con las dos formas móviles y los acordes abiertos tienes todos los acordes mayores y menores de la música popular. Las séptimas también tienen forma móvil (quitando un dedo)."
+],
+"ejemplos": [
+"D – A – Bm – G: progresión pop en Re.",
+"G – Bm – Em – C: progresión de balada en Sol."
+],
+"errores": [
+"Tocar la 6.ª cuerda en Bm (con la forma de La, no se toca).",
+"Confundir la forma de Mi y la de La al buscar un acorde."
+],
+"consejos": [
+"Para encontrar un acorde, busca su raíz en la 6.ª o la 5.ª cuerda: ese traste es la cejilla."
+]
+}
+},
+{
+"id": "c04-5.3",
+"nivel": 5,
+"num": "5.3",
+"titulo": "La cejuela (capo)",
+"tipo": "test",
+"min": 12,
+"explicacion": [
+"La cejuela es una pinza que hace de cejilla mecánica en todas las cuerdas: con ella en el traste 2, toda la guitarra suena 2 semitonos (un tono) más aguda. Las formas que tocas son las mismas; lo que suena, no.",
+"Se calcula sumando: forma + trastes = lo que suena. C con cejuela en el 2 suena D; G en el 2 suena A; Am en el 2 suena Bm. Con la cejuela en el 2, C – G – Am – F suena D – A – Bm – G: la misma canción en Re.",
+"Y al revés: si la canción está en A y la quieres tocar con formas de G, de G a A hay 2 semitonos, así que la cejuela va en el 2. Necesitas la serie de 12 notas: C C♯ D E♭ E F F♯ G A♭ A B♭ B.",
+"Pon la cejuela justo detrás del traste (como un dedo), recta y sin apretar de más (desafina). Después de ponerla, comprueba la afinación."
+],
+"ejercicio": "Con la cejuela en el traste 2, toca C – G – Am – F y compara con la app, que lo toca en Re. Después, calcula en qué tono suena cada forma con cejuela en distintos trastes.",
+"criterio": "10 cálculos de cejuela, con 9 bien como mínimo.",
+"p": {
+"gen": "cejuela"
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 90
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "C – G – Am – F (sin cejuela)",
+"tipo": "rasgueo",
+"acordes": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"patron": "pop",
+"bpm": 80,
+"vueltas": 1
+},
+{
+"t": "Lo mismo con cejuela en el 2: D – A – Bm – G",
+"tipo": "rasgueo",
+"acordes": [
+"D",
+"A",
+"Bm",
+"G"
+],
+"patron": "pop",
+"bpm": 80,
+"vueltas": 1
+}
+],
+"x": "Las mismas formas, un tono más agudo."
+},
+{
+"t": "p",
+"x": "Pon la cejuela en el traste 2 de tu guitarra y toca C – G – Am – F mientras escuchas la segunda versión: tiene que sonar igual."
+},
+{
+"t": "paso",
+"x": "Cómo se calcula"
+},
+{
+"t": "tabla",
+"cab": [
+"Forma",
+"Cejuela 1",
+"Cejuela 2",
+"Cejuela 3",
+"Cejuela 4",
+"Cejuela 5"
+],
+"filas": [
+[
+"C",
+"C♯",
+"D",
+"E♭",
+"E",
+"F"
+],
+[
+"G",
+"A♭",
+"A",
+"B♭",
+"B",
+"C"
+],
+[
+"D",
+"E♭",
+"E",
+"F",
+"F♯",
+"G"
+],
+[
+"Am",
+"B♭m",
+"Bm",
+"Cm",
+"C♯m",
+"Dm"
+],
+[
+"Em",
+"Fm",
+"F♯m",
+"Gm",
+"G♯m",
+"Am"
+]
+],
+"x": "Lo que suena según la forma y el traste de la cejuela."
+},
+{
+"t": "nota",
+"x": "Serie de 12: C C♯ D E♭ E F F♯ G A♭ A B♭ B. Cada traste, un paso."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "Forma de G, cejuela en el 2. ¿Qué suena?",
+"ops": [
+"A",
+"B",
+"G♯",
+"F♯"
+],
+"ok": 0,
+"por": "G + 2 semitonos = A."
+},
+{
+"x": "La canción está en E y quieres la forma de D. ¿Dónde va la cejuela?",
+"ops": [
+"Traste 2",
+"Traste 1",
+"Traste 3",
+"Traste 4"
+],
+"ok": 0,
+"por": "De D a E hay 2 semitonos."
+}
+]
+}
+],
+"mas": {
+"fondo": [
+"La cejuela se usa en la guitarra desde hace siglos. En flamenco es imprescindible: el guitarrista la coloca donde le va al cantaor."
+],
+"ejemplos": [
+"Muchísimas canciones de pop acústico se graban con cejuela para usar formas abiertas en tonos como A♭ o E♭."
+],
+"errores": [
+"Poner la cejuela en medio de la casilla: desafina y zumba.",
+"Olvidar que la cejuela solo sube: para bajar hay que transportar."
+],
+"consejos": [
+"Lleva siempre la cejuela en la funda: es lo que más vas a usar al tocar con otros."
+]
+}
+},
+{
+"id": "c04-6.1",
+"nivel": 6,
+"num": "6.1",
+"titulo": "Encontrar tu tono",
+"tipo": "tarea",
+"min": 20,
+"explicacion": [
+"Elige una canción que te sepas bien y cántala acompañándote, probando la cejuela en los trastes 0, 1, 2, 3, 4 y 5. En cada posición canta al menos la estrofa y el estribillo.",
+"Fíjate en dos notas: la más alta (casi siempre en el estribillo) y la más baja (casi siempre al empezar la estrofa). El traste bueno es el que hace que las dos salgan sin forzar: ni gritando arriba ni susurrando abajo.",
+"Cuando lo encuentres, apúntalo en la canción: en Piezas → Canciones → Editar hay un campo «Cejuela». El reproductor te enseñará entonces las formas que tienes que tocar y te dirá en qué tono suena.",
+"Si incluso sin cejuela la canción te queda alta, la cejuela no sirve (solo sube): habrá que transportarla hacia abajo (lección 6.2). Apúntalo también."
+],
+"ejercicio": "Probar una canción con la cejuela del 0 al 5, elegir el traste cómodo y apuntarlo en la canción.",
+"criterio": "Has encontrado el traste cómodo y lo has apuntado en la canción.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He elegido una canción que me sé bien (está en mi lista de Canciones)",
+"La he cantado con la cejuela en los trastes 0 a 5",
+"He encontrado el traste en el que la nota más alta y la más baja salen sin forzar",
+"He apuntado ese traste en el campo Cejuela de la canción"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha el efecto"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Sin cejuela: C – Am – F – G",
+"tipo": "rasgueo",
+"acordes": [
+"C",
+"Am",
+"Fmaj7",
+"G"
+],
+"patron": "pop",
+"bpm": 75,
+"vueltas": 1
+},
+{
+"t": "Cejuela en el 3: suena E♭ – Cm – A♭ – B♭",
+"tipo": "rasgueo",
+"acordes": [
+"Eb",
+"Cm",
+"Ab",
+"Bb"
+],
+"patron": "pop",
+"bpm": 75,
+"vueltas": 1
+}
+],
+"x": "La misma canción, tres semitonos más aguda."
+},
+{
+"t": "paso",
+"x": "Cómo probar"
+},
+{
+"t": "lista",
+"items": [
+"Canta la estrofa y el estribillo en cada traste, del 0 al 5.",
+"Fíjate solo en la nota más alta y en la más baja.",
+"Elige el traste en que las dos salen sin forzar.",
+"Apúntalo en Editar → Cejuela. El reproductor te enseñará las formas y el tono real."
+]
+},
+{
+"t": "nota",
+"x": "Haz la prueba a la misma hora del día: la voz por la mañana suele estar más grave que por la tarde."
+}
+],
+"mas": {
+"fondo": [
+"Los cantantes profesionales eligen el tono de cada canción antes de grabar. Una canción en el tono justo suena mucho mejor que en el original."
+],
+"ejemplos": [
+"Si una canción en G te queda grave, con la cejuela en el 2 suena en A y quizá en el 3 (B♭) ya es tu tono."
+],
+"errores": [
+"Decidir el tono con la voz fría.",
+"Elegir por la estrofa y olvidar el estribillo."
+],
+"consejos": [
+"Apunta el traste en todas tus canciones: el día que toques con otros, te lo agradecerás."
+]
+}
+},
+{
+"id": "c04-6.2",
+"nivel": 6,
+"num": "6.2",
+"titulo": "Transportar sin cejuela",
+"tipo": "test",
+"min": 12,
+"explicacion": [
+"Transportar es cambiar todos los acordes de una canción por los que ocupan la misma posición en otra tonalidad. Requisito: la lección 3.3 del Curso 9 (la tabla de transporte).",
+"Con la tabla es mecánico: localiza la fila de la tonalidad original y la de la nueva; cada acorde se cambia por el de su misma columna. De Do a Sol: C → G, Dm → Am, Em → Bm, F → C, G → D, Am → Em.",
+"Sirve cuando la canción está en un tono incómodo para la guitarra (por ejemplo, E♭) o cuando necesitas bajarla (la cejuela solo sube). Después, en la app puedes guardarla transportada: en el reproductor, los botones ♭ −1 / ♯ +1 transportan la canción y la recuerdan; en Editar, «Transportar el texto» cambia los acordes escritos.",
+"La pregunta clave siempre es: ¿qué grado es este acorde en la tonalidad de partida? El mismo grado en la nueva tonalidad es la respuesta."
+],
+"ejercicio": "Pasar progresiones de Do a Sol y a Re con la tabla de transporte (la tienes abierta en cada pregunta).",
+"criterio": "8 de 8.",
+"p": {
+"gen": "transporte"
+},
+"c": {
+"modo": "quiz",
+"n": 8,
+"pct": 100
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "En Do: C – Am – F – G",
+"tipo": "rasgueo",
+"acordes": [
+"C",
+"Am",
+"Fmaj7",
+"G"
+],
+"patron": "pop",
+"bpm": 80,
+"vueltas": 1
+},
+{
+"t": "En Sol: G – Em – C – D",
+"tipo": "rasgueo",
+"acordes": [
+"G",
+"Em",
+"C",
+"D"
+],
+"patron": "pop",
+"bpm": 80,
+"vueltas": 1
+}
+],
+"x": "La misma canción en otra tonalidad: los acordes cambian, la canción es la misma."
+},
+{
+"t": "paso",
+"x": "La tabla"
+},
+{
+"t": "tabla",
+"cab": [
+"Tono",
+"I",
+"ii",
+"iii",
+"IV",
+"V",
+"vi"
+],
+"filas": [
+[
+"C",
+"C",
+"Dm",
+"Em",
+"F",
+"G",
+"Am"
+],
+[
+"G",
+"G",
+"Am",
+"Bm",
+"C",
+"D",
+"Em"
+],
+[
+"D",
+"D",
+"Em",
+"F♯m",
+"G",
+"A",
+"Bm"
+],
+[
+"A",
+"A",
+"Bm",
+"C♯m",
+"D",
+"E",
+"F♯m"
+],
+[
+"E",
+"E",
+"F♯m",
+"G♯m",
+"A",
+"B",
+"C♯m"
+]
+],
+"x": "Cada columna es un grado: el acorde de una fila se cambia por el de la misma columna en otra fila."
+},
+{
+"t": "nota",
+"x": "En la app: Canciones → Tocar → ♭ −1 / ♯ +1 transporta la canción entera. Con la cejuela a la vez, la app te dice qué formas tocar y cómo suena."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "De Do a Sol: ¿en qué se convierte **F**?",
+"ops": [
+"C",
+"D",
+"Bb",
+"Em"
+],
+"ok": 0,
+"por": "F es el IV de Do; el IV de Sol es C."
+},
+{
+"x": "De Do a Re: ¿en qué se convierte **Am**?",
+"ops": [
+"Bm",
+"Em",
+"F♯m",
+"Am"
+],
+"ok": 0,
+"por": "Am es el vi de Do; el vi de Re es Bm."
+}
+]
+}
+],
+"mas": {
+"fondo": [
+"Los músicos de jazz piensan en grados (I, IV, V…) en vez de en acordes: así transportan de cabeza. Es el siguiente paso cuando ya domines la tabla."
+],
+"ejemplos": [
+"Una canción en E♭ (incómoda) se pasa a D (cómoda) bajando un semitono: E♭ → D, A♭ → G, B♭ → A, Cm → Bm."
+],
+"errores": [
+"Cambiar el tipo del acorde (pasar un menor a mayor): el grado conserva el tipo.",
+"Olvidar un acorde de paso que sale poco."
+],
+"consejos": [
+"Antes de transportar, escribe los grados encima de cada acorde: luego es inmediato."
+]
+}
+},
+{
+"id": "c04-7.1",
+"nivel": 7,
+"num": "7.1",
+"titulo": "Entradas y finales",
+"tipo": "tarea",
+"min": 15,
+"explicacion": [
+"Para entrar todos a la vez, alguien cuenta en voz alta al tempo de la canción: «un, dos, tres, cua(tro)» y todos entran en el siguiente 1. En 3/4: «un, dos, tres». La app hace lo mismo con el compás de entrada: escucha cómo lo marca y entra en el 1.",
+"Para terminar juntos hay tres finales típicos: el golpe final (un rasgueo en el 1 del compás siguiente y silencio), el calderón (el último acorde se deja sonar hasta que alguien da la señal) y el ritardando (los dos últimos compases se van frenando). Sin director, el golpe final es el más seguro.",
+"La práctica: pon la grabación original de una canción de tu cancionero (o el reproductor de la app con la canción) y entra exactamente con ella en el primer compás. Al final, termina con el último golpe a la vez.",
+"Si la grabación empieza sin cuenta, escucha la introducción contando y entra en el 1 de la estrofa."
+],
+"ejercicio": "Con una grabación o con el reproductor de la app: entrar a la vez en el primer compás y terminar a la vez, 3 veces.",
+"criterio": "Entras y terminas a la vez que la grabación, 3 veces.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He escuchado el compás de entrada de la app y he entrado en el 1",
+"He entrado a la vez que una grabación (contando la introducción)",
+"He terminado con el golpe final a la vez que la grabación",
+"Lo he hecho 3 veces seguidas sin desajustarme"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La entrada"
+},
+{
+"t": "rasgueo",
+"patron": "pop",
+"cajas": [
+"C",
+"G",
+"Am",
+"Fmaj7"
+],
+"bpm": 80,
+"x": "Escucha: un compás de clics («un, dos, tres, cuatro») y la guitarra entra en el 1."
+},
+{
+"t": "nota",
+"x": "Cuando cuentes tú, canta por dentro la primera frase antes: así cuentas al tempo real y no más deprisa."
+},
+{
+"t": "paso",
+"x": "Los finales"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Golpe final",
+"tipo": "rasgueo",
+"acordes": [
+"C",
+"G",
+"C"
+],
+"patron": "pop",
+"bpm": 80,
+"vueltas": 1
+}
+],
+"x": "El golpe en el 1 del compás siguiente, y silencio."
+},
+{
+"t": "lista",
+"items": [
+"**Golpe final**: un rasgueo en el 1 y se apaga con la palma.",
+"**Calderón**: el último acorde suena hasta la señal (un gesto de cabeza o de la mano del mástil).",
+"**Ritardando**: frenar poco a poco los dos últimos compases, todos a la vez."
+]
+},
+{
+"t": "nota",
+"x": "Antes de tocar con un grupo pregunta siempre: «¿cómo terminamos?»."
+}
+],
+"mas": {
+"fondo": [
+"En los grupos, quien cuenta la entrada suele ser quien canta o quien dirige. Si nadie lo hace, ofrécete tú: es la mejor forma de que todos empiecen al tempo que te va bien."
+],
+"ejemplos": [
+"Canción de 3/4: «un, dos, tres» y entrada en el 1.",
+"Canción con anacrusa: la voz entra antes del 1; la guitarra entra igualmente en el 1."
+],
+"errores": [
+"Contar más rápido que la canción por los nervios.",
+"Entrar en el «cuatro» en vez de en el 1 siguiente."
+],
+"consejos": [
+"Practica contar la entrada con el metrónomo: di los cuatro números justo en los clics."
+]
+}
+},
+{
+"id": "c04-7.2",
+"nivel": 7,
+"num": "7.2",
+"titulo": "Seguir a un grupo",
+"tipo": "tarea",
+"min": 20,
+"explicacion": [
+"Toca una canción entera sobre la grabación original, sin pararte aunque te pierdas. Si te equivocas, sigue moviendo la mano derecha (aunque sea en el aire o apagando las cuerdas), escucha y vuelve a entrar en el siguiente «1» o al empezar la siguiente frase.",
+"Escuchar es más importante que tocar: el bajo de la grabación te dice qué acorde suena (su nota es la raíz) y la batería te dice dónde está el 1 (el bombo) y el 2 y el 4 (la caja).",
+"Pon tu guitarra por debajo de la grabación: si solo te oyes a ti, no estás escuchando al grupo.",
+"Si un acorde es demasiado difícil a ese tempo, simplifícalo (F fácil en vez de F con cejilla, E en vez de E7…) o toca solo el primer golpe del compás. A tiempo y sencillo es mejor que completo y tarde."
+],
+"ejercicio": "Una canción completa sobre la grabación original, sin parar.",
+"criterio": "Una canción completa sobre la grabación sin pararte.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He elegido una canción con grabación y la tengo en mis Canciones",
+"La he tocado entera sobre la grabación",
+"Cuando me he perdido, he seguido el pulso y he vuelto a entrar en un 1",
+"He llegado al final a la vez que la grabación sin pararme"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo volver a entrar"
+},
+{
+"t": "lista",
+"items": [
+"Sigue moviendo la mano derecha al pulso, aunque sea sin tocar.",
+"Escucha el bajo: su nota te dice el acorde.",
+"Espera al siguiente 1 (o al principio de la frase siguiente) y entra.",
+"No intentes recuperar lo que te has perdido: entra donde va el grupo."
+]
+},
+{
+"t": "paso",
+"x": "Practica con el reproductor"
+},
+{
+"t": "p",
+"x": "Antes de la grabación original, prueba con el reproductor de la app: pon una de tus canciones con «La app rasguea» activado y tócala encima. Equivócate a propósito, para, cuenta y vuelve a entrar en el siguiente 1."
+},
+{
+"t": "cajas",
+"texto": "[C]Can- / ta / con- / mi- | [G]go sin / pri- / sa / nin- |\n[Am]gu- / na, / to- / do | [F]cabe en / u- / na / can- |",
+"x": "Si te pierdes en el compás 2, espera al 1 del compás 3 (Am) y entra ahí."
+}
+],
+"mas": {
+"fondo": [
+"Los músicos de orquesta y de grupo practican «no parar» desde el primer día: es lo que distingue tocar con otros de tocar solo."
+],
+"ejemplos": [
+"En la asociación, si alguien se pierde, el grupo sigue y esa persona entra en el siguiente estribillo."
+],
+"errores": [
+"Pararse a buscar el acorde.",
+"Tocar más fuerte para «arreglarlo»."
+],
+"consejos": [
+"Repite la misma canción sobre la grabación varios días: cada vez te perderás menos."
+]
+}
+},
+{
+"id": "c04-7.3",
+"nivel": 7,
+"num": "7.3",
+"titulo": "Tu repertorio: 5 canciones",
+"tipo": "cancion",
+"min": 30,
+"explicacion": [
+"La meta del curso: tener 5 canciones preparadas para tocar con la asociación. Preparada quiere decir: está en tu cancionero en cajas de compás, sabes el tono (y la cejuela) y la tocas entera a tempo, sin pararte.",
+"Elige canciones que se toquen en la asociación o que te gustaría proponer. Pásalas a la app (Canciones → Canción nueva o Pegar de un cancionero), con sus compases y el rasgueo de su estilo.",
+"Trabaja cada una con el reproductor: primero despacio y con la app rasgueando; después a tempo y solo con el metrónomo; por último, sobre la grabación. Cuando salga entera, márcala como «preparada».",
+"La pantalla Hoy te propondrá cada día una canción de tu lista (primero las que aún no están preparadas) para que no se te olvide ninguna."
+],
+"ejercicio": "Preparar 5 canciones: pasarlas a cajas, decidir el tono y el rasgueo, y tocarlas enteras a tempo.",
+"criterio": "5 canciones marcadas como preparadas.",
+"p": {
+"bpm": 40
+},
+"c": {
+"modo": "repertorio",
+"n": 5
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prepara cada canción"
+},
+{
+"t": "lista",
+"items": [
+"Pásala a cajas: «|» en cada compás, acordes entre corchetes, letra repartida en pulsos si quieres.",
+"Elige el rasgueo del estilo (nivel 4) y el tempo.",
+"Decide el tono: cejuela (6.1) o transporte (6.2).",
+"Practícala con el reproductor: despacio y con la app rasgueando; luego a tempo con solo el metrónomo.",
+"Tócala sobre la grabación (7.2).",
+"Márcala como preparada."
+]
+},
+{
+"t": "nota",
+"x": "Variedad: intenta que las 5 no sean del mismo estilo. Una balada, un vals, una ranchera, un pop… así tu repertorio sirve para muchas ocasiones."
+}
+],
+"mas": {
+"fondo": [
+"Un repertorio de 5 canciones preparadas es suficiente para acompañar media hora en una reunión. A partir de ahí, cada canción nueva cuesta menos."
+],
+"ejemplos": [
+"Una propuesta equilibrada: una balada en 4/4, un vals, una ranchera, una rumba y un pop."
+],
+"errores": [
+"Dar por preparada una canción que solo sale despacio.",
+"Preparar 5 canciones y no volver a tocarlas: Hoy te las recordará."
+],
+"consejos": [
+"Lleva tu cancionero en el móvil a la asociación: el reproductor tiene letra grande (A+) y avanza solo."
+]
+}
+}
+],
+"glosario": [
+{
+"t": "Acompañar",
+"d": "Tocar los acordes y el ritmo de una canción mientras otra persona (o tú) canta la melodía.",
+"lec": "c04-1.1"
+},
+{
+"t": "Acorde",
+"d": "Varias notas que suenan a la vez. En la guitarra, una postura de la mano izquierda que se rasguea.",
+"lec": "c04-1.1"
+},
+{
+"t": "Diagrama de acorde",
+"d": "Dibujo del mástil con las cuerdas en vertical, los trastes en horizontal y los dedos marcados.",
+"lec": "c04-1.1"
+},
+{
+"t": "Cifrado",
+"d": "Nombre corto de un acorde: letra de la raíz y símbolos de tipo (Am, G7, F♯m…).",
+"lec": "c04-1.2"
+},
+{
+"t": "Mayor",
+"d": "Acorde de sonido luminoso. Se escribe con la letra sola: C, G, D.",
+"lec": "c04-1.2"
+},
+{
+"t": "Menor",
+"d": "Acorde de sonido más oscuro. Se escribe con m: Am, Em, Dm.",
+"lec": "c04-1.2"
+},
+{
+"t": "Séptima (7)",
+"d": "Acorde con una nota más que crea tensión y pide resolver: E7, G7.",
+"lec": "c04-1.2"
+},
+{
+"t": "Caja de compás",
+"d": "Recuadro por compás con el acorde dentro y los pulsos marcados debajo.",
+"lec": "c04-1.3"
+},
+{
+"t": "Raíz",
+"d": "La nota que da nombre al acorde; suele ser el bajo.",
+"lec": "c04-4.1"
+},
+{
+"t": "Cuerda a cuerda",
+"d": "Tocar un acorde nota a nota para comprobar que suenan todas las cuerdas.",
+"lec": "c04-2.1"
+},
+{
+"t": "Minuto de cambios",
+"d": "Ejercicio de cambiar entre dos acordes durante un minuto contando los cambios.",
+"lec": "c04-2.2"
+},
+{
+"t": "Dedo guía",
+"d": "Dedo que está en el mismo sitio en dos acordes y no se levanta al cambiar.",
+"lec": "c04-2.3"
+},
+{
+"t": "F fácil",
+"d": "Versión de F sin cejilla, solo con las 4 cuerdas agudas (xx3210; es Fmaj7).",
+"lec": "c04-2.7"
+},
+{
+"t": "Rasgueo",
+"d": "Tocar varias cuerdas de un golpe con la mano derecha, hacia abajo o hacia arriba.",
+"lec": "c04-3.1"
+},
+{
+"t": "Negras",
+"d": "Un golpe por pulso.",
+"lec": "c04-3.1"
+},
+{
+"t": "Corcheas",
+"d": "Dos golpes por pulso: abajo en el número, arriba en la «y».",
+"lec": "c04-3.2"
+},
+{
+"t": "Patrón de rasgueo",
+"d": "Secuencia de golpes (abajo, arriba, huecos) que se repite en cada compás.",
+"lec": "c04-3.3"
+},
+{
+"t": "Acento",
+"d": "Golpe más fuerte que los demás.",
+"lec": "c04-3.4"
+},
+{
+"t": "Backbeat",
+"d": "Acento en los pulsos 2 y 4 de un compás de 4/4.",
+"lec": "c04-3.4"
+},
+{
+"t": "Golpe de palma (chasquido)",
+"d": "Dejar caer la palma sobre las cuerdas para un golpe seco apagado.",
+"lec": "c04-3.5"
+},
+{
+"t": "Palm mute",
+"d": "Apoyar el canto de la mano derecha junto al puente para que las cuerdas suenen apagadas.",
+"lec": "c04-4.6"
+},
+{
+"t": "Bajo alterno",
+"d": "Otra nota grave del acorde (la quinta) que se alterna con la raíz.",
+"lec": "c04-4.3"
+},
+{
+"t": "Vals",
+"d": "Estilo en 3/4: bajo en el 1 y rasgueo en el 2 y el 3.",
+"lec": "c04-4.2"
+},
+{
+"t": "Ranchera",
+"d": "Estilo en 4/4: bajo, rasgueo, bajo alterno, rasgueo.",
+"lec": "c04-4.3"
+},
+{
+"t": "Bolero",
+"d": "Estilo lento: bajo, abajo-arriba, chasquido, abajo-arriba.",
+"lec": "c04-4.4"
+},
+{
+"t": "Rumba",
+"d": "Estilo rápido con chasquidos en el 2 y el 4.",
+"lec": "c04-4.5"
+},
+{
+"t": "Cejilla",
+"d": "El dedo 1 pisa varias cuerdas a la vez en un traste.",
+"lec": "c04-5.1"
+},
+{
+"t": "Forma móvil",
+"d": "Forma de acorde con cejilla que da otro acorde al moverla a otro traste.",
+"lec": "c04-5.2"
+},
+{
+"t": "Cejuela (capo)",
+"d": "Pinza que hace de cejilla mecánica y sube el tono de toda la guitarra.",
+"lec": "c04-5.3"
+},
+{
+"t": "Transportar",
+"d": "Cambiar todos los acordes de una canción para tocarla en otra tonalidad.",
+"lec": "c04-6.2"
+},
+{
+"t": "Tono (tonalidad)",
+"d": "La nota «casa» de una canción y el conjunto de acordes que salen de ella.",
+"lec": "c04-6.1"
+},
+{
+"t": "Compás de entrada",
+"d": "Compás de cuenta antes de empezar: «un, dos, tres, cuatro».",
+"lec": "c04-7.1"
+},
+{
+"t": "Calderón",
+"d": "Final en que el último acorde se deja sonar hasta la señal.",
+"lec": "c04-7.1"
+},
+{
+"t": "Ritardando",
+"d": "Ir frenando el tempo poco a poco, normalmente al final.",
+"lec": "c04-7.1"
+},
+{
+"t": "Anacrusa",
+"d": "Notas de la melodía que entran antes del primer 1 de la canción.",
+"lec": "c04-7.1"
+},
+{
+"t": "Repertorio",
+"d": "Conjunto de canciones preparadas para tocar.",
+"lec": "c04-7.3"
+}
+]
+}
