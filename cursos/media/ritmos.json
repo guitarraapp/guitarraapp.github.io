@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "sr": 32000,
+ "source": "MuseScore_General.sf3 (MIT)",
+ "norm": {
+  "kit": 0.35,
+  "nylon": 0.54
+ },
+ "zones": {
+  "clic": {
+   "off": 0,
+   "len": 697,
+   "db": -8.0,
+   "root": 33,
+   "tune": 0
+  },
+  "campana": {
+   "off": 761,
+   "len": 14312,
+   "db": -12.0,
+   "root": 34,
+   "tune": 0
+  },
+  "aro": {
+   "off": 15137,
+   "len": 46440,
+   "db": -10.0,
+   "root": 37,
+   "tune": 0
+  },
+  "palmas": {
+   "off": 61641,
+   "len": 12260,
+   "db": -0.0,
+   "root": 39,
+   "tune": 0
+  },
+  "claves": {
+   "off": 73965,
+   "len": 3228,
+   "db": -0.0,
+   "root": 75,
+   "tune": 0
+  },
+  "taco_agudo": {
+   "off": 77257,
+   "len": 9706,
+   "db": -0.0,
+   "root": 76,
+   "tune": 0
+  },
+  "taco_grave": {
+   "off": 87027,
+   "len": 10403,
+   "db": -0.0,
+   "root": 77,
+   "tune": 0
+  },
+  "guitarra": {
+   "off": 97494,
+   "len": 45401,
+   "db": -10.0,
+   "root": 59,
+   "tune": -3,
+   "nylon": true
+  }
+ }
+}

@@ -1,0 +1,4157 @@
+{
+"id": "c01",
+"num": 1,
+"titulo": "Técnica de guitarra clásica",
+"corto": "Técnica clásica",
+"objetivo": "Tocar Cavatina y Romance con sonido limpio, dedos relajados y sin parones. Son 6 niveles y 26 lecciones de unos 10 minutos diarios, siempre con metrónomo.",
+"requisitos": "Saber afinar con el Afinador y conocer los nombres de los dedos (se explican en la lección 1.1).",
+"rutina": "Rutina diaria tipo (10 min): 2 min la araña, 3 min arpegio del nivel actual, 3 min lección nueva y 2 min repaso del nivel anterior.",
+"comoSeUsa": [
+"Cada lección enseña una sola cosa nueva y no se abre la siguiente hasta superar la actual.",
+"La tablatura muestra qué cuerda (línea) y qué traste (número) tocar; debajo va el dedo de la mano derecha y arriba el de la izquierda. Mientras suena el metrónomo, un cursor marca la nota que toca.",
+"Al acabar cada intento marcas Limpio o Fallo (o con el pedal). Puedes practicar más lento: solo cuenta al tempo de la lección o más rápido."
+],
+"niveles": [
+{
+"n": 1,
+"titulo": "Postura y primer sonido",
+"tema": [
+{
+"h": "Por qué empezar por la postura",
+"p": [
+"La guitarra clásica se toca durante horas sin dolor si la postura es buena. Casi todos los problemas de técnica (dedos que no llegan, notas sucias, cansancio) empiezan por una posición forzada.",
+"El objetivo de este nivel no es tocar deprisa, sino que el cuerpo esté suelto y que cada dedo sepa su nombre y su trabajo."
+]
+},
+{
+"h": "Las dos maneras de pulsar",
+"p": [
+"Tirando: el dedo pasa por encima de la cuerda siguiente. Es la pulsación de los arpegios. Apoyando: el dedo se queda apoyado en la cuerda siguiente. Da más volumen y se usa para la melodía.",
+"El pulgar toca las cuerdas graves y casi siempre tirando. Los dedos i y m se alternan siempre: tocar dos veces seguidas con el mismo dedo es lento y desigual."
+]
+},
+{
+"h": "Cómo practicar este nivel",
+"p": [
+"Pocos minutos, metrónomo lento (60 bpm) y atención a la tensión. Mejor 5 minutos sueltos que 20 apretando."
+]
+}
+],
+"fichas": [
+{
+"q": "Dedos de la mano derecha",
+"a": "p (pulgar), i (índice), m (medio), a (anular)."
+},
+{
+"q": "¿Tirando o apoyando para la melodía?",
+"a": "Apoyando."
+},
+{
+"q": "¿Qué cuerdas toca el pulgar?",
+"a": "Las graves: 6.ª, 5.ª y 4.ª."
+}
+]
+},
+{
+"n": 2,
+"titulo": "La mano izquierda",
+"tema": [
+{
+"h": "La mano izquierda trabaja poco",
+"p": [
+"La mano izquierda no tiene que apretar: tiene que colocar. Pisando justo detrás del traste basta muy poca fuerza. La fuerza de más se convierte en tensión, cansancio y lentitud."
+]
+},
+{
+"h": "Un dedo por traste",
+"p": [
+"En la primera posición, el dedo 1 se ocupa del traste 1, el 2 del 2, el 3 del 3 y el 4 del 4. Así la mano no se desplaza y cada nota tiene su dedo. La araña y las permutaciones entrenan exactamente eso."
+]
+},
+{
+"h": "Dedos que se quedan",
+"p": [
+"Dejar puestos los dedos que no tocan ahorra movimientos y prepara los cambios. Es una de las claves de la velocidad y de los acordes limpios."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Dónde se pisa una nota?",
+"a": "Justo detrás del traste, con la punta del dedo."
+},
+{
+"q": "¿Qué es «un dedo por traste»?",
+"a": "El dedo 1 en el traste 1, el 2 en el 2…"
+}
+]
+},
+{
+"n": 3,
+"titulo": "Arpegios (la base de Cavatina y Romance)",
+"tema": [
+{
+"h": "El arpegio es la base del repertorio",
+"p": [
+"Romance, Cavatina y casi toda la guitarra clásica de acompañamiento son arpegios: un acorde repartido entre los dedos. En la guitarra clásica cada dedo tiene su cuerda: p en los bajos, i en la 3.ª, m en la 2.ª y a en la 1.ª.",
+"Lo importante es la igualdad: que todas las notas suenen igual de fuertes y a distancias iguales, y después saber destacar la melodía por encima."
+]
+},
+{
+"h": "Tresillos",
+"p": [
+"Un tresillo son tres notas en un pulso. Se cuenta «1-si-llo, 2-si-llo». Romance es tresillo de principio a fin: la melodía en la primera nota de cada grupo (anular) y dos notas de acompañamiento (medio e índice)."
+]
+},
+{
+"h": "Cambios sin cortes",
+"p": [
+"En un arpegio, el acorde nuevo tiene que estar puesto cuando llega su bajo. El truco es preparar los dedos durante las últimas notas del compás anterior y buscar dedos «guía» que no se levantan."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué cuerda toca cada dedo en un arpegio?",
+"a": "p el bajo, i la 3.ª, m la 2.ª, a la 1.ª."
+},
+{
+"q": "¿Cómo se cuenta un tresillo?",
+"a": "1-si-llo, 2-si-llo…"
+}
+]
+},
+{
+"n": 4,
+"titulo": "Ligados y adornos",
+"tema": [
+{
+"h": "Ligados: notas con la mano izquierda",
+"p": [
+"Un ligado hace sonar una nota sin pulsarla con la derecha. Ascendente (hammer-on): el dedo cae con fuerza sobre el traste. Descendente (pull-off): el dedo tira de la cuerda al soltarla.",
+"Bien hechos, la segunda nota suena casi tan fuerte como la primera. Dan fluidez y son la base de los adornos (mordentes, trinos) que aparecen en Cavatina."
+]
+}
+],
+"fichas": [
+{
+"q": "Diferencia entre hammer-on y pull-off",
+"a": "El hammer-on cae sobre el traste; el pull-off tira de la cuerda al soltar."
+}
+]
+},
+{
+"n": 5,
+"titulo": "Cejilla",
+"tema": [
+{
+"h": "La cejilla sin dolor",
+"p": [
+"La cejilla es pisar varias cuerdas con el dedo 1 tumbado. El error típico es apretar con el pulgar: la fuerza debe venir del peso del brazo, que tira hacia atrás.",
+"Usa el lado duro del dedo, colócalo muy cerca del traste y comprueba cuerda a cuerda. Con unas semanas de práctica corta la mano se acostumbra."
+]
+},
+{
+"h": "Fa mayor",
+"p": [
+"F es el primer acorde con cejilla completa que aparece en las canciones. Es la forma de E desplazada un traste, con la cejilla haciendo de cejuela. Dominarlo abre todos los acordes móviles."
+]
+}
+],
+"fichas": [
+{
+"q": "¿De dónde sale la fuerza de la cejilla?",
+"a": "Del peso del brazo, no del pulgar."
+},
+{
+"q": "Forma de F",
+"a": "La de E un traste más arriba con cejilla en el 1."
+}
+]
+},
+{
+"n": 6,
+"titulo": "Sonido y velocidad",
+"tema": [
+{
+"h": "Sonido",
+"p": [
+"Una vez que las notas salen, lo que diferencia una interpretación es el sonido: el volumen (matices), el color (cerca del puente más brillante, cerca de la boca más dulce) y la claridad."
+]
+},
+{
+"h": "Velocidad con método",
+"p": [
+"La velocidad no se fuerza: se construye. Se sube 5 bpm cuando el tempo anterior sale limpio tres veces y se baja 10 si falla. Practicar rápido y mal solo graba errores."
+]
+}
+],
+"fichas": [
+{
+"q": "Regla de velocidad",
+"a": "3 limpias: +5 bpm. Fallo: −10 bpm."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c01-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Postura y nombres de los dedos",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Antes de tocar, la guitarra tiene que estar quieta y cómoda sin que tú hagas fuerza. Siéntate en el borde de la silla, con banqueta bajo el pie izquierdo o un soporte. La guitarra se apoya en la pierna izquierda y el clavijero queda a la altura del hombro.",
+"Hombros sueltos, muñeca derecha recta y el antebrazo derecho apoyado en el borde de la guitarra. Si notas tensión en el cuello o en los hombros, algo está mal colocado.",
+"Los dedos tienen nombre. Mano izquierda: 1 índice, 2 medio, 3 anular, 4 meñique (el pulgar no se numera). Mano derecha: p pulgar, i índice, m medio, a anular. Saldrán en todas las tablaturas."
+],
+"ejercicio": "2 minutos sentado con la guitarra, sin tocar, comprobando hombros, muñeca derecha recta y codo apoyado. El metrónomo no suena: solo cuenta el tiempo.",
+"criterio": "2 minutos sin notar tensión en hombros ni cuello.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"mudo": true,
+"dur": 120
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Encorvarse hacia la guitarra para ver el mástil.",
+"Levantar el hombro derecho al apoyar el brazo."
+],
+"consejos": [
+"Pon una alarma a los 2 minutos y revisa los hombros cada vez."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Una buena postura evita tensiones y hace que los dedos lleguen solos. En guitarra clásica: sentado al borde de la silla, la guitarra apoyada en la pierna izquierda (con un reposapiés o un soporte), el mástil subiendo hacia el hombro izquierdo, en unos 45°."
+},
+{
+"t": "tabla",
+"cab": [
+"Parte",
+"Cómo debe estar"
+],
+"filas": [
+[
+"Espalda",
+"Recta pero relajada; la guitarra viene a ti, no tú a la guitarra"
+],
+[
+"Hombros",
+"Sueltos y a la misma altura"
+],
+[
+"Muñeca derecha",
+"Casi recta, sin doblarse hacia abajo"
+],
+[
+"Pulgar izquierdo",
+"Detrás del mástil, a la altura del dedo 2"
+],
+[
+"Codos",
+"Sin pegarlos al cuerpo"
+]
+]
+},
+{
+"t": "h",
+"x": "Los nombres de los dedos"
+},
+{
+"t": "tabla",
+"cab": [
+"Mano derecha",
+"Letra",
+"Mano izquierda",
+"Número"
+],
+"filas": [
+[
+"Pulgar",
+"**p**",
+"Índice",
+"**1**"
+],
+[
+"Índice",
+"**i**",
+"Medio",
+"**2**"
+],
+[
+"Medio",
+"**m**",
+"Anular",
+"**3**"
+],
+[
+"Anular",
+"**a**",
+"Meñique",
+"**4**"
+]
+],
+"x": "Así aparecen en las partituras: letras para la derecha, números para la izquierda."
+},
+{
+"t": "nota",
+"x": "Durante el ejercicio de 2 minutos, recorre el cuerpo de arriba abajo: cuello, hombros, codos, muñecas. Si algo aprieta, suéltalo."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "En una partitura ves una **m** encima de una nota. ¿Qué dedo es?",
+"ops": [
+"Medio de la mano derecha",
+"Meñique",
+"Dedo 3 de la izquierda"
+],
+"ok": 0
+},
+{
+"x": "Y un **4** junto a una nota:",
+"ops": [
+"Meñique de la izquierda",
+"Anular de la derecha",
+"4.ª cuerda"
+],
+"ok": 0,
+"por": "Ojo: un número dentro de un círculo es la cuerda; sin círculo, el dedo."
+}
+]
+}
+]
+},
+{
+"id": "c01-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "El pulgar en cuerdas al aire",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"El pulgar (p) toca las cuerdas graves: 6, 5 y 4. Ataca de lado, con piel y un poco de uña, hacia abajo y hacia delante, como si empujara la cuerda hacia la siguiente.",
+"«Al aire» significa sin pisar nada con la mano izquierda. En la tablatura el 0 es cuerda al aire; la línea de abajo es la 6ª cuerda.",
+"El fallo típico es que suene también la cuerda de al lado: el pulgar tiene que salir limpio."
+],
+"ejercicio": "4 pulsaciones por cuerda (6, 5 y 4), una por clic, a 60 bpm. Cada intento son 3 compases.",
+"criterio": "3 vueltas seguidas sin que suene otra cuerda.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 3,
+"tab": {
+"npb": 1,
+"notas": [
+"6-0:p",
+"6-0:p",
+"6-0:p",
+"6-0:p",
+"5-0:p",
+"5-0:p",
+"5-0:p",
+"5-0:p",
+"4-0:p",
+"4-0:p",
+"4-0:p",
+"4-0:p"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"mas": {
+"fondo": [
+"El pulgar se mueve desde su base (la articulación junto a la muñeca), no doblando la punta."
+],
+"errores": [
+"Tocar con la yema de lleno: suena sordo y arrastra otra cuerda."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "El pulgar (**p**) toca las cuerdas graves (6.ª, 5.ª y 4.ª). Se mueve desde la base, hacia abajo y un poco hacia fuera, y queda apoyado en la cuerda siguiente o en el aire."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+0
+],
+[
+5,
+0
+],
+[
+4,
+0
+],
+[
+5,
+0
+]
+],
+"x": "Pulgar en cuerdas al aire: Mi – La – Re – La.",
+"dedos": [
+"p",
+"p",
+"p",
+"p"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Las tres cuerdas graves",
+"tipo": "trastes",
+"notas": [
+[
+6,
+0
+],
+[
+5,
+0
+],
+[
+4,
+0
+]
+],
+"paso": 0.7
+},
+{
+"t": "Una nota por pulso a 60 bpm",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0,
+40
+],
+[
+1,
+45
+],
+[
+2,
+50
+],
+[
+3,
+45
+]
+]
+}
+]
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 3,
+"marcas": [
+{
+"c": 6,
+"f": 0,
+"x": "Mi"
+},
+{
+"c": 5,
+"f": 0,
+"x": "La"
+},
+{
+"c": 4,
+"f": 0,
+"x": "Re"
+}
+],
+"x": "Las cuerdas del pulgar."
+},
+{
+"t": "nota",
+"x": "Si suena otra cuerda, el pulgar está entrando demasiado. Toca con la punta, en diagonal, no de lleno."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "mastil",
+"pide": [
+{
+"x": "Toca la **6.ª cuerda al aire**.",
+"c": 6,
+"f": 0
+},
+{
+"x": "Ahora la **5.ª**.",
+"c": 5,
+"f": 0
+},
+{
+"x": "Y la **4.ª**.",
+"c": 4,
+"f": 0
+}
+],
+"desde": 0,
+"hasta": 3
+}
+]
+},
+{
+"id": "c01-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "Pulsación tirando con i y m",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"«Tirando» significa que el dedo, después de pulsar, sube hacia la palma sin tocar la cuerda vecina. Es la pulsación de los arpegios.",
+"Alternar es no repetir nunca el mismo dedo dos veces seguidas: i-m-i-m. Debajo de la tablatura ves qué dedo toca cada nota.",
+"Las dos notas tienen que sonar igual de fuertes: el medio suele sonar más que el índice."
+],
+"ejercicio": "Cuerda 1 al aire, i-m-i-m, una nota por clic a 60 bpm, durante 1 minuto.",
+"criterio": "1 minuto sin repetir dedo y con todas las notas igual de fuertes.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"dur": 60,
+"tab": {
+"npb": 1,
+"notas": [
+"1-0:i",
+"1-0:m",
+"1-0:i",
+"1-0:m"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"fondo": [
+"La alternancia i-m permite tocar rápido sin cansarse, igual que se camina alternando piernas."
+],
+"errores": [
+"Repetir dedo al cambiar de cuerda.",
+"Mover toda la mano en lugar de solo los dedos."
+],
+"consejos": [
+"Grábate: si oyes «fuerte-débil, fuerte-débil», un dedo empuja más que el otro."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Tirando** es la pulsación básica: el dedo empuja la cuerda hacia dentro y sale por encima de la siguiente, sin tocarla. Se alternan **i** y **m** como al caminar: nunca el mismo dedo dos veces."
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+0
+],
+[
+1,
+0
+],
+[
+1,
+0
+],
+[
+1,
+0
+]
+],
+"x": "Primera cuerda: i – m – i – m.",
+"dedos": [
+"i",
+"m",
+"i",
+"m"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "i-m a 60 bpm, una nota por pulso",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+64
+],
+[
+1,
+64
+],
+[
+2,
+64
+],
+[
+3,
+64
+],
+[
+4,
+64
+],
+[
+5,
+64
+],
+[
+6,
+64
+],
+[
+7,
+64
+]
+]
+}
+]
+},
+{
+"t": "nota",
+"x": "Las dos notas tienen que sonar **igual de fuertes**. Si una suena más, ese dedo empuja más: grábate y escucha."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿Qué orden es correcto?",
+"ops": [
+"i m i m",
+"i i m m",
+"m m i i"
+],
+"ok": 0,
+"por": "Siempre alternando."
+},
+{
+"x": "Al tirar, ¿el dedo toca la cuerda de al lado?",
+"ops": [
+"No: pasa por encima",
+"Sí: se apoya en ella"
+],
+"ok": 0
+}
+]
+}
+]
+},
+{
+"id": "c01-1.4",
+"nivel": 1,
+"num": "1.4",
+"titulo": "Pulsación apoyando",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"«Apoyando» significa que el dedo, después de pulsar, se queda apoyado en la cuerda siguiente (la más grave). Da el sonido más lleno: es el de las melodías.",
+"Se practica en las cuerdas 1, 2 y 3, siempre alternando i-m."
+],
+"ejercicio": "Igual que la 1.3 pero apoyando: 1 minuto en la cuerda 1, otro en la 2 y otro en la 3, a 60 bpm.",
+"criterio": "Notas iguales en volumen en las 3 cuerdas a 60 bpm.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"dur": 60,
+"tab": {
+"npb": 1,
+"notas": [
+"1-0:i",
+"1-0:m",
+"1-0:i",
+"1-0:m"
+]
+}
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Cuerda 1",
+"n": 1,
+"tab": {
+"npb": 1,
+"notas": [
+"1-0:i",
+"1-0:m",
+"1-0:i",
+"1-0:m"
+]
+}
+},
+{
+"t": "Cuerda 2",
+"n": 1,
+"tab": {
+"npb": 1,
+"notas": [
+"2-0:i",
+"2-0:m",
+"2-0:i",
+"2-0:m"
+]
+}
+},
+{
+"t": "Cuerda 3",
+"n": 1,
+"tab": {
+"npb": 1,
+"notas": [
+"3-0:i",
+"3-0:m",
+"3-0:i",
+"3-0:m"
+]
+}
+}
+]
+},
+"mas": {
+"errores": [
+"Apoyar en la cuerda de arriba (la más aguda) en vez de en la siguiente grave."
+],
+"consejos": [
+"Alterna una vuelta tirando y otra apoyando para notar la diferencia de sonido."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Apoyando**: el dedo pulsa y se queda apoyado en la cuerda siguiente (la más grave). Da un sonido más lleno y fuerte: se usa para destacar la melodía."
+},
+{
+"t": "tabla",
+"cab": [
+"Pulsación",
+"Dónde acaba el dedo",
+"Para qué"
+],
+"filas": [
+[
+"Tirando",
+"En el aire",
+"Arpegios, acompañamiento"
+],
+[
+"Apoyando",
+"En la cuerda siguiente",
+"Melodías, notas que deben destacar"
+]
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Primera cuerda apoyando, i-m",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0,
+64
+],
+[
+1,
+64
+],
+[
+2,
+64
+],
+[
+3,
+64
+]
+]
+},
+{
+"t": "Pasando por las 3 primeras cuerdas",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+64
+],
+[
+1,
+64
+],
+[
+2,
+59
+],
+[
+3,
+59
+],
+[
+4,
+55
+],
+[
+5,
+55
+],
+[
+6,
+59
+],
+[
+7,
+64
+]
+]
+}
+]
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+0
+],
+[
+1,
+0
+],
+[
+2,
+0
+],
+[
+2,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"dedos": [
+"i",
+"m",
+"i",
+"m",
+"i",
+"m"
+]
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "Quieres que se oiga la melodía por encima del acompañamiento. ¿Qué pulsación usas?",
+"ops": [
+"Apoyando",
+"Tirando"
+],
+"ok": 0
+}
+]
+}
+]
+},
+{
+"id": "c01-1.5",
+"nivel": 1,
+"num": "1.5",
+"titulo": "Repaso del nivel 1",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Repaso: el pulgar en la 6ª y después i-m en la 1ª, cuatro notas cada uno. El cambio de dedo no puede retrasar el pulso."
+],
+"ejercicio": "p en cuerda 6 (4 notas) y luego i-m en cuerda 1 (4 notas), alternando, a 60 bpm durante 2 minutos.",
+"criterio": "2 minutos sin parar.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"dur": 120,
+"tab": {
+"npb": 1,
+"notas": [
+"6-0:p",
+"6-0:p",
+"6-0:p",
+"6-0:p",
+"1-0:i",
+"1-0:m",
+"1-0:i",
+"1-0:m"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Todo junto: pulgar en las graves y i-m en las agudas, con la postura relajada."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+0
+],
+[
+1,
+0
+],
+[
+5,
+0
+],
+[
+1,
+0
+],
+[
+4,
+0
+],
+[
+1,
+0
+]
+],
+"x": "Pulgar y dedos alternando.",
+"dedos": [
+"p",
+"i",
+"p",
+"m",
+"p",
+"i"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Así suena a 60 bpm",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+40
+],
+[
+1,
+64
+],
+[
+2,
+45
+],
+[
+3,
+64
+],
+[
+4,
+50
+],
+[
+5,
+64
+],
+[
+6,
+45
+],
+[
+7,
+64
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c01-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "Presionar una nota limpia",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Para que una nota pisada suene limpia: la yema justo detrás del traste (no encima ni en medio de la casilla), el pulgar detrás del mástil a la altura del dedo 2 y solo la fuerza justa.",
+"Regla fácil: traste 1 con el dedo 1, traste 2 con el 2, traste 3 con el 3 y traste 4 con el 4. Los números pequeños de arriba son el dedo de la mano izquierda.",
+"Si la nota vibra o suena apagada, acerca el dedo al traste antes de apretar más."
+],
+"ejercicio": "Cuerda 1, trastes 1-2-3-4 con los dedos 1-2-3-4, una nota por clic a 50 bpm. Cada intento son 4 vueltas.",
+"criterio": "4 vueltas sin notas sucias.",
+"p": {
+"bpm": 50,
+"ts": "4/4",
+"compases": 4,
+"tab": {
+"npb": 1,
+"notas": [
+"1-1:i@1",
+"1-2:m@2",
+"1-3:i@3",
+"1-4:m@4"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"fondo": [
+"Cuanto más cerca del traste, menos fuerza hace falta y menos trastea la nota."
+],
+"errores": [
+"Pisar en el centro del espacio entre trastes.",
+"Uñas largas en la mano izquierda: impiden pisar con la punta."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "Para que una nota pisada suene limpia: pisa **justo detrás del traste** (no encima ni en el centro), con la punta del dedo y la uña corta, y con la fuerza mínima para que no trastee."
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 5,
+"marcas": [
+{
+"c": 1,
+"f": 1,
+"x": "1"
+},
+{
+"c": 1,
+"f": 2,
+"x": "2"
+},
+{
+"c": 1,
+"f": 3,
+"x": "3"
+},
+{
+"c": 1,
+"f": 4,
+"x": "4"
+}
+],
+"x": "Un dedo por traste: el 1 en el traste 1, el 2 en el 2…"
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+4
+]
+],
+"x": "Fa – Fa♯ – Sol – Sol♯ en la 1.ª cuerda.",
+"dedos": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Las cuatro notas",
+"tipo": "trastes",
+"notas": [
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+4
+]
+],
+"paso": 0.7
+}
+]
+},
+{
+"t": "nota",
+"x": "Prueba la fuerza justa: pisa muy suave y ve aumentando hasta que deje de zumbar. Esa es la presión correcta."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "mastil",
+"pide": [
+{
+"x": "Toca el traste del **dedo 3** en la 1.ª cuerda.",
+"c": 1,
+"f": 3
+},
+{
+"x": "Ahora el del **dedo 1**.",
+"c": 1,
+"f": 1
+}
+],
+"desde": 0,
+"hasta": 5
+}
+]
+},
+{
+"id": "c01-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "La araña: 1-2-3-4 en todas las cuerdas",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"La araña coordina las dos manos: la izquierda pisa 1-2-3-4 en cada cuerda, de la 6ª a la 1ª, y vuelve 4-3-2-1 de la 1ª a la 6ª; la derecha alterna i-m todo el rato.",
+"Empieza a 50 bpm y, cuando salga, sube a 60: el intento cuenta para superarla a partir de 60."
+],
+"ejercicio": "La araña subiendo y bajando, una nota por clic, alternando i-m. Empieza a 50 bpm.",
+"criterio": "Subida y bajada completas sin parar a 60 bpm.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 12,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-2:m@2",
+"6-3:i@3",
+"6-4:m@4",
+"5-1:i@1",
+"5-2:m@2",
+"5-3:i@3",
+"5-4:m@4",
+"4-1:i@1",
+"4-2:m@2",
+"4-3:i@3",
+"4-4:m@4",
+"3-1:i@1",
+"3-2:m@2",
+"3-3:i@3",
+"3-4:m@4",
+"2-1:i@1",
+"2-2:m@2",
+"2-3:i@3",
+"2-4:m@4",
+"1-1:i@1",
+"1-2:m@2",
+"1-3:i@3",
+"1-4:m@4",
+"1-4:i@4",
+"1-3:m@3",
+"1-2:i@2",
+"1-1:m@1",
+"2-4:i@4",
+"2-3:m@3",
+"2-2:i@2",
+"2-1:m@1",
+"3-4:i@4",
+"3-3:m@3",
+"3-2:i@2",
+"3-1:m@1",
+"4-4:i@4",
+"4-3:m@3",
+"4-2:i@2",
+"4-1:m@1",
+"5-4:i@4",
+"5-3:m@3",
+"5-2:i@2",
+"5-1:m@1",
+"6-4:i@4",
+"6-3:m@3",
+"6-2:i@2",
+"6-1:m@1"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Levantar mucho los dedos entre nota y nota.",
+"Correr al subir de cuerda."
+],
+"consejos": [
+"Empieza a 50 bpm si a 60 sale sucio; la regla es limpio antes que rápido."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**La araña**: 1-2-3-4 en cada cuerda, de la 6.ª a la 1.ª, y vuelta. Es el calentamiento más usado: independiza los dedos y mide tu velocidad."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+1
+],
+[
+6,
+2
+],
+[
+6,
+3
+],
+[
+6,
+4
+],
+[
+5,
+1
+],
+[
+5,
+2
+],
+[
+5,
+3
+],
+[
+5,
+4
+],
+[
+4,
+1
+],
+[
+4,
+2
+],
+[
+4,
+3
+],
+[
+4,
+4
+]
+],
+"x": "Las tres primeras cuerdas de la subida.",
+"dedos": [
+"1",
+"2",
+"3",
+"4",
+"1",
+"2",
+"3",
+"4",
+"1",
+"2",
+"3",
+"4"
+],
+"paso": 0.4
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 5,
+"marcas": [
+{
+"c": 6,
+"f": 1,
+"x": "1"
+},
+{
+"c": 6,
+"f": 2,
+"x": "2"
+},
+{
+"c": 6,
+"f": 3,
+"x": "3"
+},
+{
+"c": 6,
+"f": 4,
+"x": "4"
+},
+{
+"c": 5,
+"f": 1,
+"x": "1"
+},
+{
+"c": 5,
+"f": 2,
+"x": "2"
+},
+{
+"c": 5,
+"f": 3,
+"x": "3"
+},
+{
+"c": 5,
+"f": 4,
+"x": "4"
+},
+{
+"c": 4,
+"f": 1,
+"x": "1"
+},
+{
+"c": 4,
+"f": 2,
+"x": "2"
+},
+{
+"c": 4,
+"f": 3,
+"x": "3"
+},
+{
+"c": 4,
+"f": 4,
+"x": "4"
+},
+{
+"c": 3,
+"f": 1,
+"x": "1"
+},
+{
+"c": 3,
+"f": 2,
+"x": "2"
+},
+{
+"c": 3,
+"f": 3,
+"x": "3"
+},
+{
+"c": 3,
+"f": 4,
+"x": "4"
+},
+{
+"c": 2,
+"f": 1,
+"x": "1"
+},
+{
+"c": 2,
+"f": 2,
+"x": "2"
+},
+{
+"c": 2,
+"f": 3,
+"x": "3"
+},
+{
+"c": 2,
+"f": 4,
+"x": "4"
+},
+{
+"c": 1,
+"f": 1,
+"x": "1"
+},
+{
+"c": 1,
+"f": 2,
+"x": "2"
+},
+{
+"c": 1,
+"f": 3,
+"x": "3"
+},
+{
+"c": 1,
+"f": 4,
+"x": "4"
+}
+],
+"x": "Las 24 notas de la araña, una por dedo y traste.",
+"etiquetas": true
+},
+{
+"t": "nota",
+"x": "Deja cada dedo puesto hasta que lo necesites en la cuerda siguiente: ahorra movimiento y gana velocidad."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "mastil",
+"pide": [
+{
+"x": "Empieza la araña: dedo 1 en la **6.ª cuerda**.",
+"c": 6,
+"f": 1
+},
+{
+"x": "Dedo 4 en la **6.ª**.",
+"c": 6,
+"f": 4
+},
+{
+"x": "Dedo 1 en la **5.ª**.",
+"c": 5,
+"f": 1
+}
+],
+"desde": 0,
+"hasta": 5
+}
+]
+},
+{
+"id": "c01-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "Dedos que se quedan puestos",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Al subir 1-2-3-4 en una cuerda, el dedo 1 se queda apoyado mientras tocan los demás; el 2, mientras tocan el 3 y el 4, etc. Solo se levantan al cambiar de cuerda.",
+"Así la mano se mueve menos y los cambios son más rápidos y limpios."
+],
+"ejercicio": "La araña de la 2.2 dejando los dedos puestos al subir de traste, a 60 bpm.",
+"criterio": "A 60 bpm sin levantar dedos antes de tiempo.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 12,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-2:m@2",
+"6-3:i@3",
+"6-4:m@4",
+"5-1:i@1",
+"5-2:m@2",
+"5-3:i@3",
+"5-4:m@4",
+"4-1:i@1",
+"4-2:m@2",
+"4-3:i@3",
+"4-4:m@4",
+"3-1:i@1",
+"3-2:m@2",
+"3-3:i@3",
+"3-4:m@4",
+"2-1:i@1",
+"2-2:m@2",
+"2-3:i@3",
+"2-4:m@4",
+"1-1:i@1",
+"1-2:m@2",
+"1-3:i@3",
+"1-4:m@4",
+"1-4:i@4",
+"1-3:m@3",
+"1-2:i@2",
+"1-1:m@1",
+"2-4:i@4",
+"2-3:m@3",
+"2-2:i@2",
+"2-1:m@1",
+"3-4:i@4",
+"3-3:m@3",
+"3-2:i@2",
+"3-1:m@1",
+"4-4:i@4",
+"4-3:m@3",
+"4-2:i@2",
+"4-1:m@1",
+"5-4:i@4",
+"5-3:m@3",
+"5-2:i@2",
+"5-1:m@1",
+"6-4:i@4",
+"6-3:m@3",
+"6-2:i@2",
+"6-1:m@1"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Mira los dedos que no tocan: si se levantan solos, baja el tempo."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Los dedos que no tocan **se quedan puestos** sobre su traste hasta que hacen falta. Así la mano no se abre y los cambios son cortos."
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+4
+],
+[
+2,
+1
+],
+[
+2,
+2
+],
+[
+2,
+3
+],
+[
+2,
+4
+]
+],
+"x": "Debajo: los dedos que deben estar apoyados en cada nota.",
+"dedos": [
+"1",
+"1+2",
+"1+2+3",
+"todos",
+"1",
+"1+2",
+"1+2+3",
+"todos"
+]
+}
+]
+},
+{
+"id": "c01-2.4",
+"nivel": 2,
+"num": "2.4",
+"titulo": "Permutaciones",
+"tipo": "pulso",
+"min": 5,
+"explicacion": [
+"Las permutaciones son las mismas cuatro notas en otro orden: 1-3-2-4, 1-4-2-3 y 2-4-1-3. Obligan a cada dedo a moverse por su cuenta (independencia).",
+"Una permutación nueva por semana: no pases a la siguiente hasta que la anterior salga."
+],
+"ejercicio": "Cada permutación en las 6 cuerdas (de la 6ª a la 1ª), una nota por clic a 60 bpm.",
+"criterio": "Cada permutación a 60 bpm, 2 vueltas sin errores.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 6,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-3:m@3",
+"6-2:i@2",
+"6-4:m@4",
+"5-1:i@1",
+"5-3:m@3",
+"5-2:i@2",
+"5-4:m@4",
+"4-1:i@1",
+"4-3:m@3",
+"4-2:i@2",
+"4-4:m@4",
+"3-1:i@1",
+"3-3:m@3",
+"3-2:i@2",
+"3-4:m@4",
+"2-1:i@1",
+"2-3:m@3",
+"2-2:i@2",
+"2-4:m@4",
+"1-1:i@1",
+"1-3:m@3",
+"1-2:i@2",
+"1-4:m@4"
+]
+}
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "1-3-2-4",
+"n": 2,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-3:m@3",
+"6-2:i@2",
+"6-4:m@4",
+"5-1:i@1",
+"5-3:m@3",
+"5-2:i@2",
+"5-4:m@4",
+"4-1:i@1",
+"4-3:m@3",
+"4-2:i@2",
+"4-4:m@4",
+"3-1:i@1",
+"3-3:m@3",
+"3-2:i@2",
+"3-4:m@4",
+"2-1:i@1",
+"2-3:m@3",
+"2-2:i@2",
+"2-4:m@4",
+"1-1:i@1",
+"1-3:m@3",
+"1-2:i@2",
+"1-4:m@4"
+]
+}
+},
+{
+"t": "1-4-2-3",
+"n": 2,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-4:m@4",
+"6-2:i@2",
+"6-3:m@3",
+"5-1:i@1",
+"5-4:m@4",
+"5-2:i@2",
+"5-3:m@3",
+"4-1:i@1",
+"4-4:m@4",
+"4-2:i@2",
+"4-3:m@3",
+"3-1:i@1",
+"3-4:m@4",
+"3-2:i@2",
+"3-3:m@3",
+"2-1:i@1",
+"2-4:m@4",
+"2-2:i@2",
+"2-3:m@3",
+"1-1:i@1",
+"1-4:m@4",
+"1-2:i@2",
+"1-3:m@3"
+]
+}
+},
+{
+"t": "2-4-1-3",
+"n": 2,
+"tab": {
+"npb": 1,
+"notas": [
+"6-2:i@2",
+"6-4:m@4",
+"6-1:i@1",
+"6-3:m@3",
+"5-2:i@2",
+"5-4:m@4",
+"5-1:i@1",
+"5-3:m@3",
+"4-2:i@2",
+"4-4:m@4",
+"4-1:i@1",
+"4-3:m@3",
+"3-2:i@2",
+"3-4:m@4",
+"3-1:i@1",
+"3-3:m@3",
+"2-2:i@2",
+"2-4:m@4",
+"2-1:i@1",
+"2-3:m@3",
+"1-2:i@2",
+"1-4:m@4",
+"1-1:i@1",
+"1-3:m@3"
+]
+}
+}
+]
+},
+"mas": {
+"consejos": [
+"Haz una permutación nueva cada día; las difíciles, más despacio."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "Las **permutaciones** cambian el orden de los dedos (1-3-2-4, 1-4-2-3…) para que cada dedo aprenda a moverse sin arrastrar a los demás."
+},
+{
+"t": "tabla",
+"cab": [
+"Permutación",
+"Dificultad"
+],
+"filas": [
+[
+"1-2-3-4",
+"La base"
+],
+[
+"1-3-2-4",
+"Media"
+],
+[
+"1-4-3-2",
+"Media"
+],
+[
+"2-4-1-3",
+"Alta"
+],
+[
+"1-3-4-2",
+"Alta"
+],
+[
+"4-2-3-1",
+"Alta"
+]
+]
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+1
+],
+[
+1,
+3
+],
+[
+1,
+2
+],
+[
+1,
+4
+]
+],
+"x": "1-3-2-4 en la 1.ª cuerda.",
+"dedos": [
+"1",
+"3",
+"2",
+"4"
+]
+}
+]
+},
+{
+"id": "c01-2.5",
+"nivel": 2,
+"num": "2.5",
+"titulo": "Repaso del nivel 2",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"La araña durante 3 minutos seguidos, ya a 70 bpm. Si una permutación te sale bien, puedes alternarla con la araña."
+],
+"ejercicio": "La araña (y una permutación si quieres) durante 3 minutos a 70 bpm.",
+"criterio": "70 bpm sin notas sucias.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"dur": 180,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-2:m@2",
+"6-3:i@3",
+"6-4:m@4",
+"5-1:i@1",
+"5-2:m@2",
+"5-3:i@3",
+"5-4:m@4",
+"4-1:i@1",
+"4-2:m@2",
+"4-3:i@3",
+"4-4:m@4",
+"3-1:i@1",
+"3-2:m@2",
+"3-3:i@3",
+"3-4:m@4",
+"2-1:i@1",
+"2-2:m@2",
+"2-3:i@3",
+"2-4:m@4",
+"1-1:i@1",
+"1-2:m@2",
+"1-3:i@3",
+"1-4:m@4",
+"1-4:i@4",
+"1-3:m@3",
+"1-2:i@2",
+"1-1:m@1",
+"2-4:i@4",
+"2-3:m@3",
+"2-2:i@2",
+"2-1:m@1",
+"3-4:i@4",
+"3-3:m@3",
+"3-2:i@2",
+"3-1:m@1",
+"4-4:i@4",
+"4-3:m@3",
+"4-2:i@2",
+"4-1:m@1",
+"5-4:i@4",
+"5-3:m@3",
+"5-2:i@2",
+"5-1:m@1",
+"6-4:i@4",
+"6-3:m@3",
+"6-2:i@2",
+"6-1:m@1"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "La araña completa a 70 bpm, subiendo y bajando, sin notas sucias."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "70 bpm, una nota por pulso",
+"tipo": "ritmo",
+"bpm": 70,
+"ts": "4/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0,
+41
+],
+[
+1,
+42
+],
+[
+2,
+43
+],
+[
+3,
+44
+],
+[
+4,
+46
+],
+[
+5,
+47
+],
+[
+6,
+48
+],
+[
+7,
+49
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c01-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "Qué es un arpegio",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Un arpegio es tocar las notas de un acorde una tras otra en vez de a la vez. Es la base de Cavatina y de Romance.",
+"Cada dedo de la mano derecha tiene su cuerda: p en el bajo (aquí la 6ª), i en la 3ª, m en la 2ª y a en la 1ª. La mano no se mueve: solo los dedos."
+],
+"ejercicio": "Cuerdas al aire p-i-m-a, una nota por clic a 60 bpm, durante 2 minutos.",
+"criterio": "2 minutos sin equivocar cuerda.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"dur": 120,
+"tab": {
+"npb": 1,
+"notas": [
+"6-0:p",
+"3-0:i",
+"2-0:m",
+"1-0:a"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"fondo": [
+"Que cada dedo tenga su cuerda permite tocar arpegios sin mirar la mano derecha."
+],
+"errores": [
+"Mover la mano derecha de una cuerda a otra en vez de dejarla quieta."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "Un **arpegio** es un acorde tocado nota a nota. En la guitarra clásica cada dedo tiene su cuerda: **p** en el bajo, **i** en la 3.ª, **m** en la 2.ª y **a** en la 1.ª."
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 3,
+"marcas": [
+{
+"c": 6,
+"f": 0,
+"x": "p"
+},
+{
+"c": 3,
+"f": 0,
+"x": "i"
+},
+{
+"c": 2,
+"f": 0,
+"x": "m"
+},
+{
+"c": 1,
+"f": 0,
+"x": "a"
+}
+],
+"x": "Cada dedo de la mano derecha, en su cuerda."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"x": "p – i – m – a sobre Em.",
+"dedos": [
+"p",
+"i",
+"m",
+"a"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "p-i-m-a sobre Em",
+"tipo": "trastes",
+"notas": [
+[
+6,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"paso": 0.5
+},
+{
+"t": "Y el acorde entero",
+"tipo": "trastes",
+"notas": [
+[
+6,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"junto": true
+}
+]
+},
+{
+"t": "acordes",
+"lista": [
+"Em"
+],
+"x": "Em: todas las cuerdas al aire salvo la 5.ª y la 4.ª."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "mastil",
+"pide": [
+{
+"x": "¿Qué cuerda toca el dedo **m**? Tócala.",
+"c": 2,
+"f": 0
+},
+{
+"x": "¿Y el **i**?",
+"c": 3,
+"f": 0
+},
+{
+"x": "¿Y el **a**?",
+"c": 1,
+"f": 0
+}
+],
+"desde": 0,
+"hasta": 3
+}
+]
+},
+{
+"id": "c01-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "p-i-m-a-m-i",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"El patrón de ida y vuelta: p-i-m-a sube y m-i baja. Son 6 notas: caben en un compás de 3/4 tocando dos notas por clic (corcheas).",
+"Primero al aire y después sobre Mi menor (Em). En Em las cuerdas 3, 2 y 1 siguen al aire: solo cambia que la mano izquierda pisa las cuerdas 5 y 4 en el traste 2 (mira el diagrama)."
+],
+"ejercicio": "El patrón al aire a 60 bpm y después sobre Em a 70 bpm.",
+"criterio": "A 70 bpm sobre Em, 8 vueltas.",
+"p": {
+"bpm": 60,
+"ts": "3/4",
+"compases": 4,
+"tab": {
+"npb": 2,
+"notas": [
+"6-0:p",
+"3-0:i",
+"2-0:m",
+"1-0:a",
+"2-0:m",
+"3-0:i"
+]
+}
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Al aire, 4 compases a 60 bpm",
+"bpm": 60,
+"compases": 4,
+"n": 1
+},
+{
+"t": "Sobre Em, 8 compases a 70 bpm",
+"bpm": 70,
+"compases": 8,
+"acordes": [
+"Em"
+],
+"n": 1
+}
+]
+},
+"mas": {
+"consejos": [
+"Cuenta en voz alta «1-y-2-y-3-y»: dos notas por pulso."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**p-i-m-a-m-i**: sube y baja, seis notas que en 3/4 son dos por pulso. Es la base de muchísimas piezas."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+],
+[
+2,
+0
+],
+[
+3,
+0
+]
+],
+"dedos": [
+"p",
+"i",
+"m",
+"a",
+"m",
+"i"
+],
+"paso": 0.33
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "En 3/4 a 60 bpm",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "3/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0.0,
+40
+],
+[
+0.5,
+55
+],
+[
+1.0,
+59
+],
+[
+1.5,
+64
+],
+[
+2.0,
+59
+],
+[
+2.5,
+55
+],
+[
+3.0,
+40
+],
+[
+3.5,
+55
+],
+[
+4.0,
+59
+],
+[
+4.5,
+64
+],
+[
+5.0,
+59
+],
+[
+5.5,
+55
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c01-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "Arpegio en tresillos (patrón de Romance)",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Tresillo = 3 notas por cada clic del metrónomo (lo viste en el Curso 2, lección 2.4).",
+"Romance es p-a-m-i en tresillos: el pulgar y el anular tocan A LA VEZ en la primera nota del tresillo (el bajo y la melodía), y luego m e i. En la tablatura, las dos notas a la vez están en la misma columna.",
+"Di en voz alta «1-si-llo, 2-si-llo, 3-si-llo»: el número cae con p+a."
+],
+"ejercicio": "Cuerdas al aire: p con a a la vez, luego m e i, en tresillos a 50 bpm, 8 compases de 3/4.",
+"criterio": "8 compases a 50 bpm con las 3 notas iguales.",
+"p": {
+"bpm": 50,
+"ts": "3/4",
+"compases": 8,
+"tab": {
+"npb": 3,
+"notas": [
+"6-0:p+1-0:a",
+"2-0:m",
+"3-0:i",
+"6-0:p+1-0:a",
+"2-0:m",
+"3-0:i",
+"6-0:p+1-0:a",
+"2-0:m",
+"3-0:i"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Correr la tercera nota del tresillo.",
+"Pulsar el bajo después de la melodía: suenan a la vez."
+],
+"consejos": [
+"Practica primero solo los tresillos en cuerdas al aire."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Romance** se toca en **tresillos**: tres notas por pulso (a-m-i), con el bajo del pulgar en el primer pulso. La melodía va en la 1.ª cuerda con el anular."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+0
+],
+[
+1,
+7
+]
+],
+[
+2,
+0
+],
+[
+3,
+0
+],
+[
+1,
+7
+],
+[
+2,
+0
+],
+[
+3,
+0
+],
+[
+1,
+7
+],
+[
+2,
+0
+],
+[
+3,
+0
+]
+],
+"x": "Primer compás de Romance: melodía Si (1.ª cuerda, traste 7) y las cuerdas 2 y 3 al aire.",
+"dedos": [
+"p+a",
+"m",
+"i",
+"a",
+"m",
+"i",
+"a",
+"m",
+"i"
+],
+"paso": 0.3
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Tresillos a 50 bpm (1-si-llo)",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "3/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0.0,
+71
+],
+[
+0.3333333333333333,
+59
+],
+[
+0.6666666666666666,
+55
+],
+[
+1.0,
+71
+],
+[
+1.3333333333333333,
+59
+],
+[
+1.6666666666666667,
+55
+],
+[
+2.0,
+71
+],
+[
+2.3333333333333335,
+59
+],
+[
+2.6666666666666665,
+55
+],
+[
+0,
+40
+]
+]
+}
+]
+},
+{
+"t": "nota",
+"x": "Cuenta «**1**-si-llo, **2**-si-llo, **3**-si-llo»: las tres notas iguales, sin correr la tercera."
+}
+]
+},
+{
+"id": "c01-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "Destacar la melodía",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"En Romance la melodía va en el anular (a). Para que se oiga por encima del acompañamiento, a toca apoyando (más fuerte) y m e i tocan tirando (más suave).",
+"Grábate con el móvil y escúchate: desde fuera se nota mucho más si la melodía destaca."
+],
+"ejercicio": "El patrón de la 3.3 con a apoyando y m-i tirando, 8 compases a 50 bpm. Grábalo.",
+"criterio": "En la grabación del móvil se distingue claramente la melodía.",
+"p": {
+"bpm": 50,
+"ts": "3/4",
+"compases": 8,
+"tab": {
+"npb": 3,
+"notas": [
+"6-0:p+1-0:a",
+"2-0:m",
+"3-0:i",
+"6-0:p+1-0:a",
+"2-0:m",
+"3-0:i",
+"6-0:p+1-0:a",
+"2-0:m",
+"3-0:i"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Exagera al principio: melodía forte, acompañamiento pianísimo."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "En el arpegio de Romance la melodía (la nota del **a**) debe oírse por encima de las otras dos. Se consigue tocando el **a apoyando** y **i, m tirando** y más suaves."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Todas iguales",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "3/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0.0,
+71
+],
+[
+0.3333333333333333,
+59
+],
+[
+0.6666666666666666,
+55
+],
+[
+1.0,
+71
+],
+[
+1.3333333333333333,
+59
+],
+[
+1.6666666666666667,
+55
+],
+[
+2.0,
+71
+],
+[
+2.3333333333333335,
+59
+],
+[
+2.6666666666666665,
+55
+]
+]
+},
+{
+"t": "Melodía destacada (la primera de cada grupo, más fuerte)",
+"tipo": "ritmo",
+"bpm": 50,
+"ts": "3/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0.0,
+71,
+1.0
+],
+[
+0.3333333333333333,
+59,
+0.35
+],
+[
+0.6666666666666666,
+55,
+0.35
+],
+[
+1.0,
+71,
+1.0
+],
+[
+1.3333333333333333,
+59,
+0.35
+],
+[
+1.6666666666666667,
+55,
+0.35
+],
+[
+2.0,
+71,
+1.0
+],
+[
+2.3333333333333335,
+59,
+0.35
+],
+[
+2.6666666666666665,
+55,
+0.35
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "c01-3.5",
+"nivel": 3,
+"num": "3.5",
+"titulo": "Cambiar de acorde sin cortar el arpegio",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Al cambiar de acorde el sonido no debe cortarse. El truco: levanta solo los dedos que cambian y en el último momento (la última nota del compás puede ir al aire).",
+"Em ↔ Am: en Am el bajo pasa a la 5ª cuerda y se pisan la 3ª (traste 2) y la 2ª (traste 1). Mira los diagramas."
+],
+"ejercicio": "p-i-m-a-m-i: un compás en Em y otro en Am, alternando, a 50 bpm, 8 compases.",
+"criterio": "8 cambios seguidos sin hueco en el sonido.",
+"p": {
+"bpm": 50,
+"ts": "3/4",
+"compases": 8,
+"acordes": [
+"Em",
+"Am"
+],
+"tab": {
+"npb": 2,
+"notas": [
+"6-0:p",
+"3-0:i",
+"2-0:m",
+"1-0:a",
+"2-0:m",
+"3-0:i",
+"5-0:p",
+"3-2:i@2",
+"2-1:m@1",
+"1-0:a",
+"2-1:m@1",
+"3-2:i@2"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Busca el dedo que no cambia entre los dos acordes y no lo levantes."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "Cambiar de acorde **sin cortar** el arpegio: el bajo del acorde nuevo tiene que llegar justo en el 1. Prepara los dedos durante las últimas notas del compás anterior."
+},
+{
+"t": "acordes",
+"lista": [
+"Em",
+"Am"
+],
+"x": "Em y Am: el dedo 2 se queda en la 4.ª cuerda… y los otros se mueven."
+},
+{
+"t": "tab",
+"notas": [
+[
+6,
+0
+],
+[
+3,
+0
+],
+[
+2,
+0
+],
+[
+1,
+0
+],
+[
+5,
+0
+],
+[
+3,
+2
+],
+[
+2,
+1
+],
+[
+1,
+0
+]
+],
+"x": "Em → Am con p-i-m-a.",
+"dedos": [
+"p",
+"i",
+"m",
+"a",
+"p",
+"i",
+"m",
+"a"
+],
+"paso": 0.45
+}
+]
+},
+{
+"id": "c01-3.6",
+"nivel": 3,
+"num": "3.6",
+"titulo": "Repaso del nivel 3",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Los 8 primeros compases de Romance juntan todo el nivel: tresillos, melodía destacada y cambios de acorde. Usa tu partitura (pestaña Piezas)."
+],
+"ejercicio": "Los 8 primeros compases de Romance a 50 bpm.",
+"criterio": "3 veces seguidas sin parar.",
+"p": {
+"bpm": 50,
+"ts": "3/4",
+"compases": 8,
+"pieza": "romance",
+"piezaNombre": "Romance"
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Romance, la parte A, con todo lo aprendido: postura, tresillos iguales, melodía destacada y cambios sin cortes."
+}
+]
+},
+{
+"id": "c01-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "Ligado ascendente (hammer-on)",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Un ligado ascendente (h) es tocar una nota y hacer sonar la siguiente solo con el golpe del dedo izquierdo, sin volver a pulsar con la derecha.",
+"El dedo cae como un martillo, rápido y justo detrás del traste. En la tablatura, el arco con «h» une las dos notas."
+],
+"ejercicio": "Cuerda 1: 0→2 (dedo 2) y 1→3 (dedos 1 y 3), a 60 bpm.",
+"criterio": "La segunda nota suena casi igual de fuerte que la primera.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 4,
+"tab": {
+"npb": 1,
+"notas": [
+"1-0:i",
+"1-2@2^h",
+"1-1:m@1",
+"1-3@3^h"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Caer con poca fuerza: la nota casi no suena.",
+"Caer lejos del traste."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Ligado ascendente** (hammer-on): tocas una nota con la mano derecha y la siguiente la produce la izquierda **martilleando** el traste con fuerza, sin volver a pulsar."
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+0
+],
+[
+1,
+2
+],
+[
+1,
+1
+],
+[
+1,
+3
+]
+],
+"x": "0 → 2 ligado, 1 → 3 ligado. La «h» o un arco indican el ligado.",
+"dedos": [
+"i",
+"h",
+"m",
+"h"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Con ligado",
+"tipo": "trastes",
+"notas": [
+[
+1,
+0
+],
+[
+1,
+2
+]
+],
+"paso": 0.35
+},
+{
+"t": "Sin ligado (dos pulsaciones)",
+"tipo": "trastes",
+"notas": [
+[
+1,
+0
+],
+[
+1,
+2
+]
+],
+"paso": 0.5
+}
+]
+}
+]
+},
+{
+"id": "c01-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Ligado descendente (pull-off)",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"En el ligado descendente (p) el dedo sale de la cuerda tirando un poco hacia abajo (hacia el suelo), como si la pellizcara: así suena la nota de debajo sin pulsar con la derecha.",
+"Si solo levantas el dedo, la nota se apaga."
+],
+"ejercicio": "Cuerda 1: 2→0 y 3→1, a 60 bpm. Cada intento son 10 ligados.",
+"criterio": "10 seguidos sin que se apague el sonido.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 5,
+"tab": {
+"npb": 1,
+"notas": [
+"1-2:i@2",
+"1-0^p",
+"1-3:m@3",
+"1-1@1^p"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Levantar el dedo hacia arriba en vez de tirar hacia el suelo."
+],
+"consejos": [
+"Pon antes el dedo de la nota de llegada."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Ligado descendente** (pull-off): el dedo que pisa **tira de la cuerda** hacia abajo al soltarla, como si la pulsara, y suena la nota de debajo."
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+2
+],
+[
+1,
+0
+],
+[
+1,
+3
+],
+[
+1,
+1
+]
+],
+"x": "2 → 0 y 3 → 1.",
+"dedos": [
+"i",
+"p.o.",
+"m",
+"p.o."
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Ligado descendente",
+"tipo": "trastes",
+"notas": [
+[
+1,
+2
+],
+[
+1,
+0
+]
+],
+"paso": 0.35
+}
+]
+}
+]
+},
+{
+"id": "c01-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "Ligados combinados",
+"tipo": "pulso",
+"min": 3,
+"explicacion": [
+"Ahora los dos ligados seguidos con un solo ataque de la mano derecha: 0-2-0 y 1-3-1. Solo se pulsa la primera nota de cada grupo."
+],
+"ejercicio": "0-2-0 y 1-3-1 en la cuerda 1, con un solo ataque cada grupo, a 60 bpm durante 2 minutos.",
+"criterio": "A 60 bpm, 2 minutos.",
+"p": {
+"bpm": 60,
+"ts": "3/4",
+"dur": 120,
+"tab": {
+"npb": 1,
+"notas": [
+"1-0:i",
+"1-2@2^h",
+"1-0^p",
+"1-1:m@1",
+"1-3@3^h",
+"1-1@1^p"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Ligados ascendentes y descendentes seguidos: 0-2-0, 1-3-1… La segunda y tercera nota salen solo de la mano izquierda."
+},
+{
+"t": "tab",
+"notas": [
+[
+1,
+0
+],
+[
+1,
+2
+],
+[
+1,
+0
+],
+[
+1,
+1
+],
+[
+1,
+3
+],
+[
+1,
+1
+]
+],
+"dedos": [
+"i",
+"h",
+"p",
+"m",
+"h",
+"p"
+]
+}
+]
+},
+{
+"id": "c01-4.4",
+"nivel": 4,
+"num": "4.4",
+"titulo": "Repaso del nivel 4",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Un pasaje de Cavatina con ligados. Elige en tu partitura un trozo de 2 a 4 compases que tenga ligados (pestaña Piezas) y tócalo despacio."
+],
+"ejercicio": "El pasaje elegido de Cavatina a tempo lento (40 bpm o menos si hace falta).",
+"criterio": "3 veces seguidas a tempo lento.",
+"p": {
+"bpm": 40,
+"ts": "4/4",
+"compases": 4,
+"pieza": "cavatina",
+"piezaNombre": "Cavatina"
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Cavatina, compases lentos: arpegios, ligados y cambios. Usa Piezas para tener la partitura delante."
+}
+]
+},
+{
+"id": "c01-5.1",
+"nivel": 5,
+"num": "5.1",
+"titulo": "Media cejilla",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"En la cejilla el dedo 1 pisa varias cuerdas a la vez. En la media cejilla son 2 o 3 cuerdas.",
+"La presión sale del peso del brazo (que cuelga hacia el suelo), no de apretar con el pulgar. El dedo va recto y un poco girado hacia su lado del hueso."
+],
+"ejercicio": "Media cejilla en el traste 5, cuerdas 1 a 3, arpegio i-m-a en tresillos a 50 bpm. Cada intento son 12 arpegios.",
+"criterio": "Las 3 notas suenan limpias 10 veces seguidas.",
+"p": {
+"bpm": 50,
+"ts": "4/4",
+"compases": 3,
+"tab": {
+"npb": 3,
+"notas": [
+"3-5:i@1",
+"2-5:m@1",
+"1-5:a@1"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"errores": [
+"Apretar con el pulgar: duele y cansa."
+],
+"consejos": [
+"Tira un poco del brazo hacia ti: esa es la fuerza de la cejilla."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Media cejilla**: el dedo 1 pisa varias cuerdas a la vez (aquí las 3 primeras en el traste 5). La fuerza sale de **apoyar el peso del brazo**, no de apretar con el pulgar."
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 7,
+"marcas": [
+{
+"c": 1,
+"f": 5,
+"x": "1"
+},
+{
+"c": 2,
+"f": 5,
+"x": "1"
+},
+{
+"c": 3,
+"f": 5,
+"x": "1"
+}
+],
+"x": "Dedo 1 tumbado sobre las cuerdas 1, 2 y 3 en el traste 5."
+},
+{
+"t": "tab",
+"notas": [
+[
+3,
+5
+],
+[
+2,
+5
+],
+[
+1,
+5
+]
+],
+"dedos": [
+"i",
+"m",
+"a"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Las tres notas",
+"tipo": "trastes",
+"notas": [
+[
+3,
+5
+],
+[
+2,
+5
+],
+[
+1,
+5
+]
+],
+"paso": 0.6
+}
+]
+},
+{
+"t": "nota",
+"x": "Usa el lado del dedo (hacia el pulgar), que es más duro, y colócalo muy cerca del traste."
+}
+]
+},
+{
+"id": "c01-5.2",
+"nivel": 5,
+"num": "5.2",
+"titulo": "Cejilla completa",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Las 6 cuerdas pisadas con el dedo 1 en el traste 5. Se tocan una a una para encontrar la que no suena: se corrige girando un poco el dedo o subiendo el codo, no apretando más."
+],
+"ejercicio": "Cejilla en el traste 5, las 6 cuerdas una a una (de la 6ª a la 1ª), a 50 bpm.",
+"criterio": "6 notas limpias, 5 veces seguidas.",
+"p": {
+"bpm": 50,
+"ts": "4/4",
+"compases": 2,
+"tab": {
+"npb": 1,
+"notas": [
+"6-5:p@1",
+"5-5:p@1",
+"4-5:p@1",
+"3-5:i@1",
+"2-5:m@1",
+"1-5:a@1",
+"-",
+"-"
+]
+}
+},
+"c": {
+"modo": "limpias",
+"n": 5
+},
+"mas": {
+"consejos": [
+"Si una cuerda no suena, mueve el dedo un poco arriba o abajo, no aprietes más."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Cejilla completa**: las 6 cuerdas. Comprueba cuerda a cuerda cuál no suena y ajusta la posición del dedo, no la fuerza."
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 7,
+"marcas": [
+{
+"c": 1,
+"f": 5,
+"x": "1"
+},
+{
+"c": 2,
+"f": 5,
+"x": "1"
+},
+{
+"c": 3,
+"f": 5,
+"x": "1"
+},
+{
+"c": 4,
+"f": 5,
+"x": "1"
+},
+{
+"c": 5,
+"f": 5,
+"x": "1"
+},
+{
+"c": 6,
+"f": 5,
+"x": "1"
+}
+],
+"x": "Cejilla en el traste 5."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Cuerda a cuerda",
+"tipo": "trastes",
+"notas": [
+[
+6,
+5
+],
+[
+5,
+5
+],
+[
+4,
+5
+],
+[
+3,
+5
+],
+[
+2,
+5
+],
+[
+1,
+5
+]
+],
+"paso": 0.45
+}
+]
+}
+]
+},
+{
+"id": "c01-5.3",
+"nivel": 5,
+"num": "5.3",
+"titulo": "Acorde con cejilla: Fa mayor (F)",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Fa mayor (F) es el primer acorde con cejilla completa: dedo 1 en el traste 1 sobre las 6 cuerdas y los dedos 3, 4 y 2 como en el diagrama.",
+"Se toca en el 1, se mantiene 4 tiempos, se suelta y se vuelve a poner antes del siguiente 1. Lo que se mide es la rapidez al ponerlo."
+],
+"ejercicio": "F en el traste 1: rasgueo en el 1, mantener 4 tiempos y soltar, a 50 bpm durante 8 compases.",
+"criterio": "Poner F en menos de 1 tiempo, 8 veces seguidas.",
+"p": {
+"bpm": 50,
+"ts": "4/4",
+"compases": 8,
+"acordes": [
+"F"
+],
+"partitura": "w"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Practica poner y quitar F sin tocar: la mano aprende la forma."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "**Fa mayor (F)**: cejilla en el traste 1 más la forma de E con los dedos 2, 3 y 4. Es el acorde con cejilla más temido y el más útil."
+},
+{
+"t": "acordes",
+"lista": [
+"E",
+"F"
+],
+"x": "F es la forma de E un traste más arriba, con la cejilla haciendo de «cejuela»."
+},
+{
+"t": "mastil",
+"desde": 0,
+"hasta": 4,
+"marcas": [
+{
+"c": 6,
+"f": 1,
+"x": "1"
+},
+{
+"c": 5,
+"f": 3,
+"x": "3"
+},
+{
+"c": 4,
+"f": 3,
+"x": "4"
+},
+{
+"c": 3,
+"f": 2,
+"x": "2"
+},
+{
+"c": 2,
+"f": 1,
+"x": "1"
+},
+{
+"c": 1,
+"f": 1,
+"x": "1"
+}
+],
+"x": "Fa mayor: dónde va cada dedo.",
+"sonarMarcas": true
+},
+{
+"t": "nota",
+"x": "Primero pon la forma de E con los dedos 2-3-4 un traste más arriba, y después tumba el 1."
+}
+]
+},
+{
+"id": "c01-5.4",
+"nivel": 5,
+"num": "5.4",
+"titulo": "Repaso del nivel 5",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"La segunda parte de Romance usa cejilla: juntas el arpegio en tresillos y la cejilla. Usa tu partitura (pestaña Piezas)."
+],
+"ejercicio": "8 compases de la segunda parte de Romance a 50 bpm.",
+"criterio": "8 compases a 50 bpm sin cortes.",
+"p": {
+"bpm": 50,
+"ts": "3/4",
+"compases": 8,
+"pieza": "romance",
+"piezaNombre": "Romance"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repaso"
+},
+{
+"t": "p",
+"x": "Romance, parte B: las cejillas en contexto. Sin cortes al poner y quitar la cejilla."
+}
+]
+},
+{
+"id": "c01-6.1",
+"nivel": 6,
+"num": "6.1",
+"titulo": "Matices",
+"tipo": "pulso",
+"min": 4,
+"explicacion": [
+"Los matices son el volumen: piano (p, suave), forte (f, fuerte) y crescendo (ir subiendo poco a poco).",
+"La app te marca en cada compás qué matiz toca. Grábate: los matices se oyen mejor desde fuera."
+],
+"ejercicio": "El arpegio de la 3.2: 4 compases piano, 4 forte y 4 subiendo (crescendo), a 60 bpm.",
+"criterio": "La diferencia se oye en una grabación.",
+"p": {
+"bpm": 60,
+"ts": "3/4",
+"compases": 12,
+"tab": {
+"npb": 2,
+"notas": [
+"6-0:p",
+"3-0:i",
+"2-0:m",
+"1-0:a",
+"2-0:m",
+"3-0:i"
+]
+},
+"rotulos": [
+"piano",
+"piano",
+"piano",
+"piano",
+"forte",
+"forte",
+"forte",
+"forte",
+"crescendo",
+"crescendo",
+"crescendo",
+"crescendo"
+]
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"mas": {
+"consejos": [
+"Para el forte, toca un poco más cerca del puente; para el piano, cerca de la boca."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "p",
+"x": "Los **matices** son el volumen: **p** (piano, suave) y **f** (forte, fuerte), y el paso de uno a otro (crescendo, diminuendo). Dan vida a la pieza."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Piano (p)",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "3/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0.0,
+71,
+0.3
+],
+[
+0.3333333333333333,
+59,
+0.3
+],
+[
+0.6666666666666666,
+55,
+0.3
+],
+[
+1.0,
+71,
+0.3
+],
+[
+1.3333333333333333,
+59,
+0.3
+],
+[
+1.6666666666666667,
+55,
+0.3
+],
+[
+2.0,
+71,
+0.3
+],
+[
+2.3333333333333335,
+59,
+0.3
+],
+[
+2.6666666666666665,
+55,
+0.3
+]
+]
+},
+{
+"t": "Forte (f)",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "3/4",
+"compases": 1,
+"golpes": [],
+"notas": [
+[
+0.0,
+71,
+1.0
+],
+[
+0.3333333333333333,
+59,
+1.0
+],
+[
+0.6666666666666666,
+55,
+1.0
+],
+[
+1.0,
+71,
+1.0
+],
+[
+1.3333333333333333,
+59,
+1.0
+],
+[
+1.6666666666666667,
+55,
+1.0
+],
+[
+2.0,
+71,
+1.0
+],
+[
+2.3333333333333335,
+59,
+1.0
+],
+[
+2.6666666666666665,
+55,
+1.0
+]
+]
+},
+{
+"t": "Crescendo (de p a f)",
+"tipo": "ritmo",
+"bpm": 60,
+"ts": "3/4",
+"compases": 2,
+"golpes": [],
+"notas": [
+[
+0.0,
+71,
+0.25
+],
+[
+0.3333333333333333,
+59,
+0.29
+],
+[
+0.6666666666666666,
+55,
+0.33
+],
+[
+1.0,
+71,
+0.37
+],
+[
+1.3333333333333333,
+59,
+0.41000000000000003
+],
+[
+1.6666666666666667,
+55,
+0.45
+],
+[
+2.0,
+71,
+0.49
+],
+[
+2.3333333333333335,
+59,
+0.53
+],
+[
+2.6666666666666665,
+55,
+0.5700000000000001
+],
+[
+3.0,
+71,
+0.61
+],
+[
+3.3333333333333335,
+59,
+0.65
+],
+[
+3.6666666666666665,
+55,
+0.69
+],
+[
+4.0,
+71,
+0.73
+],
+[
+4.333333333333333,
+59,
+0.77
+],
+[
+4.666666666666667,
+55,
+0.81
+],
+[
+5.0,
+71,
+0.85
+],
+[
+5.333333333333333,
+59,
+0.89
+],
+[
+5.666666666666667,
+55,
+0.93
+]
+]
+}
+]
+},
+{
+"t": "tabla",
+"cab": [
+"Signo",
+"Significa"
+],
+"filas": [
+[
+"pp",
+"Muy suave"
+],
+[
+"p",
+"Suave"
+],
+[
+"mf",
+"Medio fuerte"
+],
+[
+"f",
+"Fuerte"
+],
+[
+"< (crescendo)",
+"Ir subiendo"
+],
+[
+"> (diminuendo)",
+"Ir bajando"
+]
+]
+}
+]
+},
+{
+"id": "c01-6.2",
+"nivel": 6,
+"num": "6.2",
+"titulo": "Velocidad con método",
+"tipo": "pulso",
+"min": 6,
+"explicacion": [
+"Para ganar velocidad sin perder limpieza se usa la regla del Curso 2: 3 veces limpias → +5 bpm; un fallo → mantener; dos fallos seguidos → −10 bpm.",
+"La app aplica la regla sola para cada ejercicio y guarda el tempo de un día para otro."
+],
+"ejercicio": "La araña y el arpegio p-i-m-a-m-i, aplicando la regla cada día.",
+"criterio": "90 bpm en la araña y 80 bpm en p-i-m-a-m-i.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"compases": 12,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-2:m@2",
+"6-3:i@3",
+"6-4:m@4",
+"5-1:i@1",
+"5-2:m@2",
+"5-3:i@3",
+"5-4:m@4",
+"4-1:i@1",
+"4-2:m@2",
+"4-3:i@3",
+"4-4:m@4",
+"3-1:i@1",
+"3-2:m@2",
+"3-3:i@3",
+"3-4:m@4",
+"2-1:i@1",
+"2-2:m@2",
+"2-3:i@3",
+"2-4:m@4",
+"1-1:i@1",
+"1-2:m@2",
+"1-3:i@3",
+"1-4:m@4",
+"1-4:i@4",
+"1-3:m@3",
+"1-2:i@2",
+"1-1:m@1",
+"2-4:i@4",
+"2-3:m@3",
+"2-2:i@2",
+"2-1:m@1",
+"3-4:i@4",
+"3-3:m@3",
+"3-2:i@2",
+"3-1:m@1",
+"4-4:i@4",
+"4-3:m@3",
+"4-2:i@2",
+"4-1:m@1",
+"5-4:i@4",
+"5-3:m@3",
+"5-2:i@2",
+"5-1:m@1",
+"6-4:i@4",
+"6-3:m@3",
+"6-2:i@2",
+"6-1:m@1"
+]
+}
+},
+"c": {
+"modo": "metodoP",
+"pasos": [
+{
+"t": "La araña",
+"desde": 60,
+"meta": 90,
+"ts": "4/4",
+"compases": 12,
+"tab": {
+"npb": 1,
+"notas": [
+"6-1:i@1",
+"6-2:m@2",
+"6-3:i@3",
+"6-4:m@4",
+"5-1:i@1",
+"5-2:m@2",
+"5-3:i@3",
+"5-4:m@4",
+"4-1:i@1",
+"4-2:m@2",
+"4-3:i@3",
+"4-4:m@4",
+"3-1:i@1",
+"3-2:m@2",
+"3-3:i@3",
+"3-4:m@4",
+"2-1:i@1",
+"2-2:m@2",
+"2-3:i@3",
+"2-4:m@4",
+"1-1:i@1",
+"1-2:m@2",
+"1-3:i@3",
+"1-4:m@4",
+"1-4:i@4",
+"1-3:m@3",
+"1-2:i@2",
+"1-1:m@1",
+"2-4:i@4",
+"2-3:m@3",
+"2-2:i@2",
+"2-1:m@1",
+"3-4:i@4",
+"3-3:m@3",
+"3-2:i@2",
+"3-1:m@1",
+"4-4:i@4",
+"4-3:m@3",
+"4-2:i@2",
+"4-1:m@1",
+"5-4:i@4",
+"5-3:m@3",
+"5-2:i@2",
+"5-1:m@1",
+"6-4:i@4",
+"6-3:m@3",
+"6-2:i@2",
+"6-1:m@1"
+]
+}
+},
+{
+"t": "p-i-m-a-m-i",
+"desde": 60,
+"meta": 80,
+"ts": "3/4",
+"compases": 8,
+"tab": {
+"npb": 2,
+"notas": [
+"6-0:p",
+"3-0:i",
+"2-0:m",
+"1-0:a",
+"2-0:m",
+"3-0:i"
+]
+}
+}
+]
+},
+"mas": {
+"consejos": [
+"La app lleva la cuenta: sigue sus tempos y no te los saltes."
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "p",
+"x": "Velocidad **con método**: sube 5 bpm solo cuando el tempo anterior sale limpio 3 veces; si fallas, baja 10. Así nunca practicas errores."
+},
+{
+"t": "tabla",
+"cab": [
+"Si…",
+"Entonces"
+],
+"filas": [
+[
+"3 limpias seguidas",
+"+5 bpm"
+],
+[
+"Fallo",
+"−10 bpm"
+],
+[
+"Llegas a la meta",
+"Ejercicio superado"
+]
+]
+}
+]
+}
+],
+"glosario": [
+{
+"t": "Postura",
+"d": "Forma de sentarse y sujetar la guitarra para tocar sin tensión.",
+"lec": "c01-1.1"
+},
+{
+"t": "p i m a",
+"d": "Nombres de los dedos de la mano derecha: pulgar, índice, medio y anular.",
+"lec": "c01-1.1"
+},
+{
+"t": "Tirando",
+"d": "Pulsación en la que el dedo pasa por encima de la cuerda siguiente.",
+"lec": "c01-1.3"
+},
+{
+"t": "Apoyando",
+"d": "Pulsación en la que el dedo se queda en la cuerda siguiente; más volumen.",
+"lec": "c01-1.4"
+},
+{
+"t": "Trastear",
+"d": "Zumbido de una nota mal pisada.",
+"lec": "c01-2.1"
+},
+{
+"t": "Araña",
+"d": "Ejercicio 1-2-3-4 en todas las cuerdas.",
+"lec": "c01-2.2"
+},
+{
+"t": "Permutación",
+"d": "Orden distinto de los dedos para independizarlos.",
+"lec": "c01-2.4"
+},
+{
+"t": "Arpegio",
+"d": "Acorde tocado nota a nota.",
+"lec": "c01-3.1"
+},
+{
+"t": "Tresillo",
+"d": "Tres notas en un pulso.",
+"lec": "c01-3.3"
+},
+{
+"t": "Ligado ascendente",
+"d": "Hammer-on: la nota la produce la mano izquierda al caer.",
+"lec": "c01-4.1"
+},
+{
+"t": "Ligado descendente",
+"d": "Pull-off: la nota la produce la mano izquierda al tirar de la cuerda.",
+"lec": "c01-4.2"
+},
+{
+"t": "Cejilla",
+"d": "El dedo 1 tumbado pisando varias cuerdas.",
+"lec": "c01-5.1"
+},
+{
+"t": "Matices",
+"d": "Volumen de la música: p, f, crescendo…",
+"lec": "c01-6.1"
+}
+]
+}

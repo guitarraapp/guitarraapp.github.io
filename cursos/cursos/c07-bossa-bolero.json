@@ -1,0 +1,1824 @@
+{
+"id": "c07",
+"num": 7,
+"titulo": "Bossa nova y bolero",
+"corto": "Bossa y bolero",
+"objetivo": "Acompañar boleros y bossas clásicas con sus acordes «de color» y su ritmo de pulgar independiente. 5 niveles y 20 lecciones: primero los acordes nuevos con ritmo sencillo, después el ritmo con acordes ya conocidos y, al final, las dos cosas juntas.",
+"requisitos": "Curso 5 nivel 2 (pulgar independiente), Curso 4 nivel 5 (cejilla) y Curso 9 nivel 2 (qué es una séptima). Es el curso más exigente: conviene dejarlo para después de los anteriores.",
+"rutina": "Con la guitarra, 15-20 minutos: un minuto de cambios con los acordes de séptima y el patrón de la lección, primero con la app y después solo con el metrónomo.",
+"comoSeUsa": [
+"Cada lección tiene pasos: Mira y escucha, Prueba tú y Tócalo.",
+"Los acordes con un número romano (Dm7 (V)) son formas cerradas: el número es el traste donde se ponen.",
+"La bossa tiene un patrón de dos compases: el cursor recorre las 16 casillas. «La app toca conmigo» lo toca con la guitarra de la app.",
+"Vienen dos canciones inventadas para practicar: «Bossa de la terraza» y «Bolero de la luna»."
+],
+"niveles": [
+{
+"n": 1,
+"titulo": "Acordes de séptima (de uno en uno)",
+"tema": [
+{
+"h": "Acordes «de color»",
+"p": [
+"La bossa nova y el bolero se reconocen al instante por sus acordes: casi nunca son tríadas simples (C, Am), sino acordes de cuatro notas, con séptima. Esa cuarta nota es la que da el color: suave y soñador en el maj7, melancólico en el m7, tenso y con ganas de moverse en el 7.",
+"Ya sabes del Curso 9 (nivel 2) qué es una séptima. Aquí se trata de ponerla en la guitarra y de oírla: primero las formas abiertas, de una en una o de dos en dos, con el minuto de cambios."
+]
+},
+{
+"h": "Los tres tipos",
+"p": [
+"Séptima mayor (Cmaj7): acorde mayor + la nota medio tono por debajo de la octava. Suena suave, abierto, «de bossa». Menor séptima (Am7): acorde menor + séptima menor. Suena tranquilo, algo triste. Séptima de dominante (G7): acorde mayor + séptima menor. Suena tenso: pide resolver en otro acorde, casi siempre una quinta más abajo (G7 → C).",
+"Una buena forma de aprenderlos es compararlos con el acorde sin séptima: C, Cmaj7 y C7 seguidos. En la lección 1.1 la app te los toca al azar."
+]
+},
+{
+"h": "El II-V-I",
+"p": [
+"La progresión base del jazz y de la bossa es el II-V-I: en Do, Dm7 – G7 – Cmaj7. El II se aleja, el V crea tensión y el I resuelve. La verás en este curso en todas las versiones: con formas abiertas, con formas móviles, con ritmo de bossa y con bolero."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel distinguirás de oído mayor, maj7 y 7, tendrás seis acordes de séptima abiertos (Am7, Dm7, Cmaj7, Fmaj7, G7, E7) y encadenarás el II-V-I en Do."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué color tiene un acorde maj7?",
+"a": "Suave, abierto, soñador."
+},
+{
+"q": "¿Y un 7 (dominante)?",
+"a": "Tenso: pide resolver en otro acorde."
+},
+{
+"q": "¿Y un m7?",
+"a": "Tranquilo, algo melancólico."
+},
+{
+"q": "¿Qué es el II-V-I en Do?",
+"a": "Dm7 – G7 – Cmaj7."
+},
+{
+"q": "¿Qué diferencia hay entre Cmaj7 y C7?",
+"a": "La séptima: mayor (Si) en Cmaj7, menor (Si♭) en C7."
+}
+]
+},
+{
+"n": 2,
+"titulo": "Acordes móviles sin cuerdas al aire",
+"tema": [
+{
+"h": "Por qué sin cuerdas al aire",
+"p": [
+"Los acordes abiertos dejan sonar cuerdas al aire que no siempre encajan en un acorde de cuatro notas. En la bossa se usan formas cerradas, sin cuerdas al aire, de cuatro cuerdas como mucho: suenan compactas, se pueden apagar soltando la presión y, sobre todo, se mueven por el mástil.",
+"Igual que las formas con cejilla del Curso 4, una misma forma da cualquier acorde de su tipo según el traste: solo hay que saber dónde está la raíz (en la 6.ª o en la 5.ª cuerda)."
+]
+},
+{
+"h": "Las formas del curso",
+"p": [
+"m7 con raíz en la 5.ª (dedos 1-3-1-2): Bm7 en el traste 2, Cm7 en el 3, Dm7 en el 5. maj7 con raíz en la 6.ª y en la 5.ª, y 7 con raíz en la 6.ª y en la 5.ª, todas sin la 1.ª cuerda o con ella apagada. La 5.ª o la 6.ª que no lleva la raíz se apaga con un dedo que la roza.",
+"Con estas seis formas tienes cualquier II-V-I en cualquier tono."
+]
+},
+{
+"h": "Moverse poco",
+"p": [
+"La gracia de tener dos formas de cada acorde es elegir la que está más cerca del anterior: Dm7 en el traste 5 (raíz en la 5.ª), G7 en el traste 3 (raíz en la 6.ª) y Cmaj7 en el traste 3 (raíz en la 5.ª) están a dos trastes uno de otro. Las voces se mueven poco y el acompañamiento suena «ligado», como un pianista."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás el II-V-I en Do con formas móviles sin saltos de más de tres trastes."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Por qué se usan formas sin cuerdas al aire?",
+"a": "Suenan compactas, se pueden apagar y se mueven por el mástil."
+},
+{
+"q": "¿Dónde está la raíz de la forma m7 del curso?",
+"a": "En la 5.ª cuerda, bajo el dedo 1."
+},
+{
+"q": "¿Qué es «moverse poco»?",
+"a": "Elegir la forma más cercana al acorde anterior."
+}
+]
+},
+{
+"n": 3,
+"titulo": "El ritmo de bossa nova",
+"tema": [
+{
+"h": "Un latido y una síncopa",
+"p": [
+"La bossa nova (Brasil, finales de los 50) se acompaña con dos capas que van a la vez: el pulgar, que toca el bajo en el 1 y el 3 como un latido que no se para nunca, y los dedos i-m-a, pinzados, que tocan el acorde en síncopa, entre los golpes del pulgar, siguiendo un patrón fijo que dura dos compases.",
+"Es la aplicación más exigente del pulgar independiente del Curso 5. Por eso se aprende por separado: pulgar solo, dedos solos con palmas, y después juntos, muy despacio."
+]
+},
+{
+"h": "El patrón de dos compases",
+"p": [
+"Contando corcheas, los dedos tocan en el 1, en la «y» del 2 y en el 4 del primer compás, y en la «y» del 1 y el 3 del segundo… En la app el patrón se ve entero, con sus 16 casillas, y suena con el cursor. Lo importante es memorizarlo como una frase: «tan, ta-ta, tan… ta-tan».",
+"El pulgar alterna la raíz y otra nota grave del acorde (P), igual que en el Travis."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel acompañarás el II-V-I con ritmo de bossa a 90 bpm."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Dónde toca el pulgar en la bossa?",
+"a": "En el 1 y el 3 (o en cada pulso), sin pararse."
+},
+{
+"q": "¿Cuánto dura el patrón de los dedos?",
+"a": "Dos compases."
+},
+{
+"q": "¿Cómo tocan los dedos?",
+"a": "i-m-a pinzados, en síncopa, entre los golpes del pulgar."
+}
+]
+},
+{
+"n": 4,
+"titulo": "El bolero",
+"tema": [
+{
+"h": "El bolero con los dedos",
+"p": [
+"En el Curso 4 (lección 4.4) tocaste el bolero rasgueado. Aquí se toca con los dedos, como lo acompaña un trío de boleros: el pulgar en el 1 y el 3 y los dedos pinzados en el resto del compás con la figura de «corchea con puntillo»: un golpe largo y uno corto que empuja hacia el pulso siguiente.",
+"La armonía típica está en menor, con séptimas de dominante: Am – Dm – E7 – Am. El E7 es el V que vuelve a La menor."
+]
+},
+{
+"h": "El bajo que camina",
+"p": [
+"El adorno más característico del bolero es el bajo de paso: al final de un acorde, el pulgar toca dos o tres notas seguidas que llevan al bajo del acorde siguiente (de La a Re: La, Si, Do, Re). Une los acordes como una pequeña melodía grave."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel acompañarás un bolero en La menor con el ritmo de dedos y bajos de paso."
+]
+}
+],
+"fichas": [
+{
+"q": "Ritmo de bolero con los dedos",
+"a": "Pulgar en el 1 y el 3; dedos con corchea con puntillo en el resto."
+},
+{
+"q": "¿Qué es un bajo de paso?",
+"a": "Notas del pulgar que unen el bajo de un acorde con el del siguiente."
+},
+{
+"q": "Progresión típica de bolero en La menor",
+"a": "Am – Dm – E7 – Am."
+}
+]
+},
+{
+"n": 5,
+"titulo": "Repertorio",
+"tema": [
+{
+"h": "Boleros y bossas clásicas",
+"p": [
+"El último nivel aplica todo a canciones: un bolero clásico y una bossa clásica de tu cancionero, estudiadas con el método del Curso 3 y pasadas a la app en Canciones con su patrón. Para practicar antes, la app trae dos canciones inventadas con la misma armonía típica: «Bolero de la luna» y «Bossa de la terraza».",
+"Por último, acompañarte cantando: la voz y el pulgar independiente a la vez son la prueba final de este curso, el más exigente de todos."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el curso tocarás un bolero y una bossa enteros a tempo, y uno de ellos cantando."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Con qué método se estudian las canciones del nivel 5?",
+"a": "El del Curso 3: secciones, compases difíciles, tres limpias y tempo."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c07-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Qué añade una séptima",
+"tipo": "test",
+"min": 8,
+"explicacion": [
+"Un acorde de séptima suma una cuarta nota a la tríada: la séptima. Según cuál sea, el color cambia: maj7 suena suave y abierto, m7 tranquilo y algo triste, y 7 tenso, con ganas de ir a otro acorde.",
+"Escucha C, Cmaj7 y C7 seguidos: la diferencia está en la nota de arriba. En Cmaj7 es Si (medio tono por debajo de Do), en C7 es Si♭ (un tono por debajo).",
+"La app te toca al azar un acorde mayor, maj7 o 7 sobre varias raíces, arpegiado y luego junto, y tú dices cuál es."
+],
+"ejercicio": "Escuchar C, Cmaj7 y C7 y reconocerlos de oído sobre varias raíces.",
+"criterio": "4 de 5 bien de oído.",
+"p": {
+"gen": "septimas"
+},
+"c": {
+"modo": "quiz",
+"n": 5,
+"pct": 80
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"C",
+"Cmaj7",
+"C7"
+],
+"x": "Mayor, séptima mayor y séptima."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "C",
+"tipo": "acordeG",
+"a": "C"
+},
+{
+"t": "Cmaj7",
+"tipo": "acordeG",
+"a": "Cmaj7"
+},
+{
+"t": "C7",
+"tipo": "acordeG",
+"a": "C7"
+}
+],
+"x": "Escucha la nota de arriba."
+},
+{
+"t": "acordes",
+"lista": [
+"Am",
+"Am7"
+],
+"x": "Y la menor con séptima: Am7 suena más relajado que Am."
+},
+{
+"t": "nota",
+"x": "Truco: maj7 = suave; 7 = tenso, quiere moverse."
+}
+],
+"mas": {
+"fondo": [
+"El 7 se llama «de dominante» porque se forma sobre el V grado, el que domina y pide volver al I."
+],
+"consejos": [
+"Canta la nota de arriba de cada acorde: así distinguirás las séptimas."
+]
+}
+},
+{
+"id": "c07-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "Am7 y Dm7",
+"tipo": "cronometro",
+"min": 10,
+"explicacion": [
+"Am7 es Am quitando el dedo 3: la 3.ª cuerda suena al aire (Sol, la séptima). Dm7 usa solo las 4 cuerdas agudas con el dedo 1 haciendo media cejilla en el traste 1 de la 2.ª y la 1.ª.",
+"Comprueba cada uno cuerda a cuerda. En Dm7 la media cejilla del dedo 1 tiene que apretar bien las dos cuerdas.",
+"Minuto de cambios Am7 ↔ Dm7: meta, 25."
+],
+"ejercicio": "Cada acorde cuerda a cuerda hasta que suene limpio; después, minutos de cambios Am7 ↔ Dm7.",
+"criterio": "25 cambios por minuto Am7 ↔ Dm7.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "Am7 ↔ Dm7",
+"acordes": [
+"Am7",
+"Dm7"
+],
+"obj": 25
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Am7",
+"Dm7"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Am7",
+"tipo": "acordeG",
+"a": "Am7"
+},
+{
+"t": "Dm7",
+"tipo": "acordeG",
+"a": "Dm7"
+}
+]
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"Am7",
+"Dm7",
+"Am7",
+"Dm7"
+],
+"bpm": 70,
+"x": "Un golpe por pulso, cambiando cada compás."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto Am7 ↔ Dm7. Meta: 25."
+}
+],
+"mas": {
+"errores": [
+"Tocar la 6.ª o la 5.ª en Dm7."
+]
+}
+},
+{
+"id": "c07-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "Cmaj7 y Fmaj7",
+"tipo": "cronometro",
+"min": 10,
+"explicacion": [
+"Cmaj7 es C quitando el dedo 1: la 2.ª cuerda suena al aire (Si, la séptima mayor). Fmaj7 es la F fácil que ya conoces: xx3210.",
+"Los dos suenan «a bossa» solos: tócalos despacio y escucha.",
+"Minuto de cambios Cmaj7 ↔ Fmaj7: meta, 25."
+],
+"ejercicio": "Cada acorde cuerda a cuerda hasta que suene limpio; después, minutos de cambios Cmaj7 ↔ Fmaj7.",
+"criterio": "25 cambios por minuto Cmaj7 ↔ Fmaj7.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "Cmaj7 ↔ Fmaj7",
+"acordes": [
+"Cmaj7",
+"Fmaj7"
+],
+"obj": 25
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Cmaj7",
+"Fmaj7"
+]
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Cmaj7",
+"tipo": "acordeG",
+"a": "Cmaj7"
+},
+{
+"t": "Fmaj7",
+"tipo": "acordeG",
+"a": "Fmaj7"
+}
+]
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"Cmaj7",
+"Fmaj7",
+"Cmaj7",
+"Fmaj7"
+],
+"bpm": 70,
+"x": "Un golpe por pulso, cambiando cada compás."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto Cmaj7 ↔ Fmaj7. Meta: 25."
+}
+],
+"mas": {
+"consejos": [
+"El dedo 3 pasa de la 5.ª (Cmaj7) a la 4.ª cuerda (Fmaj7) en el mismo traste."
+]
+}
+},
+{
+"id": "c07-1.4",
+"nivel": 1,
+"num": "1.4",
+"titulo": "G7 y E7",
+"tipo": "cronometro",
+"min": 10,
+"explicacion": [
+"G7: como G pero con el dedo 1 en la 1.ª cuerda, traste 1 (Fa, la séptima). E7: como E quitando el dedo 3 (la 4.ª suena al aire, Re).",
+"G7 → Cmaj7 es una resolución V → I: escucha cómo la tensión de G7 se relaja en Cmaj7.",
+"Minuto de cambios G7 ↔ Cmaj7: meta, 25. Practica también E7 → Am."
+],
+"ejercicio": "Cada acorde cuerda a cuerda hasta que suene limpio; después, minutos de cambios G7 ↔ Cmaj7.",
+"criterio": "25 cambios por minuto G7 ↔ Cmaj7.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "G7 ↔ Cmaj7",
+"acordes": [
+"G7",
+"Cmaj7"
+],
+"obj": 25
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"G7",
+"Cmaj7"
+]
+},
+{
+"t": "acordes",
+"lista": [
+"E7",
+"Am"
+],
+"x": "E7 → Am: la misma resolución en La menor."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "G7",
+"tipo": "acordeG",
+"a": "G7"
+},
+{
+"t": "Cmaj7",
+"tipo": "acordeG",
+"a": "Cmaj7"
+}
+]
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"G7",
+"Cmaj7",
+"G7",
+"Cmaj7"
+],
+"bpm": 70,
+"x": "Un golpe por pulso, cambiando cada compás."
+},
+{
+"t": "paso",
+"x": "Para tocar"
+},
+{
+"t": "p",
+"x": "Un minuto G7 ↔ Cmaj7. Meta: 25."
+}
+],
+"mas": {
+"fondo": [
+"E7 → Am es el V → I de La menor: lo usarás en el bolero."
+]
+}
+},
+{
+"id": "c07-1.5",
+"nivel": 1,
+"num": "1.5",
+"titulo": "Repaso: el II-V-I",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El II-V-I en Do: Dm7 – G7 – Cmaj7 (dos compases de Cmaj7), en negras, 8 vueltas a 60 bpm.",
+"Escucha el camino: Dm7 se aleja, G7 tensa y Cmaj7 descansa. Es la progresión explicada en el Curso 9 (5.3).",
+"Cambia en el pulso 4 dejando sonar las cuerdas al aire si hace falta."
+],
+"ejercicio": "Dm7 – G7 – Cmaj7 – Cmaj7 en negras, 8 vueltas (32 compases) a 60 bpm.",
+"criterio": "8 vueltas a 60 bpm, 2 veces.",
+"p": {
+"bpm": 60,
+"patron": "negras",
+"acordes": [
+"Dm7",
+"G7",
+"Cmaj7",
+"Cmaj7"
+],
+"compases": 32
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"Dm7",
+"G7",
+"Cmaj7",
+"Cmaj7"
+],
+"bpm": 60,
+"x": "II – V – I – I."
+},
+{
+"t": "paso",
+"x": "Prueba tú"
+},
+{
+"t": "reto",
+"tipo": "elige",
+"pide": [
+{
+"x": "¿Qué acorde es el V del II-V-I en Do?",
+"ops": [
+"G7",
+"Dm7",
+"Cmaj7"
+],
+"ok": 0,
+"por": "G7 es el V: el acorde de tensión."
+}
+]
+}
+],
+"mas": {
+"fondo": [
+"Casi todos los estándares de jazz y de bossa están hechos de cadenas de II-V-I en distintos tonos."
+]
+}
+},
+{
+"id": "c07-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "La forma m7 con bajo en la 5.ª",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"La forma m7 cerrada: dedo 1 en la 5.ª cuerda (raíz) y haciendo cejilla en la 2.ª, dedo 3 en la 4.ª dos trastes más arriba y dedo 2 en la 3.ª un traste por encima del 1. La 6.ª y la 1.ª no suenan.",
+"Movida por el mástil da cualquier acorde menor con séptima: en el traste 2 Bm7, en el 3 Cm7, en el 5 Dm7, en el 7 Em7.",
+"Tócala limpia en tres trastes distintos, cuerda a cuerda, y apaga las que no deben sonar rozándolas."
+],
+"ejercicio": "La forma m7 en los trastes 2, 3 y 5 (Bm7, Cm7, Dm7).",
+"criterio": "Limpia en 3 trastes distintos.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Bm7 en el traste 2, cuerda a cuerda, limpio",
+"Cm7 en el traste 3, limpio",
+"Dm7 en el traste 5, limpio",
+"La 6.ª y la 1.ª no suenan al rasguear"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Bm7 (II)",
+"Cm7 (III)",
+"Dm7 (V)"
+],
+"x": "La misma forma en tres trastes. El número romano es el traste."
+},
+{
+"t": "nota",
+"x": "La raíz está bajo el dedo 1 en la 5.ª cuerda: sabiendo sus notas (Curso 9) encuentras cualquier m7."
+}
+],
+"mas": {
+"errores": [
+"Dejar sonar la 1.ª cuerda al aire."
+]
+}
+},
+{
+"id": "c07-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "Las formas maj7 y 7",
+"tipo": "tarea",
+"min": 15,
+"explicacion": [
+"Cuatro formas más, sin cuerdas al aire: maj7 con raíz en la 6.ª (Gmaj7 en el traste 3) y en la 5.ª (Cmaj7 en el 3); 7 con raíz en la 6.ª (G7 en el 3) y en la 5.ª (C7 en el 3).",
+"Las de raíz en la 6.ª apagan la 5.ª con el dedo de la raíz (que la roza) y la 1.ª con la yema de los dedos. Las de raíz en la 5.ª apagan la 6.ª con la punta del dedo 1.",
+"Comprueba cada una cuerda a cuerda y rasguea solo las que suenan."
+],
+"ejercicio": "Las cuatro formas limpias: Gmaj7 (III), Cmaj7 (III), G7 (III) y C7 (III).",
+"criterio": "Las cuatro formas limpias.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Gmaj7 con raíz en la 6.ª, limpia",
+"Cmaj7 con raíz en la 5.ª, limpia",
+"G7 con raíz en la 6.ª, limpia",
+"C7 con raíz en la 5.ª, limpia"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Gmaj7 (III)",
+"G7 (III)"
+],
+"x": "Raíz en la 6.ª."
+},
+{
+"t": "acordes",
+"lista": [
+"Cmaj7 (III)",
+"C7 (III)"
+],
+"x": "Raíz en la 5.ª."
+},
+{
+"t": "nota",
+"x": "De maj7 a 7 solo cambia un dedo: la séptima baja un traste."
+}
+]
+},
+{
+"id": "c07-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "Moverse poco",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El II-V-I en Do con formas móviles, eligiendo siempre la más cercana: Dm7 en el traste 5 (raíz en la 5.ª), G7 en el 3 (raíz en la 6.ª) y Cmaj7 en el 3 (raíz en la 5.ª). Ningún salto pasa de dos trastes.",
+"Escucha cómo las notas agudas casi no se mueven: es lo que hace sonar «ligado» un acompañamiento de bossa.",
+"En negras, 8 vueltas a 60 bpm."
+],
+"ejercicio": "Dm7 (V) – G7 (III) – Cmaj7 (III) en negras, 8 vueltas a 60 bpm.",
+"criterio": "8 vueltas a 60 bpm, 2 veces.",
+"p": {
+"bpm": 60,
+"patron": "negras",
+"acordes": [
+"Dm7 (V)",
+"G7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)"
+],
+"compases": 32
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "acordes",
+"lista": [
+"Dm7 (V)",
+"G7 (III)",
+"Cmaj7 (III)"
+],
+"x": "Tres formas a dos trastes una de otra."
+},
+{
+"t": "rasgueo",
+"patron": "negras",
+"cajas": [
+"Dm7 (V)",
+"G7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)"
+],
+"bpm": 60
+}
+],
+"mas": {
+"consejos": [
+"Busca qué dedo se queda y cuál se mueve en cada cambio."
+]
+}
+},
+{
+"id": "c07-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "El pulgar de la bossa",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El pulgar toca el bajo en el 1 y el 3 (raíz y bajo alterno) como un latido que no se para nunca. En Am7: 5.ª al aire y 6.ª al aire (o 4.ª traste 2).",
+"2 minutos a 60 bpm sin acelerarse, contando en voz alta.",
+"Es la base de todo el ritmo: si el pulgar va solo, los dedos encontrarán su sitio."
+],
+"ejercicio": "Solo el pulgar en Am7, 2 minutos a 60 bpm.",
+"criterio": "2 minutos sin acelerarse.",
+"p": {
+"bpm": 60,
+"patron": "bossaPulgar",
+"acordes": [
+"Am7"
+],
+"compases": 30
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bossaPulgar",
+"cajas": [
+"Am7",
+"Am7"
+],
+"bpm": 60
+}
+],
+"mas": {}
+},
+{
+"id": "c07-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "Los dedos en síncopa",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Los dedos i-m-a, pinzados, tocan el acorde entre los golpes del pulgar con un patrón fijo de dos compases. Aquí, solo los dedos, sin pulgar; el metrónomo marca el pulso.",
+"Memorízalo como una frase: «tan · · tan · · tan · | · · tan · · tan · ·». Da palmas en el 1 y el 3 con el pie o di «1, 3» mientras lo tocas.",
+"8 vueltas del patrón (16 compases)."
+],
+"ejercicio": "Solo dedos en Am7, 8 vueltas del patrón de 2 compases a 60 bpm.",
+"criterio": "8 vueltas del patrón, 2 veces.",
+"p": {
+"bpm": 60,
+"patron": "bossaDedos",
+"acordes": [
+"Am7"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bossaDedos",
+"cajas": [
+"Am7",
+"Am7"
+],
+"bpm": 60,
+"x": "Solo los dedos: patrón de dos compases."
+}
+],
+"mas": {}
+},
+{
+"id": "c07-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "Pulgar y dedos juntos, muy lento",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Ahora juntos: el pulgar en el 1 y el 3 y los dedos con el patrón de dos compases. Muy despacio, a 50 bpm.",
+"La regla: el pulgar no se para nunca, aunque los dedos se equivoquen. Si se pierde la síncopa, sigue con el pulgar y vuelve a entrar en el compás siguiente.",
+"8 vueltas sin que el pulgar se pare."
+],
+"ejercicio": "Bossa completa en Am7 a 50 bpm, 8 vueltas.",
+"criterio": "8 vueltas sin que el pulgar se pare, 2 veces.",
+"p": {
+"bpm": 50,
+"patron": "bossa",
+"acordes": [
+"Am7"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bossa",
+"cajas": [
+"Am7",
+"Am7"
+],
+"bpm": 50,
+"x": "Pulgar y dedos: la bossa completa."
+}
+],
+"mas": {}
+},
+{
+"id": "c07-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "Bossa con cambios",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La bossa con cambio de acorde: primero Am7 – Dm7 (dos compases cada uno, lo que dura el patrón) y después el II-V-I con formas móviles.",
+"Cambia de acorde al principio de cada vuelta del patrón: así el pulgar llega al bajo nuevo en el 1.",
+"8 vueltas a 60 bpm."
+],
+"ejercicio": "Am7 – Dm7 y luego el II-V-I con ritmo de bossa, 8 vueltas a 60 bpm.",
+"criterio": "8 vueltas a 60 bpm con cada progresión.",
+"p": {
+"bpm": 60,
+"patron": "bossa",
+"acordes": [
+"Am7",
+"Am7",
+"Dm7",
+"Dm7"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Am7 – Dm7",
+"acordes": [
+"Am7",
+"Am7",
+"Dm7",
+"Dm7"
+],
+"compases": 16,
+"n": 1
+},
+{
+"t": "II-V-I",
+"acordes": [
+"Dm7 (V)",
+"Dm7 (V)",
+"G7 (III)",
+"G7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)"
+],
+"compases": 16,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bossa",
+"cajas": [
+"Am7",
+"Am7",
+"Dm7",
+"Dm7"
+],
+"bpm": 60
+}
+],
+"mas": {}
+},
+{
+"id": "c07-3.5",
+"nivel": 3,
+"num": "3.5",
+"titulo": "Subir a tempo",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La bossa de verdad va de 80 a 140 bpm. Se sube de 10 en 10: 70, 80 y 90, con el II-V-I.",
+"A más tempo, movimientos más pequeños: los dedos apenas se separan de las cuerdas.",
+"En el último paso, 1 minuto a 90 (23 compases)."
+],
+"ejercicio": "El II-V-I con bossa a 70, 80 y 90 bpm.",
+"criterio": "90 bpm durante 1 minuto.",
+"p": {
+"bpm": 70,
+"patron": "bossa",
+"acordes": [
+"Dm7 (V)",
+"Dm7 (V)",
+"G7 (III)",
+"G7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)",
+"Cmaj7 (III)"
+],
+"compases": 16
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "70 bpm",
+"bpm": 70,
+"compases": 16,
+"n": 1
+},
+{
+"t": "80 bpm",
+"bpm": 80,
+"compases": 16,
+"n": 1
+},
+{
+"t": "90 bpm, 1 minuto",
+"bpm": 90,
+"compases": 23,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bossa",
+"cajas": [
+"Dm7 (V)",
+"Dm7 (V)",
+"G7 (III)",
+"G7 (III)"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c07-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "El ritmo de bolero",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El pulgar en el 1 y el 3; los dedos pinzados en el resto con la «corchea con puntillo»: un golpe largo en la segunda semicorchea… en la práctica, «pum – ta-ta – ta, pum – ta-ta – ta».",
+"Sobre Am, 8 compases a 70 bpm. Escucha el patrón en la app antes de tocarlo: la figura se entiende mejor de oído.",
+"Los dedos suaves y el bajo presente: el bolero es íntimo."
+],
+"ejercicio": "Bolero con los dedos sobre Am, 8 compases a 70 bpm.",
+"criterio": "8 compases a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "bolero7",
+"acordes": [
+"Am"
+],
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Bolero rasgueado (Curso 4)",
+"tipo": "rasgueo",
+"acordes": [
+"Am",
+"Am"
+],
+"patron": "bolero",
+"bpm": 70,
+"vueltas": 1
+},
+{
+"t": "Bolero con los dedos",
+"tipo": "rasgueo",
+"acordes": [
+"Am",
+"Am"
+],
+"patron": "bolero7",
+"bpm": 70,
+"vueltas": 1
+}
+]
+},
+{
+"t": "rasgueo",
+"patron": "bolero7",
+"cajas": [
+"Am",
+"Am"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c07-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Bolero con cambios",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Am – Dm – E7 – Am, un compás cada uno, con el ritmo de bolero, 8 vueltas.",
+"En E7 el bajo está en la 6.ª al aire; en Dm, en la 4.ª: el pulgar viaja.",
+"A 70 bpm."
+],
+"ejercicio": "Am – Dm – E7 – Am con bolero, 8 vueltas a 70 bpm.",
+"criterio": "8 vueltas, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "bolero7",
+"acordes": [
+"Am",
+"Dm",
+"E7",
+"Am"
+],
+"compases": 32
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bolero7",
+"cajas": [
+"Am",
+"Dm",
+"E7",
+"Am"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c07-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "El adorno del bajo",
+"tipo": "pulso",
+"min": 15,
+"explicacion": [
+"Al final de cada compás, el pulgar toca dos notas que llevan al bajo del acorde siguiente: de Am a Dm, La → Si → Do → Re; de Dm a E7, Re → Mi → Fa♯… → Mi; de E7 a Am, Mi → Fa♯ → Sol♯ → La.",
+"En la tablatura de la lección, las dos corcheas del final de cada compás son el bajo de paso. El resto es el bolero simplificado.",
+"A 60 bpm, 4 vueltas, sin que el bajo de paso retrase el 1 siguiente."
+],
+"ejercicio": "La secuencia de 4.2 con bajos de paso, 4 vueltas a 60 bpm.",
+"criterio": "Dentro de la secuencia, sin perder el pulso, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"5-0+2-1",
+"-",
+"-",
+"3-2+2-1+1-0",
+"-",
+"-",
+"5-2",
+"5-3",
+"4-0+3-2+2-3+1-1",
+"-",
+"-",
+"3-2+2-3+1-1",
+"-",
+"-",
+"4-2",
+"4-3",
+"6-0+3-1+2-0+1-0",
+"-",
+"-",
+"3-1+2-0+1-0",
+"-",
+"-",
+"6-2",
+"6-4",
+"5-0+3-2+2-1+1-0",
+"-",
+"-",
+"3-2+2-1+1-0",
+"-",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Con bajos de paso",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.0,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+47
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+65
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+65
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.429,
+"n": [
+53
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+56
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+56
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.429,
+"n": [
+42
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.857,
+"n": [
+44
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.571,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.571,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.571,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+}
+]
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+5,
+0
+],
+[
+2,
+1
+]
+],
+[
+[
+3,
+2
+],
+[
+2,
+1
+],
+[
+1,
+0
+]
+],
+[
+[
+5,
+2
+]
+],
+[
+[
+5,
+3
+]
+],
+[
+[
+4,
+0
+],
+[
+3,
+2
+],
+[
+2,
+3
+],
+[
+1,
+1
+]
+],
+[
+[
+3,
+2
+],
+[
+2,
+3
+],
+[
+1,
+1
+]
+],
+[
+[
+4,
+2
+]
+],
+[
+[
+4,
+3
+]
+]
+],
+"x": "Primeros dos compases: el bajo camina al final de cada uno.",
+"paso": 0.4
+}
+],
+"mas": {
+"fondo": [
+"Los tríos de bolero llamaban a esto «bordones»: el bajo que habla."
+]
+}
+},
+{
+"id": "c07-5.1",
+"nivel": 5,
+"num": "5.1",
+"titulo": "Un bolero clásico",
+"tipo": "cancion",
+"min": 20,
+"explicacion": [
+"Un bolero de tu cancionero (por ejemplo, «Bésame mucho» o el que se cante en la asociación), con el ritmo de bolero, estudiado con el método del Curso 3. Pásalo a Canciones con sus compases.",
+"Para practicar antes, «Bolero de la luna (ejemplo)», inventado, con Am, Dm, E7 y A7.",
+"Empieza despacio y súbelo cuando salga entero."
+],
+"ejercicio": "Un bolero de tu lista, entero, con el ritmo de bolero.",
+"criterio": "El bolero entero sin parar.",
+"p": {
+"bpm": 50,
+"patron": "bolero7"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prepara"
+},
+{
+"t": "cajas",
+"texto": "[Am]Lu- / na / que / mi- | [Am]ras / mi / ven- / ta- | [Dm]na / ca- / lla- / da | [Dm] |",
+"x": "El principio de «Bolero de la luna (ejemplo)»."
+}
+]
+},
+{
+"id": "c07-5.2",
+"nivel": 5,
+"num": "5.2",
+"titulo": "Una bossa clásica",
+"tipo": "cancion",
+"min": 20,
+"explicacion": [
+"Una bossa de tu cancionero (por ejemplo, una de Jobim), empezando por una versión simplificada: los acordes reducidos a sus II-V-I y formas cercanas. Pásala a Canciones con el patrón de bossa.",
+"Para practicar antes, «Bossa de la terraza (ejemplo)», inventada, con Dm7, G7, Cmaj7, Fmaj7, Em7 y Am7.",
+"Primero lenta (60-70) y después a su tempo."
+],
+"ejercicio": "Una bossa de tu lista, entera, con el ritmo de bossa.",
+"criterio": "La bossa entera sin parar.",
+"p": {
+"bpm": 50,
+"patron": "bossa"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prepara"
+},
+{
+"t": "cajas",
+"texto": "[Dm7]Ca- / e la / tar- / de | [G7]so- / bre el / mar / | [Cmaj7]Tu / voz / y el / sol | [Cmaj7] |",
+"x": "El principio de «Bossa de la terraza (ejemplo)»."
+}
+]
+},
+{
+"id": "c07-5.3",
+"nivel": 5,
+"num": "5.3",
+"titulo": "Acompañar cantando",
+"tipo": "tarea",
+"min": 20,
+"explicacion": [
+"El reto final: cantar mientras tocas el bolero o la bossa. La voz va por libre y el pulgar no se puede parar.",
+"Empieza tarareando la melodía muy bajito, luego con la letra de una sola estrofa, y después la canción entera. Si el pulgar se para al cantar, baja el tempo.",
+"Elige el tono con la cejuela (Curso 4, 6.1) para que la voz vaya cómoda."
+],
+"ejercicio": "Una de las dos canciones (bolero o bossa) cantando mientras tocas.",
+"criterio": "Una de las dos entera cantando mientras tocas.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He elegido el tono (cejuela) para cantar cómodo",
+"La he tarareado tocando, sin que se pare el pulgar",
+"He cantado una estrofa con la letra",
+"La he cantado entera tocando"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Paso a paso"
+},
+{
+"t": "lista",
+"items": [
+"Tararea bajito.",
+"Una estrofa con letra.",
+"La canción entera."
+]
+}
+]
+},
+{
+"id": "c07-5.4",
+"nivel": 5,
+"num": "5.4",
+"titulo": "Repaso final",
+"tipo": "tarea",
+"min": 20,
+"explicacion": [
+"El final del curso: un bolero y una bossa enteros a tempo.",
+"Tócalos para alguien o grábalos.",
+"Cuando los tengas, el curso más exigente de la app está terminado."
+],
+"ejercicio": "Un bolero y una bossa enteros a tempo.",
+"criterio": "Los dos enteros a tempo.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Un bolero entero a tempo",
+"Una bossa entera a tempo",
+"Los he tocado para alguien o los he grabado"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Repertorio"
+},
+{
+"t": "p",
+"x": "Márcalas como preparadas en Canciones."
+}
+]
+}
+],
+"glosario": [
+{
+"t": "Séptima mayor (maj7)",
+"d": "Acorde mayor con la séptima mayor: suave y abierto.",
+"lec": "c07-1.1"
+},
+{
+"t": "Menor séptima (m7)",
+"d": "Acorde menor con séptima menor: tranquilo.",
+"lec": "c07-1.2"
+},
+{
+"t": "Séptima de dominante (7)",
+"d": "Acorde mayor con séptima menor: tenso, pide resolver.",
+"lec": "c07-1.4"
+},
+{
+"t": "II-V-I",
+"d": "Progresión base del jazz y la bossa: Dm7 – G7 – Cmaj7 en Do.",
+"lec": "c07-1.5"
+},
+{
+"t": "Forma cerrada",
+"d": "Acorde sin cuerdas al aire, que se puede mover por el mástil.",
+"lec": "c07-2.1"
+},
+{
+"t": "Conducción de voces",
+"d": "Elegir formas cercanas para que las notas se muevan poco.",
+"lec": "c07-2.3"
+},
+{
+"t": "Bossa nova",
+"d": "Estilo brasileño con pulgar en el 1 y el 3 y dedos en síncopa.",
+"lec": "c07-3.3"
+},
+{
+"t": "Patrón de dos compases",
+"d": "Ritmo de los dedos de la bossa, que se repite cada dos compases.",
+"lec": "c07-3.2"
+},
+{
+"t": "Bolero",
+"d": "Estilo romántico lento con bajo en el 1 y el 3 y corchea con puntillo.",
+"lec": "c07-4.1"
+},
+{
+"t": "Corchea con puntillo",
+"d": "Nota que dura una corchea y media: da el empuje del bolero.",
+"lec": "c07-4.1"
+},
+{
+"t": "Bajo de paso",
+"d": "Notas del pulgar que unen los bajos de dos acordes.",
+"lec": "c07-4.3"
+},
+{
+"t": "Resolución",
+"d": "Paso de un acorde tenso (V7) a uno estable (I).",
+"lec": "c07-1.4"
+}
+]
+}

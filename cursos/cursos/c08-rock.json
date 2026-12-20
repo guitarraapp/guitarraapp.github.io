@@ -1,0 +1,2226 @@
+{
+"id": "c08",
+"num": 8,
+"titulo": "Rock clásico en eléctrica (módulo del blues)",
+"corto": "Rock",
+"objetivo": "Tocar riffs y acompañamientos de rock clásico con la eléctrica: power chords, palm mute, silencios, shuffle de rock and roll, riffs y sonido. 4 niveles y 16 lecciones que se intercalan con el Curso 11 (blues) cuando llegues a la púa y la pentatónica.",
+"requisitos": "Del Curso 11: la púa (nivel 1) y la pentatónica menor en primera posición (nivel 4). Curso 2 nivel 2 (corcheas). Para el sonido distorsionado, la eléctrica enchufada (amplificador o amplificador de auriculares).",
+"rutina": "Con la eléctrica, 15 minutos: el ritmo de la lección con la app y después el riff por bucles.",
+"comoSeUsa": [
+"En los patrones, 5 es el power chord (raíz y quinta), 6 la sexta y ♭7 la séptima menor; con «pm» y en gris, apagados con la palma.",
+"Los riffs son originales, en tablatura con cursor y sonido: aprende con el mismo método los riffs famosos que te gusten.",
+"La app suena con su guitarra acústica de muestra: el ritmo y las notas son los de verdad.",
+"Canción de ejemplo inventada: «Carretera»."
+],
+"niveles": [
+{
+"n": 1,
+"titulo": "Power chords",
+"tema": [
+{
+"h": "El acorde del rock",
+"p": [
+"Un power chord es un acorde de solo dos notas: la raíz y la quinta (a veces con la raíz repetida una octava arriba). Se escribe con un 5: E5, A5, G5. Como no tiene tercera, no es mayor ni menor: vale para casi cualquier canción de rock y, con distorsión, suena enorme y limpio, mientras que un acorde completo con distorsión se vuelve un barullo.",
+"Este módulo se intercala con el Curso 11 (blues): pide la púa (nivel 1 del blues) y la pentatónica en primera posición (nivel 4). Lo ideal es empezarlo cuando llegues ahí."
+]
+},
+{
+"h": "La forma móvil",
+"p": [
+"Con raíz en la 6.ª cuerda: dedo 1 en la raíz y dedo 3 (o 3 y 4) dos trastes más arriba en la 5.ª (y la 4.ª). En el traste 3 es G5, en el 5 A5, en el 8 C5. Con raíz en la 5.ª, la misma forma una cuerda más abajo: en el traste 5 D5, en el 7 E5.",
+"Solo suenan esas dos o tres cuerdas: las demás se apagan rozándolas con los dedos de la izquierda (la yema del dedo 1 toca la cuerda de debajo) y con la palma derecha."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel moverás power chords por el mástil y tocarás un I-IV-V en La en corcheas a 80 bpm."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué notas tiene un power chord?",
+"a": "Raíz y quinta (y a veces la raíz una octava arriba)."
+},
+{
+"q": "¿Por qué no es mayor ni menor?",
+"a": "Porque no tiene tercera."
+},
+{
+"q": "G5 con raíz en la 6.ª, ¿en qué traste?",
+"a": "En el 3."
+},
+{
+"q": "D5 con raíz en la 5.ª, ¿en qué traste?",
+"a": "En el 5."
+}
+]
+},
+{
+"n": 2,
+"titulo": "Apagado y ritmo",
+"tema": [
+{
+"h": "El «chug»",
+"p": [
+"El palm mute (apagado con la palma) es el sonido del ritmo de rock: el canto de la mano derecha descansa sobre las cuerdas justo donde salen del puente. El sonido se vuelve corto, grave y percusivo. Alternando notas apagadas y abiertas sale el empuje de mil canciones.",
+"El otro gran recurso es el silencio: soltar la presión de la izquierda sin levantar los dedos corta el acorde de golpe. Un riff con silencios limpios suena profesional; uno en el que todo se mezcla, no."
+]
+},
+{
+"h": "El shuffle de rock and roll",
+"p": [
+"El patrón de Chuck Berry: power chord con la quinta y la sexta alternando (el dedo 3 añade un traste más) en ritmo de shuffle, largo-corto. Sobre un blues de 12 compases es el rock and roll de los años 50. Requisito: tresillos (Curso 2, 2.4) y shuffle (Curso 11, nivel 2)."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel controlarás el palm mute, los silencios y el shuffle de rock and roll sobre un blues completo."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Dónde se apoya la mano en el palm mute?",
+"a": "El canto de la mano derecha, sobre las cuerdas justo donde salen del puente."
+},
+{
+"q": "¿Cómo se corta un acorde con la izquierda?",
+"a": "Soltando la presión sin levantar los dedos."
+},
+{
+"q": "¿Qué es el shuffle de rock and roll?",
+"a": "Quinta y sexta alternando en ritmo de shuffle (Chuck Berry)."
+}
+]
+},
+{
+"n": 3,
+"titulo": "Riffs",
+"tema": [
+{
+"h": "Qué es un riff",
+"p": [
+"Un riff es una frase corta, de uno a cuatro compases, que se repite y sostiene la canción: es lo primero que reconoce el público. Los hay de power chords, de una sola cuerda y con cuerdas al aire. Casi todos salen de la pentatónica menor.",
+"Los riffs se aprenden con el método del Curso 3: bucles de dos compases, regla de tres limpias y subir el tempo de 5 en 5. En la app tienes cuatro riffs originales en tablatura, con cursor y sonido; con el mismo método puedes sacar los riffs famosos que te gusten."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás cuatro tipos de riff y sabrás aprender cualquiera con bucles."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué es un riff?",
+"a": "Una frase corta repetida que sostiene la canción."
+},
+{
+"q": "¿De qué escala salen casi todos los riffs?",
+"a": "De la pentatónica menor."
+},
+{
+"q": "¿Cómo se aprende un riff?",
+"a": "Por bucles de dos compases, tres limpias y subiendo el tempo de 5 en 5."
+}
+]
+},
+{
+"n": 4,
+"titulo": "Sonido y repertorio",
+"tema": [
+{
+"h": "Guitarra y amplificador",
+"p": [
+"La pastilla del mástil suena redonda y cálida; la del puente, brillante y con más mordida (la preferida para el ritmo de rock). El control de tono quita agudos; el de volumen, además de bajar, limpia la distorsión.",
+"En el amplificador (o el amplificador de auriculares), la ganancia decide cuánto se distorsiona: limpio, crunch (un poco roto, el rock de los 60-70) y distorsión. Con más ganancia se oye todo, también lo que no quieres: hay que apagar mejor las cuerdas que no se tocan."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el módulo tocarás una canción de rock clásico entera (riff, estrofas y estribillo) con el sonido que tú elijas."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué pastilla suena más brillante?",
+"a": "La del puente."
+},
+{
+"q": "¿Qué es el crunch?",
+"a": "Una distorsión ligera, el sonido de rock de los 60 y 70."
+},
+{
+"q": "¿Qué pasa con la distorsión alta?",
+"a": "Se oye todo: hay que apagar mejor las cuerdas que no se tocan."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c08-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Qué es un power chord",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"E5: la 6.ª cuerda al aire (Mi) y el dedo 1 en el traste 2 de la 5.ª (Si, la quinta). Puedes añadir el dedo 2 o 3 en el traste 2 de la 4.ª (Mi, la octava).",
+"Solo tienen que sonar esas cuerdas: la yema del dedo 1 roza la 4.ª (o la 3.ª) para apagarla, y la púa apunta solo a las graves.",
+"Un golpe de púa hacia abajo por pulso, a 70 bpm."
+],
+"ejercicio": "E5 en negras con púa hacia abajo, 4 compases a 70 bpm.",
+"criterio": "Solo suenan esas cuerdas, 3 veces seguidas.",
+"p": {
+"bpm": 70,
+"patron": "powerNegras",
+"acordes": [
+"E5"
+],
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "acordes",
+"lista": [
+"E5",
+"A5",
+"D5"
+],
+"x": "Power chords con cuerdas al aire."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "powerNegras",
+"cajas": [
+"E5",
+"E5"
+],
+"bpm": 70
+}
+],
+"mas": {
+"fondo": [
+"Los power chords se popularizaron con el rock de los 60, cuando los amplificadores empezaron a distorsionar."
+]
+}
+},
+{
+"id": "c08-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "La forma móvil con raíz en la 6.ª",
+"tipo": "cronometro",
+"min": 10,
+"explicacion": [
+"Dedo 1 en la raíz (6.ª cuerda) y dedo 3 dos trastes más arriba en la 5.ª (y el 4 en la 4.ª, si quieres tres cuerdas). G5 en el traste 3, A5 en el 5, C5 en el 8.",
+"Al cambiar, la mano se desliza por la cuerda sin soltar la forma: los dedos rozan las cuerdas y apagan el ruido.",
+"Minuto de cambios G5 ↔ A5: meta, 20."
+],
+"ejercicio": "Minutos de cambios G5 (traste 3) ↔ A5 (traste 5).",
+"criterio": "20 cambios por minuto G5 ↔ A5.",
+"p": {
+"seg": 60
+},
+"c": {
+"modo": "crono",
+"pasos": [
+{
+"t": "G5 ↔ A5",
+"acordes": [
+"G5",
+"A5 (V)"
+],
+"obj": 20
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "acordes",
+"lista": [
+"G5",
+"A5 (V)"
+],
+"x": "La misma forma en el traste 3 y en el 5."
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "G5 – A5",
+"tipo": "rasgueo",
+"acordes": [
+"G5",
+"A5 (V)",
+"G5",
+"A5 (V)"
+],
+"patron": "powerNegras",
+"bpm": 80,
+"vueltas": 1
+}
+]
+}
+]
+},
+{
+"id": "c08-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "Con raíz en la 5.ª",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La misma forma una cuerda más abajo: raíz en la 5.ª. D5 en el traste 5, E5 en el 7. A5, con la 5.ª al aire.",
+"Con raíz en la 5.ª, la 6.ª tiene que estar apagada: la punta del dedo 1 la toca.",
+"A5 – D5 – E5 en negras a 70 bpm."
+],
+"ejercicio": "A5 – D5 – E5 – A5 en negras, 16 compases a 70 bpm.",
+"criterio": "La secuencia a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "powerNegras",
+"acordes": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "acordes",
+"lista": [
+"A5",
+"D5 (V)",
+"E5 (VII)"
+]
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "powerNegras",
+"cajas": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c08-1.4",
+"nivel": 1,
+"num": "1.4",
+"titulo": "Repaso: I-IV-V en La",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"I-IV-V en La con power chords: A5 – D5 – E5 – A5, en corcheas hacia abajo, 8 vueltas a 80 bpm.",
+"Las corcheas todas hacia abajo dan el empuje del rock; la muñeca, suelta.",
+"Cambia en la última corchea de cada compás."
+],
+"ejercicio": "A5 – D5 – E5 – A5 en corcheas, 8 vueltas a 80 bpm.",
+"criterio": "8 vueltas a 80 bpm, 2 veces.",
+"p": {
+"bpm": 80,
+"patron": "powerCorch",
+"acordes": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"compases": 32
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "powerCorch",
+"cajas": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"bpm": 80
+}
+],
+"mas": {}
+},
+{
+"id": "c08-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "Palm mute",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El canto de la mano derecha descansa sobre las cuerdas justo donde salen del puente. El sonido se vuelve corto y grave: el «chug».",
+"Si apoyas demasiado hacia el mástil, no suena nota; si apoyas sobre el puente, no apaga. Busca el punto.",
+"E5 en corcheas con palm mute, 16 compases con el mismo sonido."
+],
+"ejercicio": "E5 en corcheas con palm mute, 16 compases a 80 bpm.",
+"criterio": "16 compases con el mismo sonido, 2 veces.",
+"p": {
+"bpm": 80,
+"patron": "pmCorch",
+"acordes": [
+"E5"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "pmCorch",
+"cajas": [
+"E5",
+"E5"
+],
+"bpm": 80
+}
+],
+"mas": {}
+},
+{
+"id": "c08-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "Alternar apagado y abierto",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Tres corcheas apagadas y la cuarta abierta: levanta la mano solo en ese golpe y vuelve a apoyarla.",
+"El contraste es el que da la energía.",
+"8 compases a 80 bpm."
+],
+"ejercicio": "Tres apagadas y una abierta sobre E5 y A5, 8 compases a 80 bpm.",
+"criterio": "8 compases a 80 bpm, 2 veces.",
+"p": {
+"bpm": 80,
+"patron": "pm3y1",
+"acordes": [
+"E5",
+"E5",
+"A5",
+"A5"
+],
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "pm3y1",
+"cajas": [
+"E5",
+"E5",
+"A5",
+"A5"
+],
+"bpm": 80
+}
+],
+"mas": {}
+},
+{
+"id": "c08-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "Apagar con la mano izquierda",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Después de cada golpe, suelta la presión de la izquierda sin levantar los dedos de las cuerdas: el acorde se corta en seco.",
+"El silencio es parte del ritmo: «chan – chan – chan – chan».",
+"Con A5 – D5 – E5 – A5 a 80 bpm."
+],
+"ejercicio": "Golpe y silencio con A5 – D5 – E5 – A5, 16 compases a 80 bpm.",
+"criterio": "Silencios limpios a 80 bpm, 2 veces.",
+"p": {
+"bpm": 80,
+"patron": "paradas",
+"acordes": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "paradas",
+"cajas": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"bpm": 80
+}
+],
+"mas": {}
+},
+{
+"id": "c08-2.4",
+"nivel": 2,
+"num": "2.4",
+"titulo": "El shuffle de rock and roll",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Quinta y sexta alternando (el dedo 3 añade un traste más en la cuerda de la quinta), en shuffle: «largo-corto». Sobre un blues de 12 compases en La.",
+"Requisito: tresillos (Curso 2, 2.4). Si te cuesta el shuffle, haz primero el nivel 2 del Curso 11.",
+"Un blues completo (12 compases) a 80 bpm."
+],
+"ejercicio": "Shuffle de rock and roll sobre un blues de 12 compases en La, a 80 bpm.",
+"criterio": "12 compases a 80 bpm, 2 veces.",
+"p": {
+"bpm": 80,
+"patron": "shuffleRock",
+"acordes": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5"
+],
+"compases": 12
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "shuffleRock",
+"cajas": [
+"A5",
+"A5",
+"A5",
+"A5"
+],
+"bpm": 80
+}
+],
+"mas": {
+"fondo": [
+"Este patrón es la base del rock and roll de los años 50."
+]
+}
+},
+{
+"id": "c08-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "Qué es un riff",
+"tipo": "pulso",
+"min": 15,
+"explicacion": [
+"Un riff de un compás en la 6.ª cuerda con notas de la pentatónica de Mi: 0, 3 y 5.",
+"Púa alternada; dedo 1 en el traste 3 y dedo 3 en el 5.",
+"8 repeticiones a 70 bpm."
+],
+"ejercicio": "El riff de un compás, 8 repeticiones a 70 bpm.",
+"criterio": "8 repeticiones a 70 bpm, 3 veces.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-0",
+"6-0",
+"6-3",
+"6-0",
+"6-5",
+"6-3",
+"6-0",
+"-"
+],
+"npb": 2
+},
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "A tempo lento",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.429,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+43
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.143,
+"n": [
+43
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.3,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+43
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.9,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+43
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "Un riff original en la 6.ª cuerda."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+0
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+6,
+3
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+3
+]
+],
+[
+[
+6,
+0
+]
+]
+],
+"x": "El riff en tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+},
+{
+"t": "paso",
+"x": "Por bucles"
+},
+{
+"t": "lista",
+"items": [
+"Bucle de 2 compases (o de 1, si el riff es corto).",
+"Tres limpias seguidas.",
+"Sube el tempo de 5 en 5."
+]
+},
+{
+"t": "nota",
+"x": "La app suena con su guitarra acústica: el ritmo y las notas son lo que cuenta."
+}
+],
+"mas": {}
+},
+{
+"id": "c08-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "Riff con power chords",
+"tipo": "pulso",
+"min": 15,
+"explicacion": [
+"Un riff original de power chords: E5, G5 y A5 (y un B♭5 de paso en el segundo compás), con silencios.",
+"Apréndelo por bucles de dos compases. Después, saca con el mismo método un riff famoso de power chords que te guste.",
+"Entero a tempo lento (60 bpm)."
+],
+"ejercicio": "El riff por bucles hasta tocarlo entero a 60 bpm.",
+"criterio": "Entero a tempo lento, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-0+5-2",
+"-",
+"6-3+5-5",
+"-",
+"6-5+5-7",
+"-",
+"-",
+"-",
+"6-0+5-2",
+"-",
+"6-3+5-5",
+"-",
+"6-6+5-8",
+"6-5+5-7",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "A tempo lento",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.0,
+"n": [
+47
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+43
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+40
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+47
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+43
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+46
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+53
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.5,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.0,
+"n": [
+47
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+43
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.667,
+"n": [
+40
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.667,
+"n": [
+47
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.333,
+"n": [
+43
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.333,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+46
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+53
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.333,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.333,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Un riff original de power chords."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+0
+],
+[
+5,
+2
+]
+],
+[
+[
+6,
+3
+],
+[
+5,
+5
+]
+],
+[
+[
+6,
+5
+],
+[
+5,
+7
+]
+],
+[
+[
+6,
+0
+],
+[
+5,
+2
+]
+],
+[
+[
+6,
+3
+],
+[
+5,
+5
+]
+],
+[
+[
+6,
+6
+],
+[
+5,
+8
+]
+],
+[
+[
+6,
+5
+],
+[
+5,
+7
+]
+]
+],
+"x": "El riff en tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+},
+{
+"t": "paso",
+"x": "Por bucles"
+},
+{
+"t": "lista",
+"items": [
+"Bucle de 2 compases (o de 1, si el riff es corto).",
+"Tres limpias seguidas.",
+"Sube el tempo de 5 en 5."
+]
+},
+{
+"t": "nota",
+"x": "La app suena con su guitarra acústica: el ritmo y las notas son lo que cuenta."
+}
+],
+"mas": {}
+},
+{
+"id": "c08-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "Riff de una sola cuerda",
+"tipo": "pulso",
+"min": 15,
+"explicacion": [
+"Un riff original en la 5.ª cuerda: la mano izquierda se desplaza por la cuerda (trastes 0 a 8).",
+"Dedo 1 en el 3, dedo 3 en el 5, y para el 7 y el 8 desliza la mano.",
+"Entero a 60 bpm."
+],
+"ejercicio": "El riff de una cuerda entero a 60 bpm.",
+"criterio": "Entero a tempo lento, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"5-0",
+"5-3",
+"5-5",
+"5-3",
+"5-0",
+"-",
+"5-5",
+"5-7",
+"5-8",
+"5-7",
+"5-5",
+"5-3",
+"5-0",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "A tempo lento",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+53
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.667,
+"n": [
+53
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.333,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.667,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Un riff original en la 5.ª cuerda."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+5,
+0
+]
+],
+[
+[
+5,
+3
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+3
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+8
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+3
+]
+],
+[
+[
+5,
+0
+]
+]
+],
+"x": "El riff en tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+},
+{
+"t": "paso",
+"x": "Por bucles"
+},
+{
+"t": "lista",
+"items": [
+"Bucle de 2 compases (o de 1, si el riff es corto).",
+"Tres limpias seguidas.",
+"Sube el tempo de 5 en 5."
+]
+},
+{
+"t": "nota",
+"x": "La app suena con su guitarra acústica: el ritmo y las notas son lo que cuenta."
+}
+],
+"mas": {}
+},
+{
+"id": "c08-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "Riff con cuerdas al aire",
+"tipo": "pulso",
+"min": 15,
+"explicacion": [
+"Un riff original que alterna la 6.ª al aire (Mi) con notas en la 5.ª y la 4.ª: la cuerda al aire hace de pedal.",
+"Púa alternada; apaga la 6.ª con la palma si suena demasiado.",
+"Entero a 70 bpm."
+],
+"ejercicio": "El riff con cuerdas al aire entero a 70 bpm.",
+"criterio": "Entero a tempo lento, 3 veces.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-0",
+"4-2",
+"6-0",
+"4-0",
+"6-0",
+"5-2",
+"6-0",
+"5-0",
+"6-0",
+"4-2",
+"6-0",
+"4-0",
+"5-2",
+"5-0",
+"6-3",
+"6-0"
+],
+"npb": 2
+},
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "A tempo lento",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.429,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.143,
+"n": [
+47
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.857,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+47
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.571,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+43
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.429,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.3,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.9,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+47
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.1,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.7,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.3,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+47
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.9,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.2,
+"n": [
+43
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "Un riff original con la 6.ª al aire de pedal."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+0
+]
+],
+[
+[
+4,
+2
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+4,
+0
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+5,
+2
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+4,
+2
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+4,
+0
+]
+],
+[
+[
+5,
+2
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+6,
+3
+]
+],
+[
+[
+6,
+0
+]
+]
+],
+"x": "El riff en tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+},
+{
+"t": "paso",
+"x": "Por bucles"
+},
+{
+"t": "lista",
+"items": [
+"Bucle de 2 compases (o de 1, si el riff es corto).",
+"Tres limpias seguidas.",
+"Sube el tempo de 5 en 5."
+]
+},
+{
+"t": "nota",
+"x": "La app suena con su guitarra acústica: el ritmo y las notas son lo que cuenta."
+}
+],
+"mas": {}
+},
+{
+"id": "c08-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "Los controles de la guitarra",
+"tipo": "tarea",
+"min": 10,
+"explicacion": [
+"El selector de pastillas: la del mástil suena redonda; la del puente, brillante. El control de tono quita agudos; el de volumen baja y limpia la distorsión.",
+"Toca el riff de 3.2 con cada pastilla y con el tono a tope y a la mitad.",
+"Decide qué te gusta para ritmo y qué para solo."
+],
+"ejercicio": "El mismo riff con cada pastilla y con el tono a distintos niveles.",
+"criterio": "Sabes qué pastilla prefieres para ritmo y cuál para solo.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Riff con la pastilla del mástil",
+"Riff con la del puente",
+"Riff con la posición intermedia (si la hay)",
+"He decidido mi sonido de ritmo y mi sonido de solo"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prueba"
+},
+{
+"t": "lista",
+"items": [
+"Mástil: redonda, para solos suaves.",
+"Puente: brillante, para ritmo.",
+"Tono: quita agudos."
+]
+}
+]
+},
+{
+"id": "c08-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Limpio, crunch y distorsión",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"En el amplificador (o en el LEKATO: Clean, Overdrive, Distortion) prueba el riff de 3.2 en limpio, con crunch (overdrive) y con distorsión.",
+"Con distorsión se oye todo: apaga con la palma y con los dedos de la izquierda las cuerdas que no tocas.",
+"El objetivo: el riff sin ruidos con distorsión."
+],
+"ejercicio": "El riff de 3.2 en limpio, crunch y distorsión, sin ruidos.",
+"criterio": "El riff de 3.2 suena sin ruidos con distorsión.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Riff en limpio",
+"Riff con crunch (overdrive)",
+"Riff con distorsión",
+"Con distorsión no suenan cuerdas que no toco"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prueba"
+},
+{
+"t": "nota",
+"x": "Con distorsión, menos es más: un poco de ganancia suena más definido que el máximo."
+}
+]
+},
+{
+"id": "c08-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "Tocar sobre una pista",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La app toca de pista (deja «La app toca conmigo» activado): A5 – D5 – E5 – A5 en corcheas a 100 bpm durante 2 minutos.",
+"Toca encima un riff o el ritmo, sin perder el sitio. Si te pierdes, espera al siguiente 1.",
+"También puedes usar una pista de tu app de bucles."
+],
+"ejercicio": "2 minutos tocando sobre la pista sin perder el sitio.",
+"criterio": "2 minutos sin perder el sitio.",
+"p": {
+"bpm": 100,
+"patron": "powerCorch",
+"acordes": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"compases": 50
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "powerCorch",
+"cajas": [
+"A5",
+"D5 (V)",
+"E5 (VII)",
+"A5"
+],
+"bpm": 100
+}
+],
+"mas": {}
+},
+{
+"id": "c08-4.4",
+"nivel": 4,
+"num": "4.4",
+"titulo": "Repaso final: una canción de rock",
+"tipo": "cancion",
+"min": 20,
+"explicacion": [
+"Una canción de rock clásico entera: riff, estrofas y estribillo, a tempo. Pásala a Canciones con sus compases y el patrón de power chords.",
+"Para practicar, «Carretera (ejemplo)», inventada, con A5, D5 y E5.",
+"Con el sonido que elegiste en 4.1 y 4.2."
+],
+"ejercicio": "Una canción de rock entera a tempo.",
+"criterio": "La canción entera a tempo.",
+"p": {
+"bpm": 60,
+"patron": "powerCorch"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prepara"
+},
+{
+"t": "cajas",
+"texto": "[A5]Ca- / rre- / te- / ra | [A5]sin / fin | [D5]mo- / tor / en / mar- | [A5]cha |",
+"x": "El principio de «Carretera (ejemplo)»."
+}
+]
+}
+],
+"glosario": [
+{
+"t": "Power chord",
+"d": "Acorde de raíz y quinta, sin tercera: ni mayor ni menor.",
+"lec": "c08-1.1"
+},
+{
+"t": "Palm mute",
+"d": "Apagar las cuerdas con el canto de la mano junto al puente.",
+"lec": "c08-2.1"
+},
+{
+"t": "Riff",
+"d": "Frase corta repetida que sostiene una canción.",
+"lec": "c08-3.1"
+},
+{
+"t": "Shuffle de rock and roll",
+"d": "Quinta y sexta alternando en shuffle.",
+"lec": "c08-2.4"
+},
+{
+"t": "Pastilla",
+"d": "El micrófono de la guitarra eléctrica: mástil (redonda) o puente (brillante).",
+"lec": "c08-4.1"
+},
+{
+"t": "Ganancia",
+"d": "Cuánto se satura el amplificador: limpio, crunch, distorsión.",
+"lec": "c08-4.2"
+},
+{
+"t": "Crunch",
+"d": "Distorsión ligera.",
+"lec": "c08-4.2"
+},
+{
+"t": "Pista",
+"d": "Acompañamiento grabado sobre el que se toca.",
+"lec": "c08-4.3"
+}
+]
+}

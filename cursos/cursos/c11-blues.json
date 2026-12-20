@@ -1,0 +1,10020 @@
+{
+"id": "c11",
+"num": 11,
+"titulo": "Blues en guitarra eléctrica",
+"corto": "Blues",
+"objetivo": "Acompañar un blues de 12 compases con su ritmo shuffle e improvisar un solo sencillo con la pentatónica, bends y vibrato. 10 niveles (del 0 al 9) y 51 lecciones: la técnica de eléctrica se aprende dentro del propio blues, cada recurso nuevo con notas ya conocidas.",
+"requisitos": "Curso 2 hasta la lección 2.4 (tresillos). Curso 9 nivel 1 (nombres de las notas) ayuda desde el nivel 3. Los niveles 0 a 4 se pueden hacer con la eléctrica sin enchufar; desde el 5 conviene oírla amplificada.",
+"rutina": "Con la eléctrica, 15-20 minutos: el ritmo con la app, la escala o el lick de la lección y unos minutos improvisando sobre la banda.",
+"comoSeUsa": [
+"Cada lección tiene pasos: Mira y escucha, Prueba tú y Tócalo.",
+"El shuffle se dibuja con tres casillas por pulso (la del medio vacía). En el boogie, 5, 6 y ♭7 son la quinta, la sexta y la séptima sobre la raíz.",
+"Desde el nivel 6, la app hace de banda: deja activado «La app toca conmigo» y toca encima; las 12 cajas te dicen en qué compás vas. Grábate con el móvil.",
+"Los licks y riffs son originales, en tablatura con cursor. La app suena con su guitarra acústica de muestra y no hace bends: el ritmo y las notas son los de verdad.",
+"El Curso 8 (rock) es un módulo de este curso: empiézalo cuando termines el nivel 4."
+],
+"niveles": [
+{
+"n": 0,
+"titulo": "Preparar la eléctrica",
+"tema": [
+{
+"h": "La eléctrica necesita amplificación",
+"p": [
+"Una guitarra eléctrica sin enchufar casi no suena: sus cuerdas finas vibran sobre un cuerpo macizo y el sonido lo recogen las pastillas, unos imanes que lo convierten en señal eléctrica. Esa señal necesita un amplificador.",
+"Hay tres opciones: un amplificador con altavoz y un cable; un amplificador de auriculares que se enchufa directamente a la guitarra (como tu LEKATO), ideal para tocar en silencio; o una interfaz de audio con un simulador en el ordenador. Los niveles 0 a 4 se pueden hacer sin enchufar; desde el 5, conviene oírla amplificada."
+]
+},
+{
+"h": "Controles y afinación",
+"p": [
+"Volumen, tono y selector de pastillas: la del mástil suena redonda, la del puente brillante. Las cuerdas finas de la eléctrica se desafinan con facilidad al apretar fuerte o al hacer bends: afina antes de empezar y comprueba la afinación cada rato.",
+"En blues casi todo se escribe en tablatura: 6 líneas (la de abajo es la 6.ª cuerda) y números que son los trastes."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tendrás la eléctrica sonando, sabrás usar sus controles, la afinarás en menos de 2 minutos y leerás tablatura."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Por qué la eléctrica necesita amplificador?",
+"a": "Su sonido lo recogen las pastillas y lo convierten en señal: sin amplificar casi no se oye."
+},
+{
+"q": "¿Qué pastilla suena redonda?",
+"a": "La del mástil."
+},
+{
+"q": "En tablatura, ¿qué línea es la 6.ª cuerda?",
+"a": "La de abajo."
+}
+]
+},
+{
+"n": 1,
+"titulo": "La púa",
+"tema": [
+{
+"h": "Sujetar y mover la púa",
+"p": [
+"La púa se sujeta entre la yema del pulgar y el lateral del índice, asomando 2-3 mm, sin apretar. El movimiento sale de la muñeca, pequeño y suelto. La púa entra en la cuerda ligeramente inclinada.",
+"La púa alternada (abajo en el número, arriba en la «y») es la base de toda la técnica de solo: la mano nunca repite dirección, como el péndulo del rasgueo."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás corcheas con púa alternada, cambiando de cuerda sin tocar las vecinas, y la araña del Curso 1 con púa a 70 bpm."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Cuánto asoma la púa?",
+"a": "2-3 mm."
+},
+{
+"q": "¿Qué es la púa alternada?",
+"a": "Abajo en el número, arriba en la «y»: nunca repite dirección."
+}
+]
+},
+{
+"n": 2,
+"titulo": "El ritmo del blues: shuffle",
+"tema": [
+{
+"h": "Largo-corto",
+"p": [
+"El shuffle es un tresillo con la nota del medio en silencio: «1 – a, 2 – a». Suena largo-corto, «ta-ca, ta-ca»: es el balanceo del blues. Requisito: tresillos (Curso 2, 2.4).",
+"Con púa: abajo en el pulso y arriba en la «a». En la app el shuffle se dibuja con tres casillas por pulso, la del medio vacía."
+]
+},
+{
+"h": "Apagar lo que no suena",
+"p": [
+"Con la eléctrica amplificada suena todo, también las cuerdas que no tocas. La palma derecha y los dedos libres de la izquierda las tapan. Es una costumbre que hay que coger desde el principio."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás shuffle con púa en una cuerda y alternando cuerdas, sin ruidos."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué es el shuffle?",
+"a": "Un tresillo con la nota del medio en silencio: largo-corto."
+},
+{
+"q": "¿Cómo va la púa en el shuffle?",
+"a": "Abajo en el pulso, arriba en la «a»."
+}
+]
+},
+{
+"n": 3,
+"titulo": "El blues de 12 compases",
+"tema": [
+{
+"h": "La estructura",
+"p": [
+"El blues son 12 compases que se repiten: 4 en el acorde I, 2 en el IV, 2 en el I, 1 en el V, 1 en el IV y 2 en el I. En La: A (I), D (IV) y E (V). El compás 12 suele ir al V (el «turnaround») para volver a empezar.",
+"Saber en qué compás va la música es lo más importante del blues: todo (los cambios, los licks, los finales) se organiza sobre ella. En la app, las 12 cajas te enseñan dónde estás."
+]
+},
+{
+"h": "El boogie",
+"p": [
+"En lugar del acorde completo, el blues se acompaña con dos cuerdas: la raíz y la quinta (A5). El dedo 3 añade la sexta dos trastes más arriba en el pulso siguiente, y sale el boogie de Chuck Berry. La misma forma vale para Re (cuerdas 4-3) y Mi (cuerdas 6-5).",
+"Los acordes de séptima (A7, D7, E7) son el color del blues: los tres acordes del blues son de dominante."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel acompañarás el blues de 12 compases en La con boogie y con acordes de séptima, con su final."
+]
+}
+],
+"fichas": [
+{
+"q": "Estructura del blues de 12 compases",
+"a": "4 de I, 2 de IV, 2 de I, 1 de V, 1 de IV, 2 de I."
+},
+{
+"q": "Acordes del blues en La",
+"a": "A (I), D (IV), E (V), normalmente de séptima: A7, D7, E7."
+},
+{
+"q": "¿Qué es el boogie?",
+"a": "Quinta y sexta alternando sobre la raíz, en shuffle."
+},
+{
+"q": "¿Qué es el turnaround?",
+"a": "El final de la vuelta (compás 12) que lleva al V para volver a empezar."
+}
+]
+},
+{
+"n": 4,
+"titulo": "La pentatónica menor",
+"tema": [
+{
+"h": "Cinco notas que siempre funcionan",
+"p": [
+"La pentatónica menor de La tiene cinco notas: La, Do, Re, Mi y Sol. Sobre un blues en La suenan bien casi siempre: es la escala del blues y del rock.",
+"Primera posición: en el traste 5. Dedo 1 en el traste 5 de todas las cuerdas; dedo 4 en el 8 en las cuerdas 6, 2 y 1; dedo 3 en el 7 en las cuerdas 5, 4 y 3. Se aprende de dos en dos cuerdas."
+]
+},
+{
+"h": "La raíz",
+"p": [
+"La nota La es la de reposo: está en el traste 5 de la 6.ª y la 1.ª y en el 7 de la 4.ª. Terminar las frases en La suena a final; en otras notas, a «sigue».",
+"Aquí puede empezar el Curso 8 (rock) en paralelo: ya tienes la púa y la pentatónica que pide."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás la pentatónica entera a 70 bpm, en grupos de tres, y sabrás dónde están sus raíces."
+]
+}
+],
+"fichas": [
+{
+"q": "Notas de la pentatónica menor de La",
+"a": "La, Do, Re, Mi, Sol."
+},
+{
+"q": "¿En qué traste está la primera posición?",
+"a": "En el 5."
+},
+{
+"q": "¿Dónde están los La de la primera posición?",
+"a": "6.ª y 1.ª en el traste 5, 4.ª en el 7."
+}
+]
+},
+{
+"n": 5,
+"titulo": "Expresión",
+"tema": [
+{
+"h": "Lo que hace que suene a blues",
+"p": [
+"Las mismas notas suenan a blues o a ejercicio según cómo se toquen. Los recursos de la mano izquierda (slide, ligados, bend y vibrato) son la voz del guitarrista de blues: imitan la voz humana que se arrastra, sube y tiembla.",
+"El bend (empujar la cuerda para subir la nota) es el más característico. Se hace con dos o tres dedos juntos y tiene que llegar afinado: se comprueba tocando primero la nota de destino o con el Afinador."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás slides, ligados, bends de un tono y de medio tono afinados y un vibrato regular, y una frase que los junte."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué es un bend?",
+"a": "Empujar la cuerda para subir la nota sin cambiar de traste."
+},
+{
+"q": "¿Cómo se comprueba un bend?",
+"a": "Tocando antes la nota de destino o con el Afinador."
+},
+{
+"q": "¿De dónde sale el vibrato?",
+"a": "Del giro de la muñeca, no del dedo."
+}
+]
+},
+{
+"n": 6,
+"titulo": "Licks clásicos",
+"tema": [
+{
+"h": "Frases hechas del blues",
+"p": [
+"Un lick es una frase hecha del idioma del blues, de uno o dos compases. Los guitarristas los aprenden como palabras y los combinan en sus solos. Cada lección enseña uno (original, en el estilo) con el método del Curso 3: bucle de dos compases, tres limpias y subir de 5 en 5.",
+"Después cada lick se coloca en su sitio sobre la pista de 12 compases: la app hace de banda con «La app toca conmigo»."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás una vuelta de 12 compases con cuatro licks en su sitio: apertura, bend, cierre y turnaround."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué es un lick?",
+"a": "Una frase hecha del blues, de uno o dos compases."
+},
+{
+"q": "¿Dónde va el turnaround?",
+"a": "En los compases 11 y 12."
+}
+]
+},
+{
+"n": 7,
+"titulo": "Improvisar paso a paso",
+"tema": [
+{
+"h": "Empieza por el ritmo",
+"p": [
+"Improvisar no es tocar muchas notas, sino decir algo con pocas. Se empieza con una sola nota y ritmos distintos; luego dos y tres notas; después frases con silencios (pregunta y respuesta), y por último siguiendo los cambios de acorde.",
+"La app hace de banda: un blues de 12 compases en La con boogie, con «La app toca conmigo» activado. Graba tus solos con el móvil y escúchalos."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel improvisarás dos vueltas mezclando los licks del nivel 6 y frases tuyas."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Por dónde se empieza a improvisar?",
+"a": "Por el ritmo, con una sola nota."
+},
+{
+"q": "¿Qué es pregunta y respuesta?",
+"a": "Una frase de 2 compases y 2 compases de silencio o de respuesta."
+},
+{
+"q": "¿Qué nota buscar cuando llega el IV (Re)?",
+"a": "Re."
+}
+]
+},
+{
+"n": 8,
+"titulo": "Ampliar",
+"tema": [
+{
+"h": "Más escalas, más tonos, más blues",
+"p": [
+"La escala de blues añade a la pentatónica la nota blue (la quinta bemol, Mi♭ en La), que se usa de paso. La segunda posición de la pentatónica (traste 8) amplía el mástil; la pentatónica mayor (traste 2 en La) da el sonido alegre de B.B. King.",
+"Y el blues no es solo en La: en Mi (con cuerdas al aire), en Sol, el blues lento en 12/8 y el blues menor (Am, Dm, E7)."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el nivel tocarás ritmo y solo en varios tonos y estilos de blues."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Qué nota añade la escala de blues?",
+"a": "La quinta bemol (Mi♭ en La): la nota blue."
+},
+{
+"q": "¿Dónde está la pentatónica mayor de La?",
+"a": "En el traste 2 (la forma de la menor bajada 3 trastes)."
+},
+{
+"q": "Acordes del blues menor en La",
+"a": "Am, Dm y E7."
+}
+]
+},
+{
+"n": 9,
+"titulo": "Repertorio",
+"tema": [
+{
+"h": "Un blues completo y tu solo",
+"p": [
+"El final del curso: un blues clásico completo (ritmo, letra y un solo corto) y tu propio solo de dos vueltas, escrito en tablatura en el editor de Partituras y tocado de memoria."
+]
+},
+{
+"h": "Qué vas a ser capaz de hacer",
+"p": [
+"Al terminar el curso acompañarás y harás solos de blues de 12 compases en varios tonos."
+]
+}
+],
+"fichas": [
+{
+"q": "¿Dónde se escribe tu solo?",
+"a": "En el editor de Partituras, en tablatura."
+}
+]
+}
+],
+"lecciones": [
+{
+"id": "c11-0.1",
+"nivel": 0,
+"num": "0.1",
+"titulo": "Cómo se oye una eléctrica",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Sin amplificar, la eléctrica casi no suena. Opciones: amplificador y cable; amplificador de auriculares enchufado a la guitarra (ideal para tocar de noche; tu LEKATO es uno); o interfaz de audio y simulador en el ordenador.",
+"Para los niveles 0 a 4 basta con tocarla sin enchufar; desde el 5 conviene oírla amplificada.",
+"Comprueba que tienes cable (jack 6,35 mm), pilas o batería cargada y que suena por los auriculares."
+],
+"ejercicio": "Elegir y preparar el equipo con la lista.",
+"criterio": "Oyes la guitarra amplificada.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Tengo amplificador o amplificador de auriculares",
+"Tengo cable (si lo necesito) y la batería cargada",
+"Oigo la guitarra amplificada"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"Tengo amplificador o amplificador de auriculares",
+"Tengo cable (si lo necesito) y la batería cargada",
+"Oigo la guitarra amplificada"
+]
+}
+],
+"mas": {}
+},
+{
+"id": "c11-0.2",
+"nivel": 0,
+"num": "0.2",
+"titulo": "Controles de la guitarra",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Volumen, tono y selector de pastillas: la del mástil redonda, la del puente brillante, la intermedia mezcla.",
+"Toca la 6.ª al aire con cada combinación y escucha.",
+"Practica poner sonido redondo y sonido brillante sin mirar."
+],
+"ejercicio": "La 6.ª al aire con cada pastilla y tono.",
+"criterio": "Sabes poner sonido redondo y brillante sin mirar.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"6.ª al aire con la pastilla del mástil",
+"Con la del puente",
+"Con el tono a la mitad",
+"Sonido redondo y brillante sin mirar"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"6.ª al aire con la pastilla del mástil",
+"Con la del puente",
+"Con el tono a la mitad",
+"Sonido redondo y brillante sin mirar"
+]
+}
+],
+"mas": {}
+},
+{
+"id": "c11-0.3",
+"nivel": 0,
+"num": "0.3",
+"titulo": "Afinar y cuidar la afinación",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Las cuerdas finas de la eléctrica se desafinan al apretar fuerte y con los bends. Afina con el Afinador de tu portal de guitarra, siempre subiendo hasta la nota (si te pasas, baja y vuelve a subir).",
+"Comprueba la afinación después de 5 minutos tocando.",
+"Objetivo: afinar en menos de 2 minutos."
+],
+"ejercicio": "Afinar con el Afinador y comprobar tras 5 minutos.",
+"criterio": "Afinas en menos de 2 minutos.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He afinado subiendo hasta cada nota",
+"He comprobado la afinación tras 5 minutos",
+"Afino en menos de 2 minutos"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"He afinado subiendo hasta cada nota",
+"He comprobado la afinación tras 5 minutos",
+"Afino en menos de 2 minutos"
+]
+}
+],
+"mas": {}
+},
+{
+"id": "c11-0.4",
+"nivel": 0,
+"num": "0.4",
+"titulo": "Diagramas y tablaturas de eléctrica",
+"tipo": "test",
+"min": 8,
+"explicacion": [
+"En blues casi todo se escribe en tablatura: 6 líneas, la de arriba la 1.ª cuerda (la más fina) y la de abajo la 6.ª; los números son los trastes y 0 es al aire.",
+"Se lee en voz alta: «cuerda 3, traste 5».",
+"La app te pregunta lecturas de tablatura."
+],
+"ejercicio": "Leer tablatura: qué cuerda y qué traste.",
+"criterio": "8 de 8.",
+"p": {
+"gen": "tablatura"
+},
+"c": {
+"modo": "quiz",
+"n": 8,
+"pct": 100
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira y escucha"
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+1,
+8
+]
+]
+],
+"x": "La pentatónica de La en tablatura: la línea de abajo es la 6.ª cuerda.",
+"paso": 0.35
+},
+{
+"t": "nota",
+"x": "Truco: la tablatura es la guitarra vista desde arriba, con la 6.ª cuerda abajo, como cuando miras el mástil."
+}
+]
+},
+{
+"id": "c11-1.1",
+"nivel": 1,
+"num": "1.1",
+"titulo": "Sujetar la púa",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La púa entre la yema del pulgar y el lateral del índice, asomando 2-3 mm. Muñeca suelta.",
+"Hacia abajo en la 6.ª al aire, un golpe por pulso, 1 minuto a 60 bpm.",
+"Si la púa gira o se cae, sujétala un poco más, pero sin apretar."
+],
+"ejercicio": "Púa hacia abajo en la 6.ª cuerda, negras a 60 bpm, 1 minuto.",
+"criterio": "1 minuto sin que la púa gire ni se caiga.",
+"p": {
+"bpm": 60,
+"patron": "bajos",
+"acordes": [
+"E"
+],
+"compases": 15
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bajos",
+"cajas": [
+"E",
+"E",
+"E",
+"E"
+],
+"bpm": 60
+}
+],
+"mas": {}
+},
+{
+"id": "c11-1.2",
+"nivel": 1,
+"num": "1.2",
+"titulo": "Púa hacia arriba",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Ahora solo hacia arriba, un golpe por pulso. La app marca el pulso (y suena hacia abajo: tú, hacia arriba).",
+"Busca el mismo volumen que hacia abajo: la púa entra un poco inclinada.",
+"1 minuto a 60 bpm."
+],
+"ejercicio": "Solo hacia arriba, negras a 60 bpm.",
+"criterio": "El mismo volumen que hacia abajo.",
+"p": {
+"bpm": 60,
+"patron": "bajos",
+"acordes": [
+"E"
+],
+"compases": 15
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "bajos",
+"cajas": [
+"E",
+"E",
+"E",
+"E"
+],
+"bpm": 60
+}
+],
+"mas": {}
+},
+{
+"id": "c11-1.3",
+"nivel": 1,
+"num": "1.3",
+"titulo": "Púa alternada",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Abajo en el número, arriba en la «y»: la mano nunca repite dirección.",
+"Corcheas en la 6.ª al aire, 2 minutos a 60 bpm.",
+"El movimiento, pequeño y de la muñeca."
+],
+"ejercicio": "Corcheas alternadas en una cuerda, 2 minutos a 60 bpm.",
+"criterio": "2 minutos sin repetir dirección.",
+"p": {
+"bpm": 60,
+"patron": "alternada",
+"acordes": [
+"E"
+],
+"compases": 30
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "alternada",
+"cajas": [
+"E",
+"E",
+"E",
+"E"
+],
+"bpm": 60
+}
+],
+"mas": {}
+},
+{
+"id": "c11-1.4",
+"nivel": 1,
+"num": "1.4",
+"titulo": "Cambiar de cuerda",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Cuatro corcheas en cada cuerda al aire, de la 6.ª a la 1.ª y vuelta, con púa alternada.",
+"La púa no debe tocar las cuerdas vecinas: movimiento pequeño, y el brazo acompaña al cambiar de cuerda.",
+"A 70 bpm."
+],
+"ejercicio": "4 corcheas por cuerda, de la 6.ª a la 1.ª y vuelta, a 70 bpm.",
+"criterio": "Sin tocar cuerdas vecinas a 70 bpm, 3 veces.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-0",
+"6-0",
+"6-0",
+"6-0",
+"5-0",
+"5-0",
+"5-0",
+"5-0",
+"4-0",
+"4-0",
+"4-0",
+"4-0",
+"3-0",
+"3-0",
+"3-0",
+"3-0",
+"2-0",
+"2-0",
+"2-0",
+"2-0",
+"1-0",
+"1-0",
+"1-0",
+"1-0",
+"1-0",
+"1-0",
+"1-0",
+"1-0",
+"2-0",
+"2-0",
+"2-0",
+"2-0",
+"3-0",
+"3-0",
+"3-0",
+"3-0",
+"4-0",
+"4-0",
+"4-0",
+"4-0",
+"5-0",
+"5-0",
+"5-0",
+"5-0",
+"6-0",
+"6-0",
+"6-0",
+"6-0"
+],
+"npb": 2
+},
+"compases": 6
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.429,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.143,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.857,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.571,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.429,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.286,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.714,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.571,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.429,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.857,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.714,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.143,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.571,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 12.0,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 12.429,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 12.857,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 13.286,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 13.714,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 14.143,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 14.571,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 15.0,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 15.429,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 15.857,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 16.286,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 16.714,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 17.143,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 17.571,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 18.0,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 18.429,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 18.857,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 19.286,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 19.714,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 20.143,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.3,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.9,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.1,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.7,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.3,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.9,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.2,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.8,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.1,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.4,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.7,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.3,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.6,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.9,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.2,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.5,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.8,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.1,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.4,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.7,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.3,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.6,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.9,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 10.2,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 10.5,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 10.8,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 11.1,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 11.4,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 11.7,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.0,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.3,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.6,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.9,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 13.2,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 13.5,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 13.8,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 14.1,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "Cuatro corcheas en cada cuerda."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+0
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+6,
+0
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+4,
+0
+]
+],
+[
+[
+4,
+0
+]
+],
+[
+[
+4,
+0
+]
+],
+[
+[
+4,
+0
+]
+],
+[
+[
+3,
+0
+]
+],
+[
+[
+3,
+0
+]
+],
+[
+[
+3,
+0
+]
+],
+[
+[
+3,
+0
+]
+],
+[
+[
+2,
+0
+]
+],
+[
+[
+2,
+0
+]
+],
+[
+[
+2,
+0
+]
+],
+[
+[
+2,
+0
+]
+],
+[
+[
+1,
+0
+]
+],
+[
+[
+1,
+0
+]
+],
+[
+[
+1,
+0
+]
+],
+[
+[
+1,
+0
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-1.5",
+"nivel": 1,
+"num": "1.5",
+"titulo": "Repaso: la araña con púa",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"La araña del Curso 1 (2.2): 1-2-3-4 en cada cuerda de la 6.ª a la 1.ª y 4-3-2-1 de vuelta, ahora con púa alternada.",
+"Un dedo por traste; deja cada dedo puesto hasta que necesites la cuerda siguiente.",
+"Subida y bajada a 70 bpm."
+],
+"ejercicio": "La araña con púa alternada, subida y bajada a 70 bpm.",
+"criterio": "Subida y bajada a 70 bpm, 3 veces.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-1",
+"6-2",
+"6-3",
+"6-4",
+"5-1",
+"5-2",
+"5-3",
+"5-4",
+"4-1",
+"4-2",
+"4-3",
+"4-4",
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-4",
+"1-3",
+"1-2",
+"1-1",
+"2-4",
+"2-3",
+"2-2",
+"2-1",
+"3-4",
+"3-3",
+"3-2",
+"3-1",
+"4-4",
+"4-3",
+"4-2",
+"4-1",
+"5-4",
+"5-3",
+"5-2",
+"5-1",
+"6-4",
+"6-3",
+"6-2",
+"6-1"
+],
+"npb": 2
+},
+"compases": 6
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+41
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.429,
+"n": [
+42
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+43
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+44
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+46
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.143,
+"n": [
+47
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+49
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+51
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.857,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+53
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+54
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+56
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.571,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+58
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.429,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.286,
+"n": [
+61
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.714,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+63
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.571,
+"n": [
+65
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+66
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.429,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.857,
+"n": [
+68
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+68
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.714,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.143,
+"n": [
+66
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.571,
+"n": [
+65
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 12.0,
+"n": [
+63
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 12.429,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 12.857,
+"n": [
+61
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 13.286,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 13.714,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 14.143,
+"n": [
+58
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 14.571,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 15.0,
+"n": [
+56
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 15.429,
+"n": [
+54
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 15.857,
+"n": [
+53
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 16.286,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 16.714,
+"n": [
+51
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 17.143,
+"n": [
+49
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 17.571,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 18.0,
+"n": [
+47
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 18.429,
+"n": [
+46
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 18.857,
+"n": [
+44
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 19.286,
+"n": [
+43
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 19.714,
+"n": [
+42
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 20.143,
+"n": [
+41
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+41
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.3,
+"n": [
+42
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+43
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.9,
+"n": [
+44
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+46
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+47
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.1,
+"n": [
+49
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+51
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.7,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+53
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.3,
+"n": [
+54
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+56
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.9,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.2,
+"n": [
+58
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.8,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.1,
+"n": [
+61
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.4,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.7,
+"n": [
+63
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+65
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.3,
+"n": [
+66
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.6,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.9,
+"n": [
+68
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.2,
+"n": [
+68
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.5,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.8,
+"n": [
+66
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.1,
+"n": [
+65
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.4,
+"n": [
+63
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.7,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+61
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.3,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.6,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 9.9,
+"n": [
+58
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 10.2,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 10.5,
+"n": [
+56
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 10.8,
+"n": [
+54
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 11.1,
+"n": [
+53
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 11.4,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 11.7,
+"n": [
+51
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.0,
+"n": [
+49
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.3,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.6,
+"n": [
+47
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 12.9,
+"n": [
+46
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 13.2,
+"n": [
+44
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 13.5,
+"n": [
+43
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 13.8,
+"n": [
+42
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 14.1,
+"n": [
+41
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "La araña."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+1
+]
+],
+[
+[
+6,
+2
+]
+],
+[
+[
+6,
+3
+]
+],
+[
+[
+6,
+4
+]
+],
+[
+[
+5,
+1
+]
+],
+[
+[
+5,
+2
+]
+],
+[
+[
+5,
+3
+]
+],
+[
+[
+5,
+4
+]
+],
+[
+[
+4,
+1
+]
+],
+[
+[
+4,
+2
+]
+],
+[
+[
+4,
+3
+]
+],
+[
+[
+4,
+4
+]
+],
+[
+[
+3,
+1
+]
+],
+[
+[
+3,
+2
+]
+],
+[
+[
+3,
+3
+]
+],
+[
+[
+3,
+4
+]
+],
+[
+[
+2,
+1
+]
+],
+[
+[
+2,
+2
+]
+],
+[
+[
+2,
+3
+]
+],
+[
+[
+2,
+4
+]
+],
+[
+[
+1,
+1
+]
+],
+[
+[
+1,
+2
+]
+],
+[
+[
+1,
+3
+]
+],
+[
+[
+1,
+4
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-2.1",
+"nivel": 2,
+"num": "2.1",
+"titulo": "Del tresillo al shuffle",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Primero palmas en tresillo (tres por pulso, iguales). Después, callando la del medio: «1 – a, 2 – a». Eso es el shuffle: largo-corto.",
+"La app da las palmas contigo; quítalo para comprobarte.",
+"8 compases a 60 bpm de cada."
+],
+"ejercicio": "Palmas en tresillo y luego en shuffle, 8 compases a 60 bpm.",
+"criterio": "8 compases de shuffle a 60 bpm.",
+"p": {
+"bpm": 60,
+"patron": "tresilloPalmas",
+"acordes": [
+"A"
+],
+"compases": 8
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Tresillo",
+"patron": "tresilloPalmas",
+"compases": 8,
+"n": 1
+},
+{
+"t": "Shuffle",
+"patron": "shufflePalmas",
+"compases": 8,
+"n": 2
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Tresillo",
+"tipo": "rasgueo",
+"acordes": [
+"A",
+"A"
+],
+"patron": "tresilloPalmas",
+"bpm": 60,
+"vueltas": 1
+},
+{
+"t": "Shuffle",
+"tipo": "rasgueo",
+"acordes": [
+"A",
+"A"
+],
+"patron": "shufflePalmas",
+"bpm": 60,
+"vueltas": 1
+}
+],
+"x": "Del tresillo al shuffle: se calla la del medio."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "tresilloPalmas",
+"cajas": [
+"A",
+"A",
+"A",
+"A"
+],
+"bpm": 60
+}
+],
+"mas": {}
+},
+{
+"id": "c11-2.2",
+"nivel": 2,
+"num": "2.2",
+"titulo": "Shuffle en una cuerda",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La 5.ª cuerda al aire con púa: abajo en el pulso y arriba en la «a».",
+"Largo-corto, siempre igual.",
+"16 compases a 70 bpm."
+],
+"ejercicio": "Shuffle en la 5.ª al aire, 16 compases a 70 bpm.",
+"criterio": "16 compases a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "shuffleCuerda",
+"acordes": [
+"A"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "shuffleCuerda",
+"cajas": [
+"A",
+"A",
+"A",
+"A"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-2.3",
+"nivel": 2,
+"num": "2.3",
+"titulo": "Apagar las cuerdas que no suenan",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Amplificada, suena todo. La palma derecha descansa sobre las cuerdas más graves que la que tocas, y los dedos libres de la izquierda rozan las más agudas.",
+"Graba el shuffle de 2.2 con el amplificador y escucha: solo debe oírse la 5.ª cuerda.",
+"Repite hasta que la grabación salga limpia."
+],
+"ejercicio": "Grabar el shuffle de 2.2 amplificado y comprobar que solo suena la cuerda tocada.",
+"criterio": "En la grabación solo se oye la cuerda tocada.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He tocado el shuffle con la guitarra amplificada",
+"La palma apaga las graves y la izquierda las agudas",
+"En la grabación solo se oye la cuerda tocada"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"He tocado el shuffle con la guitarra amplificada",
+"La palma apaga las graves y la izquierda las agudas",
+"En la grabación solo se oye la cuerda tocada"
+]
+}
+],
+"mas": {}
+},
+{
+"id": "c11-2.4",
+"nivel": 2,
+"num": "2.4",
+"titulo": "Repaso: shuffle alternando cuerdas",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Shuffle alternando la 6.ª (Mi) y la 5.ª (La) cada compás.",
+"Apaga la cuerda que no toca con la palma.",
+"16 compases a 70 bpm."
+],
+"ejercicio": "Shuffle alternando las cuerdas 6 y 5 cada compás, 16 compases a 70 bpm.",
+"criterio": "16 compases a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "shuffleCuerda",
+"acordes": [
+"E",
+"A"
+],
+"compases": 16
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "shuffleCuerda",
+"cajas": [
+"E",
+"A",
+"E",
+"A"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-3.1",
+"nivel": 3,
+"num": "3.1",
+"titulo": "La estructura del blues de 12 compases",
+"tipo": "test",
+"min": 12,
+"explicacion": [
+"12 compases: 4 de I, 2 de IV, 2 de I, 1 de V, 1 de IV, 2 de I. En La: A, D, E. El compás 12 suele ir al V para volver a empezar.",
+"Escucha la vuelta en la app con las 12 cajas y cuenta los compases en voz alta. Después escucha tres blues que te gusten contando con la estructura delante.",
+"La app te pregunta qué acorde suena en cada compás, en La, Mi y Sol."
+],
+"ejercicio": "Escuchar el blues contando compases y responder qué acorde va en cada uno.",
+"criterio": "11 de 12 bien.",
+"p": {
+"gen": "blues12"
+},
+"c": {
+"modo": "quiz",
+"n": 12,
+"pct": 90
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha y cuenta"
+},
+{
+"t": "cajas",
+"lista": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"x": "Una vuelta de blues en La: sigue el cursor y cuenta los compases."
+},
+{
+"t": "tabla",
+"cab": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12"
+],
+"filas": [
+[
+"I",
+"I",
+"I",
+"I",
+"IV",
+"IV",
+"I",
+"I",
+"V",
+"IV",
+"I",
+"V"
+],
+[
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+]
+]
+}
+]
+},
+{
+"id": "c11-3.2",
+"nivel": 3,
+"num": "3.2",
+"titulo": "Acompañamiento de dos notas",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"En vez del acorde, dos cuerdas: la 5.ª al aire (La) y el traste 2 de la 4.ª (Mi, la quinta): A5.",
+"En shuffle, con púa abajo-arriba, apagando las demás cuerdas.",
+"8 compases a 70 bpm."
+],
+"ejercicio": "A5 en shuffle, 8 compases a 70 bpm.",
+"criterio": "8 compases a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "shuffle5",
+"acordes": [
+"A5"
+],
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "acordes",
+"lista": [
+"A5"
+]
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "shuffle5",
+"cajas": [
+"A5",
+"A5",
+"A5",
+"A5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-3.3",
+"nivel": 3,
+"num": "3.3",
+"titulo": "El boogie",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El dedo 3 añade el traste 4 de la 4.ª (Fa♯, la sexta) en el 2 y el 4: quinta, quinta, sexta, sexta… en shuffle. El sonido clásico de Chuck Berry.",
+"El dedo 1 no se levanta del traste 2.",
+"8 compases a 70 bpm."
+],
+"ejercicio": "El boogie en La, 8 compases a 70 bpm.",
+"criterio": "8 compases a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "boogie",
+"acordes": [
+"A5"
+],
+"compases": 8
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie",
+"cajas": [
+"A5",
+"A5",
+"A5",
+"A5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-3.4",
+"nivel": 3,
+"num": "3.4",
+"titulo": "El boogie en Re y en Mi",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La misma forma en las cuerdas 4-3 (Re: 4.ª al aire y 3.ª traste 2/4) y en las 6-5 (Mi: 6.ª al aire y 5.ª traste 2/4).",
+"Son el IV y el V del blues en La: los necesitarás en la vuelta completa.",
+"8 compases de cada uno a 70 bpm."
+],
+"ejercicio": "Boogie en Re y en Mi, 8 compases de cada uno a 70 bpm.",
+"criterio": "8 compases de cada uno.",
+"p": {
+"bpm": 70,
+"patron": "boogie",
+"acordes": [
+"D5"
+],
+"compases": 8
+},
+"c": {
+"modo": "pasos",
+"pasos": [
+{
+"t": "Re (cuerdas 4-3)",
+"acordes": [
+"D5"
+],
+"compases": 8,
+"n": 1
+},
+{
+"t": "Mi (cuerdas 6-5)",
+"acordes": [
+"E5"
+],
+"compases": 8,
+"n": 1
+}
+]
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie",
+"cajas": [
+"D5",
+"D5",
+"D5",
+"D5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-3.5",
+"nivel": 3,
+"num": "3.5",
+"titulo": "Los 12 compases completos",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El blues en La con boogie: A, D y E en su sitio, contando los compases en voz alta.",
+"Los cambios de cuerda tienen que llegar al 1 justo: prepara el cambio en la última «a».",
+"3 vueltas sin perderte a 70 bpm."
+],
+"ejercicio": "El blues en La con boogie, 3 vueltas a 70 bpm.",
+"criterio": "3 vueltas sin perderte, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "boogie",
+"acordes": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5"
+],
+"compases": 36
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie",
+"cajas": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-3.6",
+"nivel": 3,
+"num": "3.6",
+"titulo": "El turnaround y el final",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"En cada vuelta, el compás 12 va al V (E) para volver a empezar: es el turnaround. En la última vuelta, el compás 12 se queda en La y la app termina con un golpe final.",
+"El boogie completo añade la séptima menor en el 3 (dedo 4, traste 5): quinta, sexta, séptima, sexta.",
+"3 vueltas + final a 70 bpm."
+],
+"ejercicio": "3 vueltas con turnaround y el final, a 70 bpm.",
+"criterio": "3 vueltas + final, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5",
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5",
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"A5"
+],
+"compases": 36
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-3.7",
+"nivel": 3,
+"num": "3.7",
+"titulo": "Acordes de séptima: A7, D7 y E7",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"El color del blues: los tres acordes son de séptima (de dominante). Ver Curso 9, lección 2.4.",
+"Rasgueados en shuffle: abajo en el pulso, arriba en la «a».",
+"2 vueltas a 70 bpm."
+],
+"ejercicio": "Los 12 compases rasgueados con A7, D7 y E7 en shuffle, 2 vueltas a 70 bpm.",
+"criterio": "2 vueltas a 70 bpm, 2 veces.",
+"p": {
+"bpm": 70,
+"patron": "shuffle7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 2
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "acordes",
+"lista": [
+"A7",
+"D7",
+"E7"
+]
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "shuffle7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-4.1",
+"nivel": 4,
+"num": "4.1",
+"titulo": "La pentatónica: cuerdas 6 y 5",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Primera posición de la pentatónica de La, cuerdas 6 y 5: traste 5 y 8 en la 6.ª (dedos 1 y 4), 5 y 7 en la 5.ª (dedos 1 y 3).",
+"Sube y baja en corcheas con púa alternada, sin mirar.",
+"A 60 bpm."
+],
+"ejercicio": "Cuerdas 6 y 5, subir y bajar en corcheas a 60 bpm.",
+"criterio": "Sin mirar, a 60 bpm, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-5",
+"6-8",
+"5-5",
+"5-7",
+"5-7",
+"5-5",
+"6-8",
+"6-5"
+],
+"npb": 2
+},
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.5,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Cuerdas 6 y 5."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+6,
+5
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-4.2",
+"nivel": 4,
+"num": "4.2",
+"titulo": "Cuerdas 4 y 3",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Cuerdas 4 y 3: traste 5 y 7 en las dos (dedos 1 y 3).",
+"Igual: subir y bajar, sin mirar.",
+"A 60 bpm."
+],
+"ejercicio": "Cuerdas 4 y 3 a 60 bpm.",
+"criterio": "Sin mirar, a 60 bpm, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"4-5",
+"4-7",
+"3-5",
+"3-7",
+"3-7",
+"3-5",
+"4-7",
+"4-5"
+],
+"npb": 2
+},
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.5,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.667,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Cuerdas 4 y 3."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+4,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+5
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-4.3",
+"nivel": 4,
+"num": "4.3",
+"titulo": "Cuerdas 2 y 1",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Cuerdas 2 y 1: traste 5 y 8 en las dos (dedos 1 y 4).",
+"Sin mirar.",
+"A 60 bpm."
+],
+"ejercicio": "Cuerdas 2 y 1 a 60 bpm.",
+"criterio": "Sin mirar, a 60 bpm, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"2-5",
+"2-8",
+"1-5",
+"1-8",
+"1-8",
+"1-5",
+"2-8",
+"2-5"
+],
+"npb": 2
+},
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.5,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.667,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Cuerdas 2 y 1."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+2,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+5
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-4.4",
+"nivel": 4,
+"num": "4.4",
+"titulo": "La escala entera",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Las seis cuerdas, subiendo y bajando, en corcheas.",
+"Un dedo por traste (1 en el 5, 3 en el 7, 4 en el 8).",
+"A 70 bpm, 3 veces."
+],
+"ejercicio": "La escala entera arriba y abajo a 70 bpm.",
+"criterio": "70 bpm en corcheas, 3 veces.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-5",
+"6-8",
+"5-5",
+"5-7",
+"4-5",
+"4-7",
+"3-5",
+"3-7",
+"2-5",
+"2-8",
+"1-5",
+"1-8",
+"1-5",
+"2-8",
+"2-5",
+"3-7",
+"3-5",
+"4-7",
+"4-5",
+"5-7",
+"5-5",
+"6-8",
+"6-5",
+"6-5"
+],
+"npb": 2
+},
+"compases": 3
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.429,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.143,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.857,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+72
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.571,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.429,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.286,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.714,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.571,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.429,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.857,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.3,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.9,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.1,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.7,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.3,
+"n": [
+72
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.9,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.2,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.8,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.1,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.4,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.7,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.3,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.6,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.9,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "La pentatónica entera."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+5
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-4.5",
+"nivel": 4,
+"num": "4.5",
+"titulo": "La nota La (la raíz)",
+"tipo": "test",
+"min": 10,
+"explicacion": [
+"La es la nota de reposo: traste 5 de la 6.ª y de la 1.ª, y traste 7 de la 4.ª.",
+"Toca la escala parando en cada La y diciéndolo en voz alta.",
+"La app te pregunta notas de la escala y dónde están las raíces."
+],
+"ejercicio": "Tocar la escala parando en cada La; preguntas sobre las notas de la pentatónica.",
+"criterio": "9 de 10.",
+"p": {
+"gen": "penta"
+},
+"c": {
+"modo": "quiz",
+"n": 10,
+"pct": 90
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Mira"
+},
+{
+"t": "mastil",
+"desde": 4,
+"hasta": 9,
+"marcas": [
+{
+"c": 6,
+"f": 5,
+"col": "ok"
+},
+{
+"c": 6,
+"f": 8
+},
+{
+"c": 5,
+"f": 5
+},
+{
+"c": 5,
+"f": 7
+},
+{
+"c": 4,
+"f": 5
+},
+{
+"c": 4,
+"f": 7,
+"col": "ok"
+},
+{
+"c": 3,
+"f": 5
+},
+{
+"c": 3,
+"f": 7
+},
+{
+"c": 2,
+"f": 5
+},
+{
+"c": 2,
+"f": 8
+},
+{
+"c": 1,
+"f": 5,
+"col": "ok"
+},
+{
+"c": 1,
+"f": 8
+}
+],
+"x": "La pentatónica de La: las tres raíces están marcadas en verde."
+}
+]
+},
+{
+"id": "c11-4.6",
+"nivel": 4,
+"num": "4.6",
+"titulo": "Repaso: grupos de tres",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"La escala en grupos de tres notas: 1-2-3, 2-3-4, 3-4-5… Es el primer ejercicio que suena a solo.",
+"Púa alternada estricta.",
+"A 60 bpm sin errores."
+],
+"ejercicio": "La escala en grupos de 3 a 60 bpm.",
+"criterio": "A 60 bpm sin errores, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-5",
+"6-8",
+"5-5",
+"6-8",
+"5-5",
+"5-7",
+"5-5",
+"5-7",
+"4-5",
+"5-7",
+"4-5",
+"4-7",
+"4-5",
+"4-7",
+"3-5",
+"4-7",
+"3-5",
+"3-7",
+"3-5",
+"3-7",
+"2-5",
+"3-7",
+"2-5",
+"2-8",
+"2-5",
+"2-8",
+"1-5",
+"2-8",
+"1-5",
+"1-8",
+"1-8",
+"-"
+],
+"npb": 2
+},
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.5,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.5,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 7.0,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 7.5,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 8.0,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 8.5,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 9.5,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 10.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 10.5,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 11.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 11.5,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 12.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 12.5,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 13.0,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 13.5,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 14.0,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 14.5,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 15.0,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.667,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.667,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.333,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.667,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.333,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.667,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 5.333,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 5.667,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 6.333,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 6.667,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 7.0,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 7.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 7.667,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 8.0,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 8.333,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 8.667,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 9.333,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 9.667,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 10.0,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Grupos de tres."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+2,
+8
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-5.1",
+"nivel": 5,
+"num": "5.1",
+"titulo": "Slide",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Deslizar el dedo de un traste a otro sin soltar la presión: suena la segunda nota sin nuevo ataque. Ejercicio: cuerda 3, traste 5 → 7.",
+"Usa el dedo 3 (o el 1) y mantén la presión durante todo el recorrido.",
+"10 veces seguidas con la segunda nota clara."
+],
+"ejercicio": "Slide en la 3.ª cuerda, traste 5 → 7.",
+"criterio": "La segunda nota suena sin nuevo ataque, 10 veces.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Slide 5 → 7 en la 3.ª, la segunda nota se oye",
+"10 veces seguidas limpias",
+"Slide de vuelta 7 → 5"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Slide 5 → 7 en la 3.ª",
+"tipo": "ev",
+"ev": [
+{
+"t": 0,
+"n": [
+60
+],
+"d": 0.25,
+"v": 0.8
+},
+{
+"t": 0.18,
+"n": [
+61
+],
+"d": 0.08,
+"v": 0.45
+},
+{
+"t": 0.26,
+"n": [
+62
+],
+"d": 1.4,
+"v": 0.75
+}
+]
+}
+]
+},
+{
+"t": "nota",
+"x": "En tablatura: 5/7 (sube) o 7\\5 (baja)."
+}
+],
+"mas": {}
+},
+{
+"id": "c11-5.2",
+"nivel": 5,
+"num": "5.2",
+"titulo": "Hammer-on y pull-off",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Hammer-on: tocas el traste 5 de la 1.ª y el dedo 4 cae en el 8 sin volver a pulsar. Pull-off: desde el 8, el dedo tira de la cuerda hacia abajo al soltarla y suena el 5. Requisito: Curso 1 nivel 4.",
+"En la 1.ª y luego en la 2.ª cuerda.",
+"10 veces limpias."
+],
+"ejercicio": "5 → 8 y vuelta con ligados en las cuerdas 1 y 2.",
+"criterio": "10 veces limpias (el ejercicio 3 veces seguidas).",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"1-5",
+"1-8^h",
+"1-8",
+"1-5^p",
+"2-5",
+"2-8^h",
+"2-8",
+"2-5^p"
+],
+"npb": 2
+},
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.5,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.667,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Ligados en la pentatónica."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+1,
+5
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+5
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-5.3",
+"nivel": 5,
+"num": "5.3",
+"titulo": "Bend de un tono",
+"tipo": "tarea",
+"min": 15,
+"explicacion": [
+"Empujar la cuerda hacia arriba para subir la nota: desde el traste 7 de la 3.ª hasta que suene como el traste 9 (un tono). Se usan los dedos 3, 2 y 1 juntos en la cuerda.",
+"Primero toca el traste 9 para oír el destino; luego haz el bend desde el 7 y compáralo. Comprueba con el Afinador (tiene que marcar La).",
+"8 de 10 afinados."
+],
+"ejercicio": "Bend de un tono desde el traste 7 de la 3.ª.",
+"criterio": "El Afinador marca la nota correcta 8 de 10 veces.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He tocado el traste 9 para oír el destino",
+"Bend desde el 7 con tres dedos juntos",
+"El Afinador marca La al llegar 8 de 10 veces"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Destino: traste 9",
+"tipo": "ev",
+"ev": [
+{
+"t": 0,
+"n": [
+64
+],
+"d": 1.2,
+"v": 0.8
+}
+]
+},
+{
+"t": "Bend 7 → 9 (aproximado)",
+"tipo": "ev",
+"ev": [
+{
+"t": 0,
+"n": [
+62
+],
+"d": 0.3,
+"v": 0.8
+},
+{
+"t": 0.22,
+"n": [
+63
+],
+"d": 0.12,
+"v": 0.5
+},
+{
+"t": 0.32,
+"n": [
+64
+],
+"d": 1.3,
+"v": 0.75
+}
+]
+}
+],
+"x": "La app no puede curvar la nota: suena por pasos. El tuyo debe ser continuo."
+}
+],
+"mas": {}
+},
+{
+"id": "c11-5.4",
+"nivel": 5,
+"num": "5.4",
+"titulo": "Bend de medio tono y bend-and-release",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Medio tono: subir solo un traste de distancia (del 7 al 8). Bend-and-release: subir, mantener y volver a la nota de partida sin soltar la cuerda.",
+"Compara siempre con la nota de destino tocada normal.",
+"8 de 10 afinados."
+],
+"ejercicio": "Bends de medio tono y bend-and-release en la 3.ª y la 2.ª.",
+"criterio": "8 de 10 afinados.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"Bend de medio tono afinado",
+"Bend-and-release que vuelve a la nota de partida",
+"8 de 10 afinados con el Afinador"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"Bend de medio tono afinado",
+"Bend-and-release que vuelve a la nota de partida",
+"8 de 10 afinados con el Afinador"
+]
+}
+],
+"mas": {}
+},
+{
+"id": "c11-5.5",
+"nivel": 5,
+"num": "5.5",
+"titulo": "Vibrato",
+"tipo": "tarea",
+"min": 12,
+"explicacion": [
+"Pequeños bends repetidos con el giro de la muñeca (como girar el pomo de una puerta), no con el dedo. En el traste 7 de la 2.ª cuerda.",
+"Lento y regular: al ritmo de corcheas a 60 bpm (dos oscilaciones por pulso).",
+"4 segundos de vibrato regular."
+],
+"ejercicio": "Vibrato lento en el traste 7 de la 2.ª.",
+"criterio": "4 segundos de vibrato regular.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"El vibrato sale de la muñeca",
+"Regular, al ritmo de corcheas a 60 bpm",
+"4 segundos seguidos"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"El vibrato sale de la muñeca",
+"Regular, al ritmo de corcheas a 60 bpm",
+"4 segundos seguidos"
+]
+}
+],
+"mas": {}
+},
+{
+"id": "c11-5.6",
+"nivel": 5,
+"num": "5.6",
+"titulo": "Repaso: una frase con todo",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Una frase de 4 notas: slide en la 3.ª (5 → 7), bend de un tono en el 7 de la 3.ª, la 2.ª en el 5 y final en La (4.ª, traste 7) con vibrato.",
+"En la tablatura no se ven los adornos: sigue la explicación.",
+"5 veces igual."
+],
+"ejercicio": "La frase con slide, bend y vibrato final.",
+"criterio": "5 veces igual.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"3-5",
+"-",
+"3-7",
+"-",
+"2-5",
+"-",
+"3-7",
+"-",
+"4-7",
+"-",
+"-",
+"-",
+"-",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 2
+},
+"c": {
+"modo": "limpias",
+"n": 5
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.667,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "La frase sin adornos (la app no hace bends)."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+4,
+7
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-6.1",
+"nivel": 6,
+"num": "6.1",
+"titulo": "Lick de apertura",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Una frase que baja desde la 1.ª cuerda hasta la raíz: para empezar un solo en el compás 1.",
+"Método del Curso 3: bucle de 2 compases, tres limpias, sube de 5 en 5.",
+"Después, tócalo en el compás 1 de la pista (lección 6.5)."
+],
+"ejercicio": "El lick por bucles hasta 3 limpias a 70 bpm.",
+"criterio": "3 limpias a 70 bpm.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"1-8",
+"1-5",
+"2-8",
+"2-5",
+"3-7",
+"3-5",
+"4-7",
+"-",
+"4-5",
+"-",
+"6-8",
+"6-5",
+"-",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 2
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+72
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.571,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.429,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.286,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.857,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+72
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.4,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.6,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.4,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "Lick de apertura (original)."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+6,
+5
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-6.2",
+"nivel": 6,
+"num": "6.2",
+"titulo": "Lick con bend en la 3.ª",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"El traste 9 de la tablatura es el destino del bend: en la guitarra, haz bend de un tono desde el 7. Requisito: 5.3.",
+"El bend tiene que llegar afinado dentro del lick.",
+"3 limpias a 70 bpm."
+],
+"ejercicio": "El lick con bend afinado, 3 limpias a 70 bpm.",
+"criterio": "Bend afinado dentro del lick, 3 limpias a 70 bpm.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"3-7",
+"-",
+"3-9",
+"-",
+"3-7",
+"2-5",
+"-",
+"3-7",
+"3-5",
+"-",
+"4-7",
+"-",
+"-",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 2
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.286,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.143,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.6,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.2,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "El lick (el 9 es el destino del bend)."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+9
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-6.3",
+"nivel": 6,
+"num": "6.3",
+"titulo": "Lick de cierre en la raíz",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"La frase que descansa en La (4.ª, traste 7) con vibrato: para terminar en el compás 11.",
+"Deja sonar la última nota con vibrato.",
+"3 limpias a 70 bpm."
+],
+"ejercicio": "El lick de cierre, 3 limpias a 70 bpm.",
+"criterio": "3 limpias a 70 bpm.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"2-8",
+"2-5",
+"3-7",
+"3-5",
+"4-7",
+"-",
+"-",
+"-",
+"4-7",
+"-",
+"-",
+"-",
+"-",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 2
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.571,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.429,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.4,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "Lick de cierre."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+7
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-6.4",
+"nivel": 6,
+"num": "6.4",
+"titulo": "Turnaround",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"La frase de los compases 11-12 que vuelve al principio: La en la 1.ª (traste 5) mientras la 3.ª baja 6-5-4-3, la 5.ª al aire y el E7 final.",
+"Toca las dos notas a la vez con púa o con púa y dedo.",
+"3 limpias sin perder el 1 siguiente."
+],
+"ejercicio": "El turnaround, 3 limpias a 70 bpm.",
+"criterio": "3 limpias sin perder el «1» siguiente.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"1-5+3-6",
+"-",
+"1-5+3-5",
+"-",
+"1-5+3-4",
+"-",
+"1-5+3-3",
+"-",
+"5-0",
+"-",
+"-",
+"-",
+"6-0+4-0+3-1",
+"-",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 2
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.0,
+"n": [
+61
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+59
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+58
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+40
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+56
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.0,
+"n": [
+61
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+59
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+58
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+40
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+56
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "El turnaround clásico (original)."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+1,
+5
+],
+[
+3,
+6
+]
+],
+[
+[
+1,
+5
+],
+[
+3,
+5
+]
+],
+[
+[
+1,
+5
+],
+[
+3,
+4
+]
+],
+[
+[
+1,
+5
+],
+[
+3,
+3
+]
+],
+[
+[
+5,
+0
+]
+],
+[
+[
+6,
+0
+],
+[
+4,
+0
+],
+[
+3,
+1
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-6.5",
+"nivel": 6,
+"num": "6.5",
+"titulo": "Repaso: los cuatro licks en su sitio",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Una vuelta de 12 compases con los licks en su sitio: apertura (compás 1), bend (5), cierre (11) y turnaround (11-12). En los demás compases, silencio o notas largas.",
+"La app hace de banda.",
+"2 vueltas seguidas a 70 bpm."
+],
+"ejercicio": "Los 4 licks sobre la banda, 2 vueltas a 70 bpm.",
+"criterio": "2 vueltas seguidas a 70 bpm.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "tabla",
+"cab": [
+"Compás",
+"Lick"
+],
+"filas": [
+[
+"1",
+"Apertura (6.1)"
+],
+[
+"5",
+"Bend (6.2)"
+],
+[
+"11",
+"Cierre (6.3)"
+],
+[
+"11-12",
+"Turnaround (6.4)"
+]
+]
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-7.1",
+"nivel": 7,
+"num": "7.1",
+"titulo": "Una sola nota",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Improvisar empieza por el ritmo. Sobre la banda, solo la nota La (4.ª, traste 7), con ritmos distintos: largas, cortas, repetidas, silencios.",
+"Regla: no repetir el mismo ritmo dos compases seguidos.",
+"2 vueltas."
+],
+"ejercicio": "Solo La, con ritmos distintos, 2 vueltas.",
+"criterio": "2 vueltas sin repetir ritmo dos compases seguidos.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-7.2",
+"nivel": 7,
+"num": "7.2",
+"titulo": "Dos y tres notas",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Lo mismo con La y Do (traste 5 de la 3.ª); después con La, Do y Re (traste 7 de la 3.ª).",
+"Sigue pensando en el ritmo: las notas son la excusa.",
+"2 vueltas con cada grupo."
+],
+"ejercicio": "Dos notas y luego tres, 2 vueltas con cada grupo.",
+"criterio": "2 vueltas con cada grupo.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-7.3",
+"nivel": 7,
+"num": "7.3",
+"titulo": "Pregunta y respuesta",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Una frase de 2 compases y 2 compases de silencio (o una respuesta). Dejar espacio también es tocar: deja que la banda hable.",
+"Usa la pentatónica entera.",
+"2 vueltas."
+],
+"ejercicio": "Frases de 2 compases con silencios, 2 vueltas.",
+"criterio": "2 vueltas con frases y silencios.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-7.4",
+"nivel": 7,
+"num": "7.4",
+"titulo": "Seguir los cambios",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Cuando llega el IV (D7, compás 5), termina la frase en Re; en el V (E7, compás 9), en Mi; en el I, en La.",
+"Las cajas de la app te dicen en qué compás vas.",
+"3 vueltas acertando los cambios."
+],
+"ejercicio": "Frases que terminan en la nota del acorde, 3 vueltas.",
+"criterio": "Aciertas los cambios en 3 vueltas.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 36
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "tabla",
+"cab": [
+"Acorde",
+"Nota para terminar",
+"Dónde"
+],
+"filas": [
+[
+"A7 (I)",
+"La",
+"4.ª traste 7, 1.ª traste 5"
+],
+[
+"D7 (IV)",
+"Re",
+"3.ª traste 7, 5.ª traste 5"
+],
+[
+"E7 (V)",
+"Mi",
+"2.ª traste 5, 5.ª traste 7"
+]
+]
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-7.5",
+"nivel": 7,
+"num": "7.5",
+"titulo": "Un solo con licks y frases propias",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"2 vueltas mezclando los licks del nivel 6 y frases tuyas. Grábalo y escúchalo.",
+"Pregunta y respuesta, notas de los acordes y algún bend.",
+"Es tu primer solo de blues."
+],
+"ejercicio": "Un solo de 2 vueltas, grabado y escuchado.",
+"criterio": "2 vueltas grabadas y escuchadas.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.1",
+"nivel": 8,
+"num": "8.1",
+"titulo": "La escala de blues (la nota blue)",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"La pentatónica más la quinta bemol (Mi♭ en La): traste 6 de la 5.ª y traste 8 de la 3.ª. Se usa de paso, nunca para terminar.",
+"Subir y bajar; después inventa una frase que pase por la nota blue.",
+"A 70 bpm."
+],
+"ejercicio": "La escala de blues entera a 70 bpm y una frase con la nota blue.",
+"criterio": "La escala a 70 bpm y una frase con la nota blue, 3 veces.",
+"p": {
+"bpm": 70,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-5",
+"6-8",
+"5-5",
+"5-6",
+"5-7",
+"4-5",
+"4-7",
+"3-5",
+"3-7",
+"3-8",
+"2-5",
+"2-8",
+"1-5",
+"1-8",
+"1-5",
+"2-8",
+"2-5",
+"3-8",
+"3-7",
+"3-5",
+"4-7",
+"4-5",
+"5-7",
+"5-6",
+"5-5",
+"6-8",
+"6-5",
+"6-5",
+"-",
+"-"
+],
+"npb": 2
+},
+"compases": 4
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.429,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 0.857,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.286,
+"n": [
+51
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 1.714,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.143,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 2.571,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.429,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 3.857,
+"n": [
+63
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.286,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 4.714,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.143,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 5.571,
+"n": [
+72
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+69
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.429,
+"n": [
+67
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 6.857,
+"n": [
+64
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.286,
+"n": [
+63
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 7.714,
+"n": [
+62
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.143,
+"n": [
+60
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 8.571,
+"n": [
+57
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+55
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.429,
+"n": [
+52
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 9.857,
+"n": [
+51
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.286,
+"n": [
+50
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 10.714,
+"n": [
+48
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.143,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+},
+{
+"t": 11.571,
+"n": [
+45
+],
+"d": 0.943,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.3,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.6,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 0.9,
+"n": [
+51
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.2,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 1.8,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.1,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.4,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 2.7,
+"n": [
+63
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.3,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.6,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 3.9,
+"n": [
+72
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.2,
+"n": [
+69
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+67
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 4.8,
+"n": [
+64
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.1,
+"n": [
+63
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.4,
+"n": [
+62
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 5.7,
+"n": [
+60
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+57
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.3,
+"n": [
+55
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.6,
+"n": [
+52
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 6.9,
+"n": [
+51
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.2,
+"n": [
+50
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.5,
+"n": [
+48
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 7.8,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+},
+{
+"t": 8.1,
+"n": [
+45
+],
+"d": 0.66,
+"v": 0.8
+}
+]
+}
+],
+"x": "La escala de blues de La."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+5
+]
+],
+[
+[
+6,
+8
+]
+],
+[
+[
+5,
+5
+]
+],
+[
+[
+5,
+6
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+8
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+5
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+3,
+8
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+5
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+5
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+6
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.2",
+"nivel": 8,
+"num": "8.2",
+"titulo": "Segunda posición de la pentatónica",
+"tipo": "pulso",
+"min": 12,
+"explicacion": [
+"Las mismas cinco notas a partir del traste 8. Enlaza con la primera porque comparten notas (las del traste 8).",
+"Se aprende de dos en dos cuerdas, como el nivel 4.",
+"Pasar de la 1.ª a la 2.ª posición y volver sin parar a 60 bpm."
+],
+"ejercicio": "La 2.ª posición y el enlace con la 1.ª a 60 bpm.",
+"criterio": "Pasas de una posición a otra sin parar a 60 bpm, 3 veces.",
+"p": {
+"bpm": 60,
+"ts": "4/4",
+"tab": {
+"notas": [
+"6-8",
+"6-10",
+"5-7",
+"5-10",
+"4-7",
+"4-10",
+"3-7",
+"3-9",
+"2-8",
+"2-10",
+"1-8",
+"1-10",
+"1-10",
+"1-8",
+"2-10",
+"2-8",
+"3-9",
+"3-7",
+"4-10",
+"4-7",
+"5-10",
+"5-7",
+"6-10",
+"6-8",
+"6-5",
+"6-8",
+"5-5",
+"5-7",
+"5-7",
+"5-5",
+"6-8",
+"6-5"
+],
+"npb": 2
+},
+"compases": 5
+},
+"c": {
+"modo": "limpias",
+"n": 3
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Despacio",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 0.5,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 2.5,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 3.5,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 4.5,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 5.5,
+"n": [
+74
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+74
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 6.5,
+"n": [
+72
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 7.0,
+"n": [
+69
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 7.5,
+"n": [
+67
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 8.0,
+"n": [
+64
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 8.5,
+"n": [
+62
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+60
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 9.5,
+"n": [
+57
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 10.0,
+"n": [
+55
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 10.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 11.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 11.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 12.0,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 12.5,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 13.0,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 13.5,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 14.0,
+"n": [
+52
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 14.5,
+"n": [
+50
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 15.0,
+"n": [
+48
+],
+"d": 1.1,
+"v": 0.8
+},
+{
+"t": 15.5,
+"n": [
+45
+],
+"d": 1.1,
+"v": 0.8
+}
+]
+},
+{
+"t": "Más deprisa",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.333,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 0.667,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.0,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.333,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 1.667,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.0,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 2.667,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.333,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 3.667,
+"n": [
+74
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.0,
+"n": [
+74
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.333,
+"n": [
+72
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 4.667,
+"n": [
+69
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 5.0,
+"n": [
+67
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 5.333,
+"n": [
+64
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 5.667,
+"n": [
+62
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 6.0,
+"n": [
+60
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 6.333,
+"n": [
+57
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 6.667,
+"n": [
+55
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 7.0,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 7.333,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 7.667,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 8.0,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 8.333,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 8.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 9.0,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 9.333,
+"n": [
+52
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 9.667,
+"n": [
+50
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 10.0,
+"n": [
+48
+],
+"d": 0.733,
+"v": 0.8
+},
+{
+"t": 10.333,
+"n": [
+45
+],
+"d": 0.733,
+"v": 0.8
+}
+]
+}
+],
+"x": "Segunda posición."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+8
+]
+],
+[
+[
+6,
+10
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+5,
+10
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+4,
+10
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+3,
+9
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+2,
+10
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+1,
+10
+]
+],
+[
+[
+1,
+10
+]
+],
+[
+[
+1,
+8
+]
+],
+[
+[
+2,
+10
+]
+],
+[
+[
+2,
+8
+]
+],
+[
+[
+3,
+9
+]
+],
+[
+[
+3,
+7
+]
+],
+[
+[
+4,
+10
+]
+],
+[
+[
+4,
+7
+]
+],
+[
+[
+5,
+10
+]
+],
+[
+[
+5,
+7
+]
+],
+[
+[
+6,
+10
+]
+],
+[
+[
+6,
+8
+]
+]
+],
+"x": "En tablatura (la línea de abajo es la 6.ª cuerda).",
+"paso": 0.32
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.3",
+"nivel": 8,
+"num": "8.3",
+"titulo": "Pentatónica mayor sobre el I",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"La forma de la pentatónica menor bajada 3 trastes (traste 2 en La) da la pentatónica mayor: un sonido alegre, el de B.B. King. Úsala en los 4 primeros compases y vuelve a la menor en el 5.",
+"La banda toca; cambia de escala en el compás 5.",
+"2 vueltas."
+],
+"ejercicio": "Pentatónica mayor en los compases 1-4 y menor desde el 5, 2 vueltas.",
+"criterio": "2 vueltas cambiando de una a otra en el compás 5.",
+"p": {
+"bpm": 70,
+"patron": "boogie7",
+"acordes": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "tab",
+"notas": [
+[
+[
+6,
+2
+]
+],
+[
+[
+6,
+5
+]
+],
+[
+[
+5,
+2
+]
+],
+[
+[
+5,
+4
+]
+],
+[
+[
+4,
+2
+]
+],
+[
+[
+4,
+4
+]
+],
+[
+[
+3,
+2
+]
+],
+[
+[
+3,
+4
+]
+],
+[
+[
+2,
+2
+]
+],
+[
+[
+2,
+5
+]
+],
+[
+[
+1,
+2
+]
+],
+[
+[
+1,
+5
+]
+]
+],
+"x": "Pentatónica mayor de La (traste 2).",
+"paso": 0.3
+},
+{
+"t": "oir",
+"items": [
+{
+"t": "Pentatónica mayor",
+"tipo": "ev",
+"ev": [
+{
+"t": 0.0,
+"n": [
+42
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 0.375,
+"n": [
+45
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 0.75,
+"n": [
+47
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 1.125,
+"n": [
+49
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 1.5,
+"n": [
+52
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 1.875,
+"n": [
+54
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 2.25,
+"n": [
+57
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 2.625,
+"n": [
+59
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 3.0,
+"n": [
+61
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 3.375,
+"n": [
+64
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 3.75,
+"n": [
+66
+],
+"d": 0.825,
+"v": 0.8
+},
+{
+"t": 4.125,
+"n": [
+69
+],
+"d": 0.825,
+"v": 0.8
+}
+]
+}
+]
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie7",
+"cajas": [
+"A7",
+"A7",
+"A7",
+"A7",
+"D7",
+"D7",
+"A7",
+"A7",
+"E7",
+"D7",
+"A7",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.4",
+"nivel": 8,
+"num": "8.4",
+"titulo": "Blues en Mi",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Las mismas formas movidas: boogie en cuerdas al aire (E en 6-5, A en 5-4, B en 5-4 con la forma en el traste 2) y pentatónica en el traste 12 o con cuerdas al aire (traste 0 y 3).",
+"Ritmo una vuelta y solo otra.",
+"2 vueltas."
+],
+"ejercicio": "Ritmo y solo en Mi, 2 vueltas.",
+"criterio": "Ritmo y solo de 2 vueltas en Mi.",
+"p": {
+"bpm": 70,
+"patron": "boogie",
+"acordes": [
+"E5",
+"E5",
+"E5",
+"E5",
+"A5",
+"A5",
+"E5",
+"E5",
+"B5",
+"A5",
+"E5",
+"B5"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie",
+"cajas": [
+"E5",
+"E5",
+"E5",
+"E5",
+"A5",
+"A5",
+"E5",
+"E5",
+"B5",
+"A5",
+"E5",
+"B5"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.5",
+"nivel": 8,
+"num": "8.5",
+"titulo": "Blues en Sol",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"G5, C5 y D5 con la forma móvil; pentatónica de Sol en el traste 3.",
+"Ritmo una vuelta y solo otra.",
+"2 vueltas."
+],
+"ejercicio": "Ritmo y solo en Sol, 2 vueltas.",
+"criterio": "Ritmo y solo de 2 vueltas en Sol.",
+"p": {
+"bpm": 70,
+"patron": "boogie",
+"acordes": [
+"G5",
+"G5",
+"G5",
+"G5",
+"C5",
+"C5",
+"G5",
+"G5",
+"D5 (V)",
+"C5",
+"G5",
+"D5 (V)"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "boogie",
+"cajas": [
+"G5",
+"G5",
+"G5",
+"G5",
+"C5",
+"C5",
+"G5",
+"G5",
+"D5 (V)",
+"C5",
+"G5",
+"D5 (V)"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.6",
+"nivel": 8,
+"num": "8.6",
+"titulo": "Blues lento en 12/8",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Cada pulso se divide en tres corcheas (tresillos lentos): «1-2-3, 2-2-3…». Requisito: Curso 2, 2.4. La app cuenta las 12 corcheas con acento en 1, 4, 7 y 10.",
+"A 50 pulsos por minuto (150 corcheas), ritmo y solo.",
+"2 vueltas."
+],
+"ejercicio": "Ritmo y solo en 12/8, 2 vueltas.",
+"criterio": "2 vueltas, ritmo y solo.",
+"p": {
+"bpm": 150,
+"patron": "lento128",
+"acordes": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5"
+],
+"compases": 24,
+"ts": "12/8"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "lento128",
+"cajas": [
+"A5",
+"A5",
+"A5",
+"A5",
+"D5",
+"D5",
+"A5",
+"A5",
+"E5",
+"D5",
+"A5",
+"E5"
+],
+"bpm": 150
+}
+],
+"mas": {}
+},
+{
+"id": "c11-8.7",
+"nivel": 8,
+"num": "8.7",
+"titulo": "Blues menor",
+"tipo": "rasgueo",
+"min": 12,
+"explicacion": [
+"Los acordes I y IV son menores (Am y Dm) y el V es E7: un sonido más oscuro, donde la pentatónica menor encaja todavía mejor.",
+"Rasgueo en shuffle; luego solo.",
+"2 vueltas."
+],
+"ejercicio": "Ritmo y solo de blues menor, 2 vueltas.",
+"criterio": "2 vueltas de ritmo y solo.",
+"p": {
+"bpm": 70,
+"patron": "shuffle7",
+"acordes": [
+"Am",
+"Am",
+"Am",
+"Am",
+"Dm",
+"Dm",
+"Am",
+"Am",
+"E7",
+"Dm",
+"Am",
+"E7"
+],
+"compases": 24
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "La banda"
+},
+{
+"t": "nota",
+"x": "Deja activado «La app toca conmigo»: la app hace de banda (boogie con A7, D7 y E7) y tú tocas encima. Graba tu intento con el móvil y escúchalo antes de valorarlo."
+},
+{
+"t": "paso",
+"x": "Escucha"
+},
+{
+"t": "rasgueo",
+"patron": "shuffle7",
+"cajas": [
+"Am",
+"Am",
+"Am",
+"Am",
+"Dm",
+"Dm",
+"Am",
+"Am",
+"E7",
+"Dm",
+"Am",
+"E7"
+],
+"bpm": 70
+}
+],
+"mas": {}
+},
+{
+"id": "c11-9.1",
+"nivel": 9,
+"num": "9.1",
+"titulo": "Un blues clásico completo",
+"tipo": "cancion",
+"min": 25,
+"explicacion": [
+"Una canción de blues conocida: ritmo, letra y un solo corto, con el método del Curso 3. Pásala a Canciones con su patrón (boogie o shuffle rasgueado).",
+"Para practicar, «Blues del lunes (ejemplo)», inventado, en La.",
+"Entera sobre la grabación o sobre la app, sin parar."
+],
+"ejercicio": "Un blues completo (ritmo, letra y solo corto).",
+"criterio": "La canción entera sin parar.",
+"p": {
+"bpm": 60,
+"patron": "boogie"
+},
+"c": {
+"modo": "limpias",
+"n": 1
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Prepara"
+},
+{
+"t": "cajas",
+"texto": "[A7]Me le- / van- / té el / lunes | [A7] | [A7]sin / ca- / fé | [A7] |",
+"x": "El principio de «Blues del lunes (ejemplo)»."
+}
+]
+},
+{
+"id": "c11-9.2",
+"nivel": 9,
+"num": "9.2",
+"titulo": "Tu solo, escrito",
+"tipo": "tarea",
+"min": 30,
+"explicacion": [
+"Compón un solo de 2 vueltas con lo aprendido (licks, frases propias, bends) y escríbelo en tablatura en el editor de Partituras.",
+"Impórtalo en Piezas y estúdialo con el método del Curso 3.",
+"Tócalo de memoria a tempo sobre la banda."
+],
+"ejercicio": "Un solo de 2 vueltas escrito en el editor de Partituras y tocado de memoria.",
+"criterio": "Lo tocas de memoria a tempo.",
+"p": {},
+"c": {
+"modo": "tarea",
+"items": [
+"He compuesto el solo de 2 vueltas",
+"Lo he escrito en tablatura en el editor de Partituras",
+"Lo he importado en Piezas",
+"Lo toco de memoria a tempo sobre la banda"
+],
+"nota": true
+},
+"aprende": [
+{
+"t": "paso",
+"x": "Cómo"
+},
+{
+"t": "lista",
+"items": [
+"He compuesto el solo de 2 vueltas",
+"Lo he escrito en tablatura en el editor de Partituras",
+"Lo he importado en Piezas",
+"Lo toco de memoria a tempo sobre la banda"
+]
+}
+],
+"mas": {}
+}
+],
+"glosario": [
+{
+"t": "Pastilla",
+"d": "Micrófono magnético de la eléctrica: mástil (redonda) o puente (brillante).",
+"lec": "c11-0.2"
+},
+{
+"t": "Amplificador de auriculares",
+"d": "Pequeño amplificador que se enchufa a la guitarra y se escucha con auriculares.",
+"lec": "c11-0.1"
+},
+{
+"t": "Tablatura",
+"d": "Notación con 6 líneas (cuerdas) y números (trastes).",
+"lec": "c11-0.4"
+},
+{
+"t": "Púa alternada",
+"d": "Abajo en el número, arriba en la «y».",
+"lec": "c11-1.3"
+},
+{
+"t": "Shuffle",
+"d": "Tresillo con la nota del medio en silencio: largo-corto.",
+"lec": "c11-2.1"
+},
+{
+"t": "Blues de 12 compases",
+"d": "Estructura de 12 compases: I-I-I-I, IV-IV, I-I, V-IV, I-I (o V).",
+"lec": "c11-3.1"
+},
+{
+"t": "Boogie",
+"d": "Quinta y sexta (y séptima) alternando sobre la raíz, en shuffle.",
+"lec": "c11-3.3"
+},
+{
+"t": "Turnaround",
+"d": "Frase o cambio del final de la vuelta que lleva a empezar otra.",
+"lec": "c11-3.6"
+},
+{
+"t": "Pentatónica menor",
+"d": "Escala de 5 notas: en La, La-Do-Re-Mi-Sol.",
+"lec": "c11-4.1"
+},
+{
+"t": "Raíz",
+"d": "La nota que da nombre a la tonalidad y al acorde: la de reposo.",
+"lec": "c11-4.5"
+},
+{
+"t": "Slide",
+"d": "Deslizar el dedo de un traste a otro sin soltar.",
+"lec": "c11-5.1"
+},
+{
+"t": "Hammer-on / pull-off",
+"d": "Ligados ascendente y descendente.",
+"lec": "c11-5.2"
+},
+{
+"t": "Bend",
+"d": "Empujar la cuerda para subir la nota.",
+"lec": "c11-5.3"
+},
+{
+"t": "Vibrato",
+"d": "Oscilación de la nota con el giro de la muñeca.",
+"lec": "c11-5.5"
+},
+{
+"t": "Lick",
+"d": "Frase hecha del blues.",
+"lec": "c11-6.1"
+},
+{
+"t": "Pregunta y respuesta",
+"d": "Frase y silencio (o respuesta) alternados.",
+"lec": "c11-7.3"
+},
+{
+"t": "Escala de blues",
+"d": "La pentatónica menor más la quinta bemol.",
+"lec": "c11-8.1"
+},
+{
+"t": "Nota blue",
+"d": "La quinta bemol: Mi♭ en La.",
+"lec": "c11-8.1"
+},
+{
+"t": "Pentatónica mayor",
+"d": "En La, la forma de la menor en el traste 2: sonido alegre.",
+"lec": "c11-8.3"
+},
+{
+"t": "12/8",
+"d": "Compás de 12 corcheas en 4 grupos de 3: el blues lento.",
+"lec": "c11-8.6"
+},
+{
+"t": "Blues menor",
+"d": "Blues con I y IV menores.",
+"lec": "c11-8.7"
+}
+]
+}
