@@ -47,7 +47,7 @@ self.addEventListener("message", (e) => {
 // - La página recibe su política de contenido como cabecera (más fuerte que la del <meta>).
 // - El «worker» de pdf.js NO hereda la política del <meta>: se la damos aquí, para que, aunque
 //   un PDF malicioso aprovechara un fallo de pdf.js, no pudiera enviar nada fuera de este sitio.
-const CSP_PAGE = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://script.google.com https://*.googleusercontent.com; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; frame-ancestors 'none'";
+const CSP_PAGE = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://script.google.com https://*.googleusercontent.com; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; frame-ancestors 'self'";
 const CSP_WORKER = "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' data: blob:; font-src 'self' data:; img-src 'self' data: blob:";
 function secure(res, csp) {
   if (!res || res.type === "opaque" || !res.ok) return res;
