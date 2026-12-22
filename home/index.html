@@ -3,391 +3,370 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f0f0b">
-<meta name="description" content="Plan de práctica, metrónomo, afinador, ritmos, gimnasio de técnica, teoría, solfeo, bucles y partituras: todas tus herramientas de guitarra en un solo sitio.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'">
-<title>Guitarra</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f1ebe3">
+<!-- Solo se ejecuta lo de esta carpeta. Las conexiones son a mis tres sitios (para leer el nombre y el icono de una app nueva) y al puente de Drive, si lo conectas. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://*.googleusercontent.com https://herramientasapp.github.io https://guitarraapp.github.io https://misaludapp.github.io; manifest-src 'self'; worker-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Mi guitarra</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <style>
-:root{
-  --bg:#1f0f0b;--bg2:#2c1712;--card:#3a2019;--card2:#2f1a14;
-  --brass:#d9ac58;--brass2:#f0cf8a;--pearl:#f4eee2;--muted:#c2b19b;--dim:#8f7d69;
-  --line:rgba(217,172,88,.22);--ok:#9cc59a;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,ui-serif,serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  color-scheme:dark;
-}
-*{box-sizing:border-box;margin:0}
+:root{--bg:#f1ebe3;--card:#fffdfa;--ink:#2b1a12;--mut:#75604f;--line:#ddd0c0;--acc:#a24a24;--acct:#fff;--bad:#c0322b;--mix:#fff;--tint:13%;--sh:0 1px 2px rgba(24,32,56,.12),0 4px 12px rgba(24,32,56,.07);color-scheme:light}
+[data-theme=dark]{--bg:#17100c;--card:#261a14;--ink:#f6ece1;--mut:#b8a18d;--line:#403024;--acc:#eda56b;--acct:#22130b;--bad:#ff8a80;--mix:#1f1510;--tint:20%;--sh:0 1px 2px rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%}
-body{
-  min-height:100vh;min-height:100dvh;font-family:var(--sans);color:var(--pearl);line-height:1.45;
-  background:
-    radial-gradient(90% 55% at 85% -5%,rgba(224,122,79,.18),transparent 60%),
-    radial-gradient(80% 50% at 0% 0%,rgba(217,172,88,.12),transparent 60%),
-    repeating-linear-gradient(97deg,rgba(255,255,255,.012) 0 2px,transparent 2px 7px),
-    var(--bg);
-  background-attachment:fixed;
-  padding:calc(env(safe-area-inset-top,0px) + 18px) calc(env(safe-area-inset-right,0px) + 18px) calc(env(safe-area-inset-bottom,0px) + 22px) calc(env(safe-area-inset-left,0px) + 18px);
-}
-.wrap{max-width:1040px;margin:0 auto}
-button{font:inherit;color:inherit}
-
-/* ---------- cabecera ---------- */
-header{display:flex;align-items:center;gap:16px;padding:4px 0 8px}
-.rosette{width:64px;height:64px;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
-.rosette .ring{transform-origin:50% 50%;animation:spin 90s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.ttl{flex:1;min-width:0}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,7vw,3.6rem);line-height:1;letter-spacing:-.01em}
-h1 em{font-style:italic;color:var(--brass2)}
-.hi{color:var(--muted);font-size:.98rem;margin-top:6px}
-.top{display:flex;gap:8px;align-self:flex-start}
-.ib{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--brass2)}
-.ib svg{width:22px;height:22px}
-.ib:hover{border-color:var(--brass)}
-.ib.inst{width:auto;padding:0 14px;gap:6px;display:flex;align-items:center;font-size:.92rem;font-weight:600}
-
-/* cuerdas: separador que vibra al tocar una app */
-.strings{display:block;width:100%;height:30px;margin:12px 0 14px}
-.strings line{stroke:var(--brass);stroke-linecap:round}
-.strings.pluck line{animation:pluck .5s ease-out}
-.strings.pluck line:nth-child(2n){animation-duration:.6s}
-@keyframes pluck{0%{transform:translateY(0)}15%{transform:translateY(1.6px)}30%{transform:translateY(-1.3px)}45%{transform:translateY(1px)}60%{transform:translateY(-.6px)}100%{transform:translateY(0)}}
-
-/* aviso de copia */
-.note{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:rgba(217,172,88,.1);border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin-bottom:14px;font-size:.95rem}
-.note p{flex:1;min-width:12em}
-
-/* continuar */
-.cont{display:flex;align-items:center;gap:12px;width:100%;text-decoration:none;color:inherit;
-  border-radius:18px;padding:10px 14px;margin-bottom:16px;border:1px solid var(--line);
-  background:linear-gradient(90deg,rgba(217,172,88,.16),rgba(217,172,88,.04));cursor:pointer}
-.cont .ic{width:34px;height:34px;border-radius:11px}
-.cont .ic svg{width:22px;height:22px}
-.cont small{color:var(--muted);font-size:.9rem;margin-right:4px}
-.cont b{font-size:1.08rem;font-weight:600}
-.cont .go{margin-left:auto;color:var(--brass2);font-size:1.3rem}
-
-/* secciones y fichas */
-section{margin-bottom:18px}
-h2{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--brass2);font-size:1.05rem;letter-spacing:.02em;margin:0 0 8px 2px;display:flex;align-items:center;gap:10px}
-h2::after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;list-style:none;padding:0}
-.tile{--ac:var(--brass);display:flex;align-items:center;gap:14px;height:100%;padding:12px 14px;color:inherit;text-decoration:none;
-  background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid rgba(255,255,255,.06);border-radius:18px;
-  position:relative;overflow:hidden;-webkit-tap-highlight-color:transparent;
-  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
-.tile::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--ac);opacity:.85}
-.tile:hover,.tile:focus-visible{transform:translateY(-2px);border-color:color-mix(in srgb,var(--ac) 60%,transparent);box-shadow:0 12px 26px rgba(0,0,0,.35)}
-.tile:active{transform:scale(.985)}
-.tile:focus-visible{outline:3px solid var(--pearl);outline-offset:3px}
-.ic{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:15px;color:var(--ac);
-  background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--ac) 28%,transparent),rgba(0,0,0,.25));
-  border:1px solid color-mix(in srgb,var(--ac) 40%,transparent)}
-.ic svg{width:27px;height:27px}
-.tx{min-width:0;flex:1}
-.tile h3{font-size:1.14rem;font-weight:650;letter-spacing:-.005em;line-height:1.2}
-.tile p{color:var(--muted);font-size:.88rem;line-height:1.3;margin-top:2px}
-.tile .ar{color:var(--dim);font-size:1.2rem;transition:transform .16s,color .16s}
-.tile:hover .ar{transform:translateX(3px);color:var(--ac)}
-
-footer{color:var(--dim);font-size:.8rem;text-align:center;margin-top:6px}
-.tile.soon{opacity:.55;cursor:default}.tile.soon:hover{transform:none;box-shadow:none;border-color:rgba(255,255,255,.06)}
-.tile.soon .ar{font-size:1rem}
-
-@media (min-width:640px){
-  body{padding-top:calc(env(safe-area-inset-top,0px) + 34px)}
-  .rosette{width:92px;height:92px}
-  .grid{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
-  .tile{flex-direction:column;align-items:flex-start;gap:16px;padding:22px;min-height:180px;border-radius:22px}
-  .tile::before{inset:auto 22px 0 22px;width:auto;height:3px;border-radius:3px 3px 0 0}
-  .ic{width:56px;height:56px;border-radius:17px}.ic svg{width:30px;height:30px}
-  .tile h3{font-size:1.4rem}.tile p{font-size:.98rem;margin-top:5px}
-  .tile .ar{position:absolute;right:20px;top:22px}
-  h2{font-size:1.2rem}
-  section{margin-bottom:26px}
-}
-/* móvil: fichas compactas para que todo quepa sin desplazar */
-@media (max-width:639px){
-  .rosette{width:54px;height:54px}h1{font-size:2.15rem}.hi{font-size:.92rem;margin-top:3px}.hi .x{display:none}
-  .strings{height:22px;margin:10px 0 12px}
-  .tile{padding:9px 12px;gap:12px;border-radius:16px}.ic{width:44px;height:44px;border-radius:13px}.ic svg{width:25px;height:25px}
-  .tile h3{font-size:1.08rem}.tile p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85rem}
-  .grid{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid li.wide{grid-column:1/-1}section{margin-bottom:12px}h2{font-size:.98rem;margin-bottom:6px}
-  .grid li:not(.wide) .tile p{display:none}.grid li:not(.wide) .tile .ar{display:none}.grid li:not(.wide) .tile{gap:10px;padding:9px 10px}.grid li:not(.wide) .ic{width:40px;height:40px}
-  .grid li:not(.wide) .tile h3{font-size:1rem}
-  .cont{padding:8px 12px;margin-bottom:12px}
-}
-/* móviles bajos: todo cabe sin desplazar */
-@media (max-width:639px) and (max-height:720px){
-  .tile p{display:none}.tile{padding:10px 12px}.ic{width:42px;height:42px}
-  .strings{height:16px;margin:6px 0 8px}.rosette{width:46px;height:46px}h1{font-size:1.9rem}
-  section{margin-bottom:8px}.grid{gap:6px}.ic{width:38px;height:38px}.ic svg{width:22px;height:22px}.tile h3{font-size:1.02rem}
-  .cont{padding:5px 10px;margin-bottom:8px}.cont .ic{width:30px;height:30px}h2{margin-bottom:4px}
-  footer{display:none}body{padding-top:calc(env(safe-area-inset-top,0px) + 10px);padding-bottom:10px}header{padding:0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-
-/* ---------- ajustes (hoja) ---------- */
-dialog{border:none;padding:0;background:transparent;color:inherit;max-width:none;max-height:none;width:100%;height:100%}
-dialog::backdrop{background:rgba(10,4,3,.65);backdrop-filter:blur(3px)}
-.sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;max-width:640px;max-height:92dvh;overflow:auto;background:var(--bg2);
-  border:1px solid var(--line);border-bottom:none;border-radius:24px 24px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom,0px) + 22px)}
-@media (min-width:640px){.sheet{inset:6vh 0 auto 0;border-radius:24px;border-bottom:1px solid var(--line);max-height:88vh}}
-.sh{display:flex;align-items:center;gap:10px;margin-bottom:6px;position:sticky;top:-18px;background:var(--bg2);padding:4px 0 8px;z-index:1}
-.sh h3{font-family:var(--serif);font-size:1.5rem;font-weight:600;flex:1}
-.blk{border-top:1px solid var(--line);padding:14px 0}
-.blk>b{font-size:1.02rem;display:block;margin-bottom:4px}
-.dimt{color:var(--muted);font-size:.9rem}
-.btn{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:12px;padding:9px 14px;cursor:pointer;font-size:.95rem}
-.btn.pri{background:var(--brass);color:#24120e;border-color:var(--brass);font-weight:650}
-.btn.sm{padding:5px 10px;font-size:.85rem;border-radius:10px}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
-textarea,input[type=number]{font:inherit;color:var(--pearl);background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:12px;padding:9px 11px;width:100%}
-textarea{min-height:76px;resize:vertical}
-input[type=number]{width:5.5em}
-label.ln{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:8px}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.seg button{border:none;background:none;padding:7px 12px;white-space:nowrap;cursor:pointer;font-size:.9rem}
-.seg button.on{background:var(--brass);color:#24120e;font-weight:650}
-.idea{background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:10px 12px;margin-top:8px}
-.idea .t{white-space:pre-wrap;word-break:break-word}
-.idea.done .t{color:var(--dim);text-decoration:line-through}
-.idea .m{display:flex;gap:6px;align-items:center;margin-top:6px;color:var(--dim);font-size:.8rem}
-.idea .m span{flex:1}
-.tabs{display:flex;gap:6px;margin-top:8px}
-#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translateX(-50%);background:var(--pearl);color:#24120e;padding:9px 16px;border-radius:12px;font-weight:600;font-size:.92rem;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:50}
+body{min-height:100dvh;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 8px) calc(env(safe-area-inset-bottom) + 14px) calc(env(safe-area-inset-left) + 8px)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto}
+header{display:flex;align-items:center;gap:8px;margin:0 2px 8px}
+h1{font-size:1.3rem;font-weight:800;letter-spacing:-.025em;white-space:nowrap}
+.q{flex:1;min-width:0;max-width:340px;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:5px 10px;font-size:.84rem}
+.ib{flex:none;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:1rem;padding:0}
+.ib svg{width:19px;height:19px}
+.last{display:flex;gap:5px;overflow-x:auto;margin:0 2px 8px;scrollbar-width:none}
+.last::-webkit-scrollbar{display:none}
+.last a{display:flex;align-items:center;gap:6px;flex:none;background:var(--card);border-radius:99px;padding:3px 11px 3px 4px;font-size:.76rem;font-weight:600;color:inherit;text-decoration:none;box-shadow:var(--sh)}
+.last .i{width:22px;height:22px;font-size:.7rem;border-radius:99px}
+[data-theme=dark] .dw:not(.cl)>button{color:color-mix(in srgb,var(--c) 45%,var(--ink))}
+/* cajones */
+#main{columns:1;column-gap:10px}
+.dw{--c:#3d56c5;break-inside:avoid;margin-bottom:6px;border-radius:13px;background:color-mix(in srgb,var(--c) var(--tint),var(--mix));overflow:hidden}
+.dw>button{display:flex;align-items:center;gap:8px;width:100%;border:0;background:none;padding:5px 11px 0;text-align:left;font-weight:750;font-size:.8rem;color:color-mix(in srgb,var(--c) 72%,var(--ink));border-radius:13px}
+.dw .kn{margin-left:auto;width:26px;height:6px;border-radius:9px;background:var(--c);opacity:.45;transition:width .2s}
+.dw small{font-weight:500;opacity:.8;font-size:.74rem}
+.dw.cl{background:var(--c);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.dw.cl>button{color:#fff;padding:8px 11px 9px}
+.dw.cl .kn{background:#fff;opacity:.85;width:44px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:1px;padding:2px 5px 4px;list-style:none}
+.ap{display:flex;flex-direction:column;align-items:center;gap:3px;padding:3px 1px 2px;border-radius:10px;color:inherit;text-decoration:none;text-align:center;font-size:.68rem;line-height:1.16;font-weight:550;hyphens:auto;overflow-wrap:anywhere;transition:transform .12s}
+.ap:active{transform:scale(.93)}
+@media(hover:hover){.ap:hover{background:color-mix(in srgb,var(--c) 16%,transparent)}}
+.i{width:47px;height:47px;border-radius:24%;object-fit:cover;display:grid;place-items:center;font-weight:800;font-size:1.35rem;color:#fff;flex:none;box-shadow:var(--sh);line-height:1}
+.big .i{width:62px;height:62px}.big .gr{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}.big .ap{font-size:.78rem}
+.last .i,.rw .i{box-shadow:none}
+.none{text-align:center;color:var(--mut);padding:26px 10px;font-size:.88rem}
+footer{text-align:center;color:var(--mut);font-size:.7rem;margin-top:6px}
+.note{display:flex;gap:7px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;margin:0 2px 8px;font-size:.8rem}.note p{flex:1;min-width:11em}
+@media(min-width:700px){#main{columns:2}.i{width:56px;height:56px}.gr{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}.ap{font-size:.74rem}}
+@media(min-width:1050px){#main{columns:3}.gr{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}.ap{font-size:.7rem}}
+/* apps abiertas */
+#frames{position:fixed;inset:0 0 calc(42px + env(safe-area-inset-bottom)) 0;z-index:5;background:var(--bg)}
+#frames[hidden]{display:block!important;visibility:hidden;pointer-events:none}
+#frames iframe{position:absolute;inset:0;width:100%;height:100%;border:0;visibility:hidden}#frames iframe.on{visibility:visible}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;gap:4px;align-items:center;height:calc(42px + env(safe-area-inset-bottom));padding:0 6px env(safe-area-inset-bottom);background:var(--card);border-top:1px solid var(--line)}
+#bar>div{flex:1;display:flex;gap:3px;overflow-x:auto;scrollbar-width:none}#bar>div::-webkit-scrollbar{display:none}
+#bar button{border:0;background:none;height:34px;min-width:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 6px;font-size:.76rem;font-weight:650;flex:none;color:var(--mut);opacity:.75}
+#bar button.on{background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--ink);opacity:1}#bar button span{display:none;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#bar button.on span{display:block}
+#bar svg{width:20px;height:20px}#bar .i{width:26px;height:26px;font-size:.8rem;box-shadow:none}
+body.w{padding-bottom:calc(env(safe-area-inset-bottom) + 54px)}body.w,html:has(body.w){overscroll-behavior-y:none}body.w #toast{bottom:calc(env(safe-area-inset-bottom) + 54px)}
+.run .i{outline:2px solid var(--acc);outline-offset:2px}
+@media(min-width:700px){#bar button span{display:block}}
+/* configurar */
+#cfg{max-width:640px;margin:0 auto}
+#cfg h2{font-size:.84rem;color:var(--acc);margin:14px 2px 5px}
+.tabs{display:flex;gap:3px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px;margin-bottom:8px}
+.tabs button{flex:1;border:0;background:none;border-radius:7px;padding:5px 3px;font-size:.8rem;font-weight:650;color:var(--mut)}
+.tabs .on{background:var(--acc);color:var(--acct)}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 10px;font-size:.8rem;font-weight:600}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--acct)}.btn.d{color:var(--bad)}
+.rw{display:flex;align-items:center;gap:7px;background:var(--card);border-radius:9px;padding:4px 6px;margin-bottom:3px;font-size:.84rem}
+.rw .i{width:28px;height:28px;font-size:.85rem}.rw .n{flex:1;min-width:0;border:0;background:none;text-align:left;font-weight:600;padding:4px 2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rw.off .i,.rw.off .n{opacity:.42}
+.rw .s{border:0;background:none;padding:4px 6px;border-radius:7px;font-size:.92rem;line-height:1.2;color:var(--mut)}.rw .s:disabled{opacity:.2}
+.rw .cs{width:104px;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:4px 3px;font-size:.74rem;text-overflow:ellipsis}.rw svg{width:18px;height:18px;display:block}
+.ct{display:flex;align-items:center;gap:7px;font-weight:750;font-size:.78rem;margin:10px 4px 4px}.ct i{width:11px;height:11px;border-radius:4px;background:var(--c)}
+.op{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border-radius:9px;padding:6px 10px;margin-bottom:3px;font-size:.84rem;min-height:36px;width:100%;border:0;text-align:left}
+.op select,.f input,.f select,.f textarea,textarea{background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:4px 7px;font-size:.84rem}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc)}
+.h{color:var(--mut);font-size:.76rem;margin:3px 3px 6px}
+.r{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:7px 0}
+textarea{width:100%;min-height:62px;resize:vertical}
+.id{background:var(--card);border-radius:9px;padding:7px 10px;margin-bottom:4px;font-size:.84rem}.id p{white-space:pre-wrap;overflow-wrap:anywhere}.id.ok p{text-decoration:line-through;color:var(--mut)}
+.help{font-size:.83rem}.help li{margin:4px 0}.help ul{padding-left:18px}
+dialog{border:0;border-radius:15px;background:var(--bg);color:var(--ink);padding:13px;width:min(440px,calc(100vw - 20px));max-height:92dvh;overflow:auto;margin:auto}
+dialog::backdrop{background:rgba(10,14,28,.55)}
+dialog h3{font-size:1rem;margin-bottom:7px}
+.f{display:grid;gap:7px}.f label{display:grid;gap:2px;font-size:.74rem;color:var(--mut)}.f input:not([type=checkbox]):not([type=color]),.f select{width:100%;color:var(--ink);background:var(--card);padding:6px 8px}.f input[type=color]{width:44px;height:32px;padding:2px}.f .g{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:end}
+.f .ck{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--ink)}
+#toast{border:0;margin:0;inset:auto;position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:10px;padding:8px 14px;font-size:.82rem;font-weight:600;z-index:9;max-width:90vw;text-align:center;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <svg class="rosette" viewBox="0 0 100 100" aria-hidden="true">
-      <circle cx="50" cy="50" r="48" fill="#3a2019" stroke="#d9ac58" stroke-width="1.2"/>
-      <g class="ring">
-        <circle cx="50" cy="50" r="40" fill="none" stroke="#d9ac58" stroke-width="5" stroke-dasharray="2.2 2.2" opacity=".9"/>
-        <circle cx="50" cy="50" r="34" fill="none" stroke="#e07a4f" stroke-width="2.2" stroke-dasharray="5 3" opacity=".8"/>
-      </g>
-      <circle cx="50" cy="50" r="44" fill="none" stroke="#f0cf8a" stroke-width=".8" opacity=".6"/>
-      <circle cx="50" cy="50" r="30" fill="none" stroke="#f0cf8a" stroke-width=".8" opacity=".7"/>
-      <circle cx="50" cy="50" r="27" fill="#120806"/>
-      <g stroke="#e9dcc3" stroke-linecap="round" opacity=".85">
-        <line x1="40" y1="2" x2="40" y2="98" stroke-width=".7"/><line x1="44" y1="2" x2="44" y2="98" stroke-width=".8"/>
-        <line x1="48" y1="2" x2="48" y2="98" stroke-width=".9"/><line x1="52" y1="2" x2="52" y2="98" stroke-width="1.1"/>
-        <line x1="56" y1="2" x2="56" y2="98" stroke-width="1.3"/><line x1="60" y1="2" x2="60" y2="98" stroke-width="1.5"/>
-      </g>
-    </svg>
-    <div class="ttl">
-      <h1>Mi <em>guitarra</em></h1>
-      <p class="hi" id="hi">Elige una herramienta y ponte a tocar.</p>
-    </div>
-    <div class="top">
-      <button class="ib inst" id="inst" hidden title="Instalar como app">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Instalar
-      </button>
-      <button class="ib" id="cfg" title="Ajustes e ideas" aria-label="Ajustes e ideas">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><circle cx="16" cy="7" r="2"/><path d="M4 17h4"/><path d="M12 17h8"/><circle cx="10" cy="17" r="2"/></svg>
-      </button>
-    </div>
-  </header>
-
-  <svg class="strings" id="strings" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true">
-    <line x1="0" y1="3" x2="600" y2="3" stroke-width=".7" opacity=".55"/>
-    <line x1="0" y1="8" x2="600" y2="8" stroke-width=".9" opacity=".62"/>
-    <line x1="0" y1="13" x2="600" y2="13" stroke-width="1.2" opacity=".7"/>
-    <line x1="0" y1="18" x2="600" y2="18" stroke-width="1.6" opacity=".78"/>
-    <line x1="0" y1="23" x2="600" y2="23" stroke-width="2.1" opacity=".86"/>
-    <line x1="0" y1="28" x2="600" y2="28" stroke-width="2.6" opacity=".95"/>
-  </svg>
-
-  <div class="note" id="bkNote" hidden>
-    <p id="bkTxt"></p>
-    <button class="btn sm" id="bkNo">Ahora no</button>
-    <button class="btn sm pri" id="bkYes">Descargar copia</button>
-  </div>
-
-  <a class="cont" id="cont" hidden></a>
-
+<div class="wrap" id="home">
+  <header><h1>Mi guitarra</h1><input class="q" id="q" type="search" placeholder="Buscar" aria-label="Buscar una app" autocomplete="off">
+    <button class="ib" id="goCfg" aria-label="Configurar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></header>
+  <div class="note" id="note" hidden><p id="noteT"></p><button class="btn" id="noteN">Ahora no</button><button class="btn p" id="noteY">Descargar copia</button></div>
+  <nav class="last" id="last" aria-label="Últimas usadas" hidden></nav>
   <main id="main"></main>
-  <footer id="ver"></footer>
+  <footer id="ft"></footer>
 </div>
-
-<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
-<div id="toast" hidden></div>
-
+<div id="cfg" hidden></div>
+<div id="frames" hidden></div>
+<nav id="bar" aria-label="Apps abiertas" hidden></nav>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="fJson" hidden><input type="file" id="fImg" accept="image/*" hidden>
 <script>
 'use strict';
-const VER='3.3.0';
-const APP='guitarra-home';
+const VERSION = '4.1.0', APP = 'mi-guitarra', NAME = 'Mi guitarra', SPX = 'gh', DAPP = 'guitarra', MG = 'GHENC1\n';
+/* ===== LO QUE VIENE DE FÁBRICA =====
+   Si algún día se pierden los datos y no hay copia, la página vuelve a quedar así.
+   Una app añadida aquí en una versión futura aparece sola, sin tocar lo que hayas configurado. */
+const D_CATS = [{"id": "practica", "n": "Mi práctica", "c": "#b9502c", "cl": false},
+  {"id": "practicar", "n": "Practicar", "c": "#96700f", "cl": false},
+  {"id": "aprender", "n": "Aprender", "c": "#2f7d68", "cl": false},
+  {"id": "tocar", "n": "Tocar", "c": "#7c4a9c", "cl": false}];
+const D_APPS = [{"id": "plan", "n": "Plan de práctica", "cat": "practica", "d": "Qué toca hoy, temporizador por bloques y diario", "u": "../plandepractica/", "ic": "icons/plan.png"},
+  {"id": "cursos", "n": "Cursos de guitarra", "cat": "practica", "d": "Lecciones con ejemplos que suenan y apuntes", "u": "../cursos/", "ic": "icons/cursos.png"},
+  {"id": "metronomo", "n": "Metrónomo", "cat": "practicar", "d": "Acentos, subdivisiones y entrenador de velocidad", "u": "../metronomo/", "ic": "icons/metronomo.png"},
+  {"id": "afinador", "n": "Afinador", "cat": "practicar", "d": "Afina cada cuerda con el micrófono", "u": "../afinador/", "ic": "icons/afinador.png"},
+  {"id": "ritmos", "n": "Ritmos", "cat": "practicar", "d": "Lee y toca ritmos al azar", "u": "../ritmos/", "ic": "icons/ritmos.png"},
+  {"id": "gimnasio", "n": "Gimnasio", "cat": "practicar", "d": "Ejercicios de técnica con tu tempo limpio", "u": "../practica/", "ic": "icons/gimnasio.png"},
+  {"id": "teoria", "n": "Teoría", "cat": "aprender", "d": "Escalas, acordes, CAGED e itinerario", "u": "../teoria/", "ic": "icons/teoria.png"},
+  {"id": "solfeo", "n": "Solfeo", "cat": "aprender", "d": "Notas en clave de Sol y en el mástil", "u": "../solfeo/", "ic": "icons/solfeo.png"},
+  {"id": "oido", "n": "Entrenador auditivo", "cat": "aprender", "d": "Intervalos, acordes y grados", "u": "../oido/", "ic": "icons/oido.png"},
+  {"id": "loop", "n": "Bucles", "cat": "aprender", "d": "Repite un trozo de vídeo, compás a compás", "u": "../loop/", "ic": "icons/loop.png"},
+  {"id": "partituras", "n": "Partituras", "cat": "tocar", "d": "Edita, anota y practica tus piezas", "u": "../editorpartituras/", "ic": "icons/partituras.png"},
+  {"id": "bateria", "n": "Caja de ritmos", "cat": "tocar", "d": "Batería para tocar encima", "u": "../bateria/", "ic": "icons/bateria.png"},
+  {"id": "editorpdf", "n": "Editor PDF anterior", "cat": "tocar", "d": "Versión antigua del editor de partituras", "u": "../partituras/", "ic": "icons/editorpdf.png", "hid": true},
+  {"id": "visor", "n": "Visor de partituras", "cat": "tocar", "d": "Tablatura y pentagrama a la vez", "u": "../visorpartituras/", "ic": "icons/visor.png", "hid": true}];
+const SEEN0 = [];   // categorías que ya existían en la primera versión
+// La portada anterior guardaba sus ideas en «guitarraHomeDB»: la primera vez se leen de ahí. No se modifica ni se borra.
+const OLD = { app: 'guitarra-home', ideas: l => l.filter(i => i && typeof i.txt === 'string').map(i => ({ id: String(i.id), x: i.txt, t: +i.t || Date.now(), ok: i.done ? 1 : 0 })), load: async () => {
+  try { if (!(await indexedDB.databases()).some(d => d.name === 'guitarraHomeDB')) return null; const d = await new Promise((ok, no) => { const q = indexedDB.open('guitarraHomeDB'); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); }), rd = f => new Promise((ok, no) => { const q = f(); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); });
+    const i = OLD.ideas(await rd(() => d.transaction('ideas').objectStore('ideas').getAll())), la = await rd(() => d.transaction('kv').objectStore('kv').get('last')); d.close(); const l = typeof la === 'string' ? [la] : []; await kvAll({ conf: C, ideas: i, last: l, ...(i.length ? { bk: { t: 0, n: 1 } } : {}) }); return { i, l }; } catch (e) { return null; } } };
+const PAL = ['#2b8a63', '#b8741a', '#2c6fd1', '#7a52c7', '#c43f74', '#566582', '#0e8487', '#c4512d', '#4d7c0f', '#8a5a44'];
 
-/* ============================================================
-   LAS APPS. Para añadir una nueva: copia una línea y cambia
-   id, carpeta (href), nombre, descripción, color e icono.
-   ============================================================ */
-const IC={
- metro:'<path d="M8 3h8l3.5 17h-15L8 3Z"/><path d="M12 16 16.5 7"/><circle cx="16.5" cy="7" r="1.2" fill="currentColor"/>',
- tuner:'<path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l3.5-5"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/><path d="M12 5V3"/><path d="M5.6 7.6 4.2 6.2"/><path d="m18.4 7.6 1.4-1.4"/>',
- ritmo:'<path d="M7 17V5l10-2v12"/><circle cx="5" cy="17" r="2.2" fill="currentColor"/><circle cx="15" cy="15" r="2.2" fill="currentColor"/><path d="M7 9l10-2"/>',
- teoria:'<path d="M4 6c2-1.5 5-1.5 8 0v14c-3-1.5-6-1.5-8 0V6Z"/><path d="M12 6c3-1.5 6-1.5 8 0v14c-2-1.5-5-1.5-8 0"/>',
- loop:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',
- score:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 11h7M9 14h7M9 17h7"/><circle cx="10.5" cy="17" r="1.1" fill="currentColor"/>',
- gym:'<path d="M6.5 7v10"/><path d="M17.5 7v10"/><path d="M3.5 9.5v5"/><path d="M20.5 9.5v5"/><path d="M6.5 12h11"/>',
- plan:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16"/><path d="M9 3v4"/><path d="M15 3v4"/><path d="m9 15 2 2 4-4"/>',
- solfeo:'<path d="M3 8h18M3 12h18M3 16h18"/><circle cx="9" cy="14" r="2" fill="currentColor"/><path d="M11 14V5"/><circle cx="16" cy="10" r="2" fill="currentColor"/><path d="M18 10V3"/>',
- oido:'<path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.6 2.3"/>',
- bateria:'<ellipse cx="12" cy="10" rx="8" ry="3"/><path d="M4 10v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/><path d="M7 12.6v5M12 13v6M17 12.6v5"/><path d="m9 7-4-5"/><path d="m15 7 4-5"/>',
- cursos:'<path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/>'
-};
-const GROUPS=[
- {t:'Mi práctica',apps:[
-  {id:'plan',href:'../plandepractica/',n:'Plan de práctica',d:'Qué toca hoy, temporizador por bloques y diario de práctica.',c:'#e07a4f',i:'plan'},
-  {id:'cursos',href:'../cursos/',n:'Cursos de guitarra',d:'Lecciones con ejemplos que suenan, práctica guiada y apuntes.',c:'#7fc4a8',i:'cursos'}]},
- {t:'Practicar',apps:[
-  {id:'metronomo',href:'../metronomo/',n:'Metrónomo',d:'Practica con un pulso constante a tu ritmo.',c:'#d9ac58',i:'metro'},
-  {id:'afinador',href:'../afinador/',n:'Afinador',d:'Afina cada cuerda con el micrófono.',c:'#9cc59a',i:'tuner'},
-  {id:'ritmos',href:'../ritmos/',n:'Ritmos',d:'Lee y toca ritmos al azar con las figuras que elijas.',c:'#e07a4f',i:'ritmo'},
-  {id:'gimnasio',href:'../practica/',n:'Gimnasio',d:'Ejercicios de técnica con metrónomo y tu tempo limpio.',c:'#c9a0dc',i:'gym'}]},
- {t:'Aprender',apps:[
-  {id:'teoria',href:'../teoria/',n:'Teoría',d:'Escalas, acordes, CAGED y tu itinerario de estudio.',c:'#e8c37a',i:'teoria'},
-  {id:'solfeo',href:'../solfeo/',n:'Solfeo',d:'Lee notas en clave de Sol y encuéntralas en el mástil.',c:'#b9c97a',i:'solfeo'},
-  {id:'oido',href:'../oido/',n:'Entrenador auditivo',d:'Entrena el oído desde cero: intervalos, acordes y grados.',c:'#a3a8e0',i:'oido'},
-  {id:'loop',href:'../loop/',n:'Bucles',d:'Repite un trozo de vídeo, compás a compás.',c:'#86b6cc',i:'loop'}]},
- {t:'Tocar',apps:[
-  {id:'partituras',href:'../editorpartituras/',n:'Partituras',d:'Edita, anota y practica tus piezas con acompañamiento.',c:'#e3a385',i:'score'},
-  {id:'bateria',href:'../bateria/',n:'Caja de ritmos',d:'Batería para tocar encima: estilos, tus ritmos y canciones.',c:'#ef8a4c',i:'bateria'}]}
-];
-const ALL=GROUPS.flatMap(g=>g.apps);
+/* ===== DATOS: IndexedDB propia. No abre ni borra ninguna otra ===== */
+const DBN = 'miGuitarraDB'; let dbp;
+const db = () => dbp ||= new Promise((ok, no) => { const q = indexedDB.open(DBN, 1); q.onupgradeneeded = () => q.result.createObjectStore('kv'); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); });
+const kvGet = async k => { const d = await db(); return new Promise((ok, no) => { const q = d.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); }); };
+const kvSet = async (k, v) => { const d = await db(); return new Promise((ok, no) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = () => ok(); t.onerror = t.onabort = () => no(t.error); }); };
+const kvAll = async o => { const d = await db(); return new Promise((ok, no) => { const t = d.transaction('kv', 'readwrite'), s = t.objectStore('kv'); for (const k in o) s.put(o[k], k); t.oncomplete = () => ok(); t.onerror = t.onabort = () => no(t.error); }); };
+const clone = o => JSON.parse(JSON.stringify(o)), D_PREF = { theme: 'auto', size: 'g', last: true, win: 'dentro', v: 2, bkM: 1, bkC: 1 };
+const factory = () => ({ cats: clone(D_CATS), apps: clone(D_APPS), seen: D_APPS.map(a => a.id), seenC: D_CATS.map(c => c.id) });
+let C = factory(), P = { ...D_PREF }, IDEAS = [], BK = { t: 0, n: 0 }, LAST = [], TAB = 'apps';
+const save = async (k, v) => { try { await kvSet(k, v); return true; } catch (e) { toast('No se ha podido guardar en este navegador', 4000); return false; } };
+const touch = () => { BK.n++; save('bk', BK); };
+const saveC = () => { save('conf', C); touch(); };
+const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])), uid = () => 'x' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+let tt; const toast = (m, ms = 2400) => { const t = $('#toast'); t.textContent = m; t.hidden = !m; if (!m) { clearTimeout(tt); return; } if (t.showPopover) { t.popover = 'manual'; try { t.hidePopover(); t.showPopover(); } catch (e) {} } clearTimeout(tt); tt = setTimeout(() => t.hidden = true, ms); };
+const okC = c => /^#[0-9a-f]{6}$/i.test(c), okIc = i => typeof i === 'string' && (/^icons\/[a-z-]+\.png$/.test(i) || /^data:image\/(png|webp|jpeg);base64,[A-Za-z0-9+/=]+$/.test(i));
+// Enlace seguro: carpeta («nueva»), dirección sin https o dirección completa. Solo http y https
+function normU(s){ s = String(s || '').trim(); if (!s) return ''; if (!/^[a-z][a-z0-9+.-]*:/i.test(s) && !s.startsWith('.')) s = /^[^/]+\.[a-z]{2,}(\/|$|\?)/i.test(s) ? 'https://' + s : '/' + s.replace(/^\/+|\/+$/g, '') + '/'; try { const u = new URL(s, location.href); return /^https?:$/.test(u.protocol) ? (u.origin === location.origin ? u.pathname + u.search + u.hash : u.href) : ''; } catch (e) { return ''; } }
+const href = a => normU(a.u) || '#';
+function clean(c){   // valida lo que venga de una copia o de una versión anterior
+  if (!c || !Array.isArray(c.cats) || !Array.isArray(c.apps)) return null; const ids = new Set();
+  const cats = c.cats.filter(x => x && typeof x.id === 'string' && typeof x.n === 'string' && !ids.has(x.id) && ids.add(x.id)).map(x => ({ id: x.id, n: x.n.slice(0, 40) || 'Sin nombre', c: okC(x.c) ? x.c : PAL[0], cl: !!x.cl })); if (!cats.length) return null; const as = new Set(), al = {}, seenC = Array.isArray(c.seenC) ? c.seenC.filter(x => typeof x === 'string') : [...SEEN0];
+  D_CATS.forEach((d, k) => { if (seenC.includes(d.id)) return; seenC.push(d.id); if (ids.has(d.id)) return; const same = cats.find(x => plain(x.n) === plain(d.n)); if (same) { al[d.id] = same.id; return; } const at = cats.findIndex(x => x.id === D_CATS[k - 1]?.id); cats.splice(at < 0 ? cats.length : at + 1, 0, clone(d)); ids.add(d.id); al[d.id] = d.id; });
+  const apps = c.apps.filter(a => a && typeof a.id === 'string' && typeof a.n === 'string' && normU(a.u) && !as.has(a.id) && as.add(a.id)).map(a => ({ id: a.id, n: a.n.slice(0, 60) || 'Sin nombre', d: String(a.d || '').slice(0, 160), u: String(a.u), cat: ids.has(a.cat) ? a.cat : cats[0].id, ...(okIc(a.ic) ? { ic: a.ic } : {}), ...(okC(a.c) ? { c: a.c } : {}), ...(a.l ? { l: String(a.l).slice(0, 8) } : {}), ...(a.hid ? { hid: true } : {}), ...(a.own ? { own: true } : {}) }));
+  const seen = Array.isArray(c.seen) ? c.seen.filter(x => typeof x === 'string') : []; for (const d of D_APPS) if (!seen.includes(d.id)) { seen.push(d.id); if (!as.has(d.id) && !apps.some(a => href(a) === href(d))) apps.push({ ...clone(d), cat: al[d.cat] || (ids.has(d.cat) ? d.cat : cats[0].id) }); }
+  if (al.guitarra) { const m = apps.find(a => a.id === 'guitarra' && a.cat === 'ver'); if (m) { m.cat = al.guitarra; apps.splice(apps.indexOf(m), 1); const k = apps.findIndex(a => a.cat === al.guitarra); apps.splice(k < 0 ? apps.length : k, 0, m); } }
+  return { cats, apps, seen, seenC };
+}
+const icon = a => a.ic ? `<img class="i" src="${esc(a.ic)}" alt="" loading="lazy">` : `<span class="i" style="background:${okC(a.c) ? a.c : PAL[5]}" aria-hidden="true">${esc(a.l || [...a.n.replace(/[^\p{L}\p{N}]/gu, '')][0]?.toUpperCase() || '•')}</span>`;
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-/* ============================================================
-   IndexedDB propia («guitarraHomeDB»). Nunca toca ni borra
-   las bases de datos de las demás apps del sitio.
-   ============================================================ */
-const DBN='guitarraHomeDB';let DB=null;
-function dbOpen(){return new Promise(r=>{try{const q=indexedDB.open(DBN,1);q.onupgradeneeded=()=>{const d=q.result;if(!d.objectStoreNames.contains('kv'))d.createObjectStore('kv');if(!d.objectStoreNames.contains('ideas'))d.createObjectStore('ideas',{keyPath:'id'})};q.onsuccess=()=>{DB=q.result;r(DB)};q.onerror=()=>r(null)}catch(e){r(null)}})}
-function tx(st,mode,fn){return new Promise((res,rej)=>{if(!DB)return res(null);const t=DB.transaction(st,mode),s=t.objectStore(st);let out;const q=fn(s);if(q)q.onsuccess=()=>{out=q.result};t.oncomplete=()=>res(out);t.onerror=t.onabort=()=>rej(t.error)})}
-const kvGet=k=>tx('kv','readonly',s=>s.get(k));
-const kvSet=(k,v)=>tx('kv','readwrite',s=>s.put(v,k));
-const ideasAll=()=>tx('ideas','readonly',s=>s.getAll()).then(a=>(a||[]).sort((x,y)=>(x.done-y.done)||(y.t-x.t)));
-
-let P={bkM:1,bkC:1,win:'misma'};   // ajustes
-let BK={t:0,n:0};                  // última copia y cambios sin copia
-let LAST=null;                     // última app abierta
-const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function toast(m,ms=2200){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,ms)}
-const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-
-/* ---------- portada ---------- */
-function greet(){const h=new Date().getHours();return h<6?'Buenas noches':h<14?'Buenos días':h<21?'Buenas tardes':'Buenas noches'}
+/* ===== PORTADA ===== */
+function theme(){ const d = P.theme === 'dark' || (P.theme === 'auto' && matchMedia('(prefers-color-scheme:dark)').matches); document.documentElement.dataset.theme = d ? 'dark' : 'light'; $('meta[name=theme-color]').content = d ? '#17100c' : '#f1ebe3'; }
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change', theme);
 function render(){
- $('#hi').innerHTML=greet()+'.<span class="x"> Elige una herramienta y ponte a tocar.</span>';
- const tgt=P.win==='nueva'?' target="_blank" rel="noopener"':'';
- $('#main').innerHTML=GROUPS.map(g=>`<section><h2>${esc(g.t)}</h2><ul class="grid">${g.apps.map(a=>a.soon?`<li><div class="tile soon" style="--ac:${a.c}" title="En preparación"><span class="ic" aria-hidden="true">${svg(a.i)}</span><span class="tx"><h3>${esc(a.n)}</h3><p>Próximamente · ${esc(a.d)}</p></span><span class="ar" aria-hidden="true">⏳</span></div></li>`:`<li${a.wide?' class="wide"':''}><a class="tile" style="--ac:${a.c}" href="${a.href}" data-id="${a.id}"${tgt}><span class="ic" aria-hidden="true">${svg(a.i)}</span><span class="tx"><h3>${esc(a.n)}</h3><p>${esc(a.d)}</p></span><span class="ar" aria-hidden="true">›</span></a></li>`).join('')}</ul></section>`).join('');
- const L=ALL.find(a=>a.id===LAST),c=$('#cont');
- if(L){c.hidden=false;c.href=L.href;c.dataset.id=L.id;if(P.win==='nueva'){c.target='_blank';c.rel='noopener'}else{c.removeAttribute('target')}
-  c.style.setProperty('--ac',L.c);c.innerHTML=`<span class="ic" style="--ac:${L.c}">${svg(L.i)}</span><span><small>Seguir con</small> <b>${esc(L.n)}</b></span><span class="go">›</span>`}
- else c.hidden=true;
- $('#ver').textContent='Mi guitarra · versión '+VER;
+  const q = plain($('#q').value.trim()), tg = a => P.win === 'nueva' || (P.win === 'dentro' && !inside(a)) ? ' target="_blank" rel="noopener"' : '', op = a => WINS.some(w => w.id === a.id) ? ' run' : '', vis = C.apps.filter(a => !a.hid && C.cats.some(c => c.id === a.cat));
+  const link = (a, x) => `<a class="${x}${op(a)}" href="${esc(href(a))}" data-id="${esc(a.id)}" title="${esc(a.d || a.n)}"${tg(a)}>${icon(a)}<span>${esc(a.n)}</span></a>`;
+  $('#home').classList.toggle('big', P.size === 'g');
+  const out = C.cats.map(c => { const l = vis.filter(a => a.cat === c.id && (!q || plain(a.n + ' ' + a.d + ' ' + c.n).includes(q))); if (!l.length) return ''; const cl = c.cl && !q; return `<section class="dw ${cl ? 'cl' : ''}" style="--c:${c.c}"><button data-cat="${esc(c.id)}" aria-expanded="${!cl}">${esc(c.n)}${cl ? ` <small>${l.length} ${l.length === 1 ? 'app' : 'apps'}</small>` : ''}<span class="kn"></span></button>${cl ? '' : `<ul class="gr">${l.map(a => `<li>${link(a, 'ap')}</li>`).join('')}</ul>`}</section>`; }).join('');
+  $('#main').innerHTML = out || `<div class="none">${q ? 'Ninguna app coincide.' : 'No hay apps a la vista. Ábrelas desde Configurar.'}</div>`;
+  const L = P.last && !q ? LAST.map(id => vis.find(a => a.id === id)).filter(Boolean).slice(0, 4) : []; $('#last').hidden = !L.length; $('#last').innerHTML = L.map(a => link(a, '')).join(''); $('#ft').textContent = 'v' + VERSION;
 }
-/* al tocar una app: las cuerdas vibran, se apunta como «última» y se abre */
-document.addEventListener('click',async e=>{
- const a=e.target.closest('a[data-id]');if(!a)return;
- const s=$('#strings');s.classList.remove('pluck');void s.getBoundingClientRect();s.classList.add('pluck');
- if(a.target==='_blank'){LAST=a.dataset.id;kvSet('last',LAST).catch(()=>{});setTimeout(render,400);return}
- e.preventDefault();LAST=a.dataset.id;
- try{await Promise.race([kvSet('last',LAST),new Promise(r=>setTimeout(r,250))])}catch(er){}
- location.href=a.href;
+$('#q').addEventListener('input', render);
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter') $('#main .ap')?.click(); });
+$('#home').addEventListener('click', async e => {
+  const b = e.target.closest('[data-cat]'); if (b) { if ($('#q').value.trim()) return; const c = C.cats.find(x => x.id === b.dataset.cat); c.cl = !c.cl; save('conf', C); render(); $(`[data-cat="${CSS.escape(c.id)}"]`)?.focus({ preventScroll: true }); return; }
+  const a = e.target.closest('a[data-id]'); if (!a) return; LAST = [a.dataset.id, ...LAST.filter(x => x !== a.dataset.id)].slice(0, 8); const w = kvSet('last', LAST).catch(() => {});
+  const ap = C.apps.find(x => x.id === a.dataset.id); if (inside(ap) && !e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); if ($('#q').value) $('#q').value = ''; winOpen(ap); return; } if (a.target === '_blank' || e.ctrlKey || e.metaKey || e.shiftKey) { setTimeout(render, 300); return; } e.preventDefault(); await Promise.race([w, new Promise(r => setTimeout(r, 250))]); location.href = a.href;
 });
+addEventListener('pageshow', e => { if (e.persisted) { $('#q').value = ''; render(); } });
 
-/* ---------- instalar ---------- */
-let BIP=null;
-const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();BIP=e;if(!standalone())$('#inst').hidden=false});
-addEventListener('appinstalled',()=>{$('#inst').hidden=true;BIP=null;toast('Instalada ✓')});
-$('#inst').onclick=async()=>{if(!BIP)return;BIP.prompt();try{await BIP.userChoice}catch(e){}BIP=null;$('#inst').hidden=true};
-
-/* ---------- copia de seguridad ---------- */
-async function bkObj(){return{app:APP,ver:VER,v:1,date:new Date().toISOString(),data:{ideas:await ideasAll(),prefs:P}}}
-function dl(obj,name){const b=new Blob([JSON.stringify(obj,null,1)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
-async function expJSON(){const o=await bkObj();dl(o,'guitarra_home_copia_'+o.date.slice(0,10)+'.json');BK={t:Date.now(),n:0};await kvSet('bk',BK);$('#bkNote').hidden=true;toast('Copia descargada')}
-async function change(){BK.n=(BK.n||0)+1;await kvSet('bk',BK)}
-const validIdea=i=>i&&typeof i==='object'&&typeof i.id==='string'&&typeof i.txt==='string'&&typeof i.t==='number';
-function impJSON(){const inp=document.createElement('input');inp.type='file';inp.accept='.json,application/json';inp.onchange=async()=>{
- const f=inp.files[0];if(!f)return;let o;
- try{o=JSON.parse(await f.text())}catch(e){return alert('El archivo no es una copia válida. No se ha tocado nada.')}
- if(!o||o.app!==APP||!o.data||!Array.isArray(o.data.ideas)||!o.data.ideas.every(validIdea))return alert('Este archivo no es una copia de «Mi guitarra». No se ha tocado nada.');
- if(!confirm('Se descargará primero una copia de lo que tienes ahora y después se sustituirán tus ideas y ajustes por los de la copia ('+o.data.ideas.length+' ideas). ¿Seguir?'))return;
- dl(await bkObj(),'guitarra_home_PREVIA_'+new Date().toISOString().slice(0,10)+'.json');
- const ideas=o.data.ideas.map(i=>({id:i.id,txt:i.txt,t:i.t,done:i.done?1:0}));
- await tx('ideas','readwrite',s=>{s.clear();ideas.forEach(i=>s.put(i))});
- const p=o.data.prefs||{};if(p.bkM>0)P.bkM=+p.bkM;if(p.bkC>0)P.bkC=+p.bkC;if(['misma','nueva'].includes(p.win))P.win=p.win;await kvSet('prefs',P);
- BK={t:Date.now(),n:0};await kvSet('bk',BK);render();openCfg();toast('Copia restaurada')};inp.click()}
-async function bkCheck(){
- const n=(await ideasAll()).length;if(!n)return;                     // sin datos, nada que copiar
- const months=BK.t?(Date.now()-BK.t)/(30.44*864e5):Infinity;
- if((BK.n||0)>=P.bkC||(BK.t&&months>=P.bkM)||(!BK.t&&BK.n>0)){
-  $('#bkTxt').textContent=(BK.t?'Tu última copia es del '+new Date(BK.t).toLocaleDateString('es-ES'):'Aún no has hecho ninguna copia')+(BK.n?' y hay '+BK.n+' cambio'+(BK.n>1?'s':'')+' sin copiar.':'.')+' ¿Descargas una copia de tus ideas?';
-  $('#bkNote').hidden=false}}
-$('#bkYes').onclick=expJSON;$('#bkNo').onclick=()=>$('#bkNote').hidden=true;
-
-/* ---------- ajustes e ideas ---------- */
-let TAB='ideas',EDIT=null;
-async function openCfg(){const d=$('#dlg');await drawCfg();if(!d.open)d.showModal()}
-async function drawCfg(){
- const ideas=await ideasAll(),open=ideas.filter(i=>!i.done).length;
- const bd=BK.t?new Date(BK.t).toLocaleDateString('es-ES'):'nunca';
- $('#sheet').innerHTML=`<div class="sh"><h3>Ajustes</h3><button class="ib" data-a="x" aria-label="Cerrar">✕</button></div>
- <div class="tabs"><button class="btn sm ${TAB==='ideas'?'pri':''}" data-a="tab" data-t="ideas">💡 Ideas${open?' ('+open+')':''}</button><button class="btn sm ${TAB==='aj'?'pri':''}" data-a="tab" data-t="aj">⚙️ Ajustes y copia</button></div>
- ${TAB==='ideas'?`
- <div class="blk" style="border-top:none"><b>Ideas de mejora</b><p class="dimt">Apunta lo que se te ocurra para cualquiera de tus apps de guitarra.</p>
-  <textarea id="itx" placeholder="Escribe una idea… (admite varias líneas)"></textarea>
-  <div class="row"><button class="btn pri" data-a="add">Guardar idea</button></div>
-  ${ideas.length?ideas.map(i=>`<div class="idea ${i.done?'done':''}">${EDIT===i.id?`<textarea id="etx">${esc(i.txt)}</textarea><div class="row"><button class="btn sm pri" data-a="sv" data-id="${i.id}">Guardar</button><button class="btn sm" data-a="ce">Cancelar</button></div>`:`<div class="t">${esc(i.txt)}</div>
-   <div class="m"><span>${new Date(i.t).toLocaleDateString('es-ES')}${i.done?' · hecha':''}</span>
-   <button class="btn sm" data-a="dn" data-id="${i.id}">${i.done?'↺ Pendiente':'✓ Hecha'}</button><button class="btn sm" data-a="ed" data-id="${i.id}">✎</button><button class="btn sm" data-a="del" data-id="${i.id}" aria-label="Borrar">🗑</button></div>`}</div>`).join(''):'<p class="dimt" style="margin-top:10px">Aún no hay ideas.</p>'}
- </div>`:`
- <div class="blk" style="border-top:none"><b>Abrir las apps</b>
-  <label class="ln"><span class="dimt">Dónde se abre cada app al tocarla</span><span class="seg"><button data-a="win" data-v="misma" class="${P.win==='misma'?'on':''}">Aquí mismo</button><button data-a="win" data-v="nueva" class="${P.win==='nueva'?'on':''}">Aparte</button></span></label>
-  <p class="dimt" style="margin-top:6px">«Aquí mismo»: la app se abre en esta ventana y vuelves con el gesto o botón Atrás. «Aparte»: se abre en otra ventana o pestaña y esta queda libre (en algunos móviles se abrirá la app instalada; depende del navegador).</p></div>
- <div class="blk"><b>Copia de seguridad</b><p class="dimt">Guarda tus ideas y ajustes. Última copia: ${bd} · cambios sin copiar: ${BK.n||0}.</p>
-  <div class="row"><button class="btn pri" data-a="exp">Descargar copia</button><button class="btn" data-a="imp">Restaurar una copia</button></div>
-  <label class="ln"><span>Proponer copia al entrar si pasan (meses)</span><input type="number" min="1" inputmode="numeric" id="bkM" value="${P.bkM}"></label>
-  <label class="ln"><span>…o si hay (cambios sin copiar)</span><input type="number" min="1" inputmode="numeric" id="bkC" value="${P.bkC}"></label></div>
- <div class="blk"><b>Instalar como app</b><p class="dimt">${standalone()?'Ya la estás usando instalada ✓':'En el móvil: menú del navegador (⋮) → «Instalar app» o «Añadir a pantalla de inicio». Si aparece el botón «Instalar» arriba, también sirve.'}</p></div>
- <div class="blk"><b>Acerca de</b><p class="dimt">Mi guitarra · versión ${VER}. Esta página solo guarda tus ideas, tus ajustes y la última app abierta, en su propia base de datos del navegador; no toca los datos de las demás apps. Funciona sin conexión una vez abierta.</p></div>`}`;
- const m=$('#bkM'),c=$('#bkC');
- if(m)m.onchange=async()=>{P.bkM=Math.max(1,+m.value||1);await kvSet('prefs',P)};
- if(c)c.onchange=async()=>{P.bkC=Math.max(1,+c.value||1);await kvSet('prefs',P)};
+/* ===== VARIAS APPS A LA VEZ =====
+   Cada app de este mismo sitio se abre dentro, en su marco, y sigue abierta al cambiar a otra. Usa sus datos de siempre, porque es la misma dirección.
+   Las de otro sitio se abren aparte: incrustadas, el navegador les daría un almacén vacío y temporal. */
+const WINS = []; let WA = null;   // apps abiertas y la que está delante
+const inside = a => { if (P.win !== 'dentro') return false; try { const u = new URL(href(a), location.href); return u.origin === location.origin && !u.pathname.startsWith(new URL('./', location.href).pathname); } catch (e) { return false; } };
+function winOpen(a, nohist){
+  let w = WINS.find(x => x.id === a.id);
+  if (!w) { const f = document.createElement('iframe'); f.title = a.n; f.src = href(a); f.allow = 'camera; microphone; fullscreen; autoplay; clipboard-read; clipboard-write; accelerometer; gyroscope; magnetometer; screen-wake-lock; geolocation; web-share; publickey-credentials-get; publickey-credentials-create'; w = { id: a.id, f }; WINS.push(w); f.addEventListener('load', () => { let ok = false; try { ok = !!f.contentWindow.location.href && f.contentWindow.location.href !== 'about:blank'; } catch (e) {} if (!ok) winNo(w); winTop(); }); $('#frames').append(f); }
+  WA = w.id; if (!nohist) history[history.state ? 'replaceState' : 'pushState']({ win: w.id }, ''); winShow(); w.f.focus();
 }
-$('#cfg').onclick=openCfg;
-$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').close()});
-$('#sheet').addEventListener('click',async e=>{
- const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,id=b.dataset.id;
- if(a==='x')return $('#dlg').close();
- if(a==='tab'){TAB=b.dataset.t;EDIT=null}
- else if(a==='add'){const v=$('#itx').value.trim();if(!v)return toast('Escribe la idea primero');await tx('ideas','readwrite',s=>s.put({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),txt:v,t:Date.now(),done:0}));await change();toast('Idea guardada')}
- else if(a==='dn'){const i=(await ideasAll()).find(x=>x.id===id);if(i){i.done=i.done?0:1;await tx('ideas','readwrite',s=>s.put(i));await change()}}
- else if(a==='ed')EDIT=id;
- else if(a==='ce')EDIT=null;
- else if(a==='sv'){const v=$('#etx').value.trim();if(!v)return toast('La idea no puede quedar vacía');const i=(await ideasAll()).find(x=>x.id===id);if(i){i.txt=v;await tx('ideas','readwrite',s=>s.put(i));await change()}EDIT=null}
- else if(a==='del'){if(!confirm('¿Borrar esta idea?'))return;await tx('ideas','readwrite',s=>s.delete(id));await change()}
- else if(a==='win'){P.win=b.dataset.v;await kvSet('prefs',P);render()}
- else if(a==='exp')return expJSON().then(drawCfg);
- else if(a==='imp')return impJSON();
- drawCfg();
-});
+function winNo(w){ const a = C.apps.find(x => x.id === w.id); winClose(w.id); if (a) ask(a.n, 'Esta app no se deja abrir dentro. ¿La abro aparte?', 'Abrir aparte').then(v => { if (v) window.open(href(a), '_blank', 'noopener'); }); }
+function winClose(id){ const i = WINS.findIndex(x => x.id === id); if (i < 0) return; WINS[i].f.remove(); WINS.splice(i, 1); if (WA === id) WA = null; winShow(); if (!$('#home').hidden) render(); }
+function winHome(){ WA = null; if (history.state) history.replaceState({ home: 1 }, ''); winShow(); if (!$('#cfg').hidden) { $('#cfg').hidden = true; $('#home').hidden = false; } render(); }
+function winTop(){ let c = ''; if (WA) try { c = WINS.find(w => w.id === WA).f.contentDocument.querySelector('meta[name=theme-color]')?.content; } catch (e) {} if (c) $('meta[name=theme-color]').content = c; else theme(); }
+function winShow(){
+  WINS.forEach(w => { w.f.className = w.id === WA ? 'on' : ''; w.f.inert = w.id !== WA; }); $('#frames').hidden = !WA; document.body.classList.toggle('w', !!WINS.length); const b = $('#bar'); b.hidden = !WINS.length; winTop();
+  b.innerHTML = `<button data-w="" class="${WA ? '' : 'on'}" aria-label="Portada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg></button><div>${WINS.map(w => { const a = C.apps.find(x => x.id === w.id) || { n: w.f.title }; return `<button data-w="${esc(w.id)}" class="${w.id === WA ? 'on' : ''}" aria-label="${esc(a.n)}" title="${esc(a.n)}">${icon(a)}<span>${esc(a.n)}</span></button>`; }).join('')}</div>${WA ? '<button data-x="1" aria-label="Cerrar esta app">✕</button>' : ''}`; b.querySelector('div .on')?.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+}
+$('#bar').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.x) { const i = WINS.findIndex(x => x.id === WA), id = WA; WA = null; winClose(id); const n = WINS[Math.min(i, WINS.length - 1)]; if (n) winOpen({ id: n.id }); else winHome(); return; } if (!b.dataset.w) winHome(); else winOpen({ id: b.dataset.w }); });
+// Botón «atrás»: primero dentro de la app; después, la portada
+addEventListener('popstate', e => { $('#dlg')?.close(); const s = e.state; if (s?.win && WINS.some(w => w.id === s.win)) { WA = s.win; winShow(); return; } WA = null; winShow(); const c = !!s?.cfg; if (c === !$('#cfg').hidden) return; $('#cfg').hidden = !c; $('#home').hidden = c; if (c) cfg(); else { $('#q').value = ''; render(); } scrollTo(0, 0); });
 
-/* ---------- arranque ---------- */
-(async()=>{
- render();
- await dbOpen();
- try{const p=await kvGet('prefs');if(p)P=Object.assign(P,p);const b=await kvGet('bk');if(b)BK=b;LAST=await kvGet('last')||null}catch(e){}
- render();bkCheck();
- if(standalone())$('#inst').hidden=true;
- if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+/* ===== CONFIGURAR ===== */
+$('#goCfg').onclick = () => { history.pushState({ cfg: 1 }, ''); cfgOpen(); };
+function cfgOpen(){ $('#home').hidden = true; $('#cfg').hidden = false; cfg(); scrollTo(0, 0); }
+const opt = (k, l, o) => `<label class="op">${l}<select data-p="${k}">${o.map(([v, t]) => `<option value="${v}" ${String(P[k]) === String(v) ? 'selected' : ''}>${t}</option>`).join('')}</select></label>`, chk = (k, l) => `<label class="op">${l}<input type="checkbox" data-p="${k}" ${P[k] ? 'checked' : ''}></label>`;
+const when = t => new Date(t).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' });
+const EY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/>', EYE1 = EY + '</svg>', EYE0 = EY + '<path d="M4 20 20 4"/></svg>';
+const cfgY = () => { if ($('#cfg').hidden) return; const y = scrollY; cfg(); scrollTo(0, y); };
+function cfg(){
+  const T = [['apps', 'Apps'], ['cats', 'Categorías'], ['mas', 'Más'], ['ideas', 'Ideas']]; let h = '';
+  if (TAB === 'apps') h = `<div class="r"><button class="btn p" data-a="new">＋ Añadir app</button><span class="h" style="margin:0">Elige a la derecha la categoría de cada app. Toca su nombre para editarla.</span></div>` + C.cats.map(c => { const l = C.apps.filter(a => a.cat === c.id); return `<div class="ct" style="--c:${c.c}"><i></i>${esc(c.n)}</div>${l.length ? l.map((a, i) => `<div class="rw ${a.hid ? 'off' : ''}" data-id="${esc(a.id)}">${icon(a)}<button class="n" data-a="edit">${esc(a.n)}</button><select class="cs" data-cat="1" aria-label="Categoría de ${esc(a.n)}">${C.cats.map(x => `<option value="${esc(x.id)}" ${x.id === a.cat ? 'selected' : ''}>${esc(x.n)}</option>`).join('')}<option value="+">＋ Nueva…</option></select><button class="s" data-a="up" ${i ? '' : 'disabled'} aria-label="Subir ${esc(a.n)}">↑</button><button class="s" data-a="dn" ${i < l.length - 1 ? '' : 'disabled'} aria-label="Bajar ${esc(a.n)}">↓</button><button class="s" data-a="hide" aria-label="${a.hid ? 'Mostrar' : 'Ocultar'} ${esc(a.n)}" title="${a.hid ? 'Mostrar' : 'Ocultar'}">${a.hid ? EYE0 : EYE1}</button></div>`).join('') : '<div class="h">Vacía: no sale en la portada.</div>'}`; }).join('');
+  if (TAB === 'cats') h = `<div class="r"><button class="btn p" data-a="cnew">＋ Crear categoría</button></div>` + C.cats.map((c, i) => `<div class="rw" data-id="${esc(c.id)}"><span class="i" style="background:${c.c}">${C.apps.filter(a => a.cat === c.id).length}</span><button class="n" data-a="cedit">${esc(c.n)}</button><button class="s" data-a="cup" ${i ? '' : 'disabled'} aria-label="Subir ${esc(c.n)}">↑</button><button class="s" data-a="cdn" ${i < C.cats.length - 1 ? '' : 'disabled'} aria-label="Bajar ${esc(c.n)}">↓</button><button class="btn" data-a="cedit">Editar</button></div>`).join('') + '<p class="h">El número es cuántas apps tiene. En la portada, toca el nombre de una categoría para abrirla o cerrarla como un cajón.</p>';
+  if (TAB === 'mas') h = `<h2 style="margin-top:4px">Aspecto</h2>${opt('theme', 'Tema', [['auto', 'Automático'], ['light', 'Claro'], ['dark', 'Oscuro']])}${opt('size', 'Iconos', [['n', 'Pequeños'], ['g', 'Grandes']])}${chk('last', 'Mostrar las últimas usadas')}${opt('win', 'Abrir las apps', [['dentro', 'Dentro, varias a la vez'], ['misma', 'En lugar de la portada'], ['nueva', 'En el navegador']])}
+    ${drvHtml()}
+    <h2>Copia en este dispositivo</h2><p class="h">Última copia: ${BK.t ? when(BK.t) : 'ninguna'} · cambios desde entonces: ${BK.n}</p><div class="r"><button class="btn p" data-a="exp">⬇ Descargar copia</button><button class="btn" data-a="imp">⬆ Restaurar copia</button><button class="btn d" data-a="reset">Volver al original</button></div>
+    ${opt('bkM', 'Proponer copia si pasan (meses)', [1, 2, 3, 6, 12].map(x => [x, x]))}${opt('bkC', '… o si hay cambios (cantidad)', [1, 3, 5, 10, 20].map(x => [x, x]))}
+    <h2>Otros</h2>${BIP ? '<button class="op" data-a="inst">📲 Instalar como app</button>' : ''}<button class="op" data-a="upd">🔄 Buscar versión nueva <span class="h" style="margin:0">v${VERSION}</span></button>
+    <h2>Cómo funciona</h2><div class="help"><ul><li><b>Cambiar de categoría:</b> en la pestaña Apps, cada una tiene un desplegable con su categoría.</li><li><b>Varias a la vez:</b> cada app se abre dentro y sigue abierta cuando pasas a otra. Con la barra de abajo cambias entre ellas, vuelves a la portada (▦) o cierras la que ves (✕). </li><li><b>Añadir una app:</b> pega su enlace, o solo el nombre de su carpeta, y pulsa «Rellenar»: coge sola el nombre y el icono si está en uno de tus tres sitios.</li><li><b>Ocultar</b> quita la app de la portada, pero no borra nada: ni la app ni sus datos.</li><li><b>Borrar una categoría</b> no borra sus apps: eliges a cuál pasan.</li><li><b>Volver al original</b> recupera las categorías y apps iniciales. Tus ideas se conservan.</li><li>Los datos están en la base «${DBN}» de este navegador, aparte de los de tus otras apps. En otro dispositivo, restaura ahí la copia.</li><li><b>Drive:</b> la clave del puente se guarda cifrada y la contraseña de copias no se guarda. La app no pide nada al entrar; solo pide la contraseña (o la huella) para cambiar los datos del puente, borrar copias o desconectar.</li><li>No uses «Borrar datos del sitio» del navegador: borraría también los de tus otras apps.</li></ul></div>`;
+  if (TAB === 'ideas') h = `<textarea id="idT" placeholder="Escribe una idea de mejora… (admite varias líneas)"></textarea><div class="r"><button class="btn p" data-a="iadd">Añadir idea</button></div>` + ([...IDEAS].sort((a, b) => a.ok - b.ok || b.t - a.t).map(i => `<div class="id ${i.ok ? 'ok' : ''}" data-id="${esc(i.id)}"><p>${esc(i.x)}</p><div class="r" style="margin-bottom:0"><span class="h" style="flex:1;margin:0">${when(i.t)}</span><button class="btn" data-a="iok">${i.ok ? '↺ Pendiente' : '✓ Implementada'}</button><button class="btn" data-a="ied">Editar</button><button class="btn d" data-a="idel">Borrar</button></div></div>`).join('') || '<div class="none">Sin ideas todavía.</div>');
+  $('#cfg').innerHTML = `<header><button class="ib" data-a="back" aria-label="Volver">←</button><h1 style="font-size:1.1rem">Configurar</h1></header><div class="tabs">${T.map(([k, l]) => `<button data-t="${k}" class="${TAB === k ? 'on' : ''}">${l}</button>`).join('')}</div>${h}`;
+}
+// Mueve dentro de su categoría (el orden general se conserva)
+function move(id, d){ const a = C.apps.find(x => x.id === id), l = C.apps.filter(x => x.cat === a.cat), o = l[l.indexOf(a) + d]; if (!o) return; const i = C.apps.indexOf(a), j = C.apps.indexOf(o); C.apps[i] = o; C.apps[j] = a; }
+$('#cfg').addEventListener('change', e => {
+  if (e.target.dataset.keep) { spSave({ keep: +e.target.value }); return; }
+  if (e.target.dataset.cat) { const a = C.apps.find(x => x.id === e.target.closest('[data-id]').dataset.id), v = e.target.value, put = to => { a.cat = to; C.apps = C.apps.filter(x => x !== a); C.apps.push(a); saveC(); cfgY(); toast(`${a.n} → ${C.cats.find(c => c.id === to).n}`); }; if (v === '+') { cfgY(); catDlg(null, put); } else put(v); return; }
+  const k = e.target.dataset.p; if (!k) return; P[k] = e.target.type === 'checkbox' ? e.target.checked : typeof D_PREF[k] === 'number' ? +e.target.value : e.target.value; save('pref', P); theme(); });
+$('#cfg').addEventListener('click', async e => {
+  const t = e.target.closest('button'); if (!t) return; if (t.dataset.t) { TAB = t.dataset.t; cfg(); return; }
+  const a = t.dataset.a, id = t.closest('[data-id]')?.dataset.id, ap = C.apps.find(x => x.id === id), ct = C.cats.findIndex(x => x.id === id), im = IDEAS.find(x => x.id === id), y = scrollY, re = () => { cfg(); scrollTo(0, y); };
+  if (a === 'back') { if (history.state?.cfg) history.back(); else winHome(); } else if (a === 'new') appDlg(null); else if (a === 'edit') appDlg(ap);
+  else if (a === 'hide') { if (ap.hid) delete ap.hid; else ap.hid = true; saveC(); re(); } else if (a === 'up' || a === 'dn') { move(id, a === 'up' ? -1 : 1); saveC(); re(); }
+  else if (a === 'cnew') catDlg(null); else if (a === 'cedit') catDlg(C.cats[ct]); else if (a === 'cup' || a === 'cdn') { const j = ct + (a === 'cup' ? -1 : 1);[C.cats[ct], C.cats[j]] = [C.cats[j], C.cats[ct]]; saveC(); re(); }
+  else if (a === 'dup') drvUp(); else if (a === 'dls') drvList(); else if (a === 'dcn') drvConn(); else if (a === 'dts') drvTest(); else if (a === 'dhu') spHu(); else if (a === 'dof') drvOff(); else if (a === 'exp') { await exp(); cfgY(); } else if (a === 'imp') $('#fJson').click(); else if (a === 'upd') upd(true); else if (a === 'inst') { BIP.prompt(); BIP = null; cfg(); }
+  else if (a === 'reset') { if (await ask('Volver al original', 'Se recuperan las categorías y apps iniciales. Perderás las que hayas añadido y tus cambios. Las ideas se conservan.', 'Volver al original', 1)) { C = factory(); saveC(); cfg(); toast('Recuperado el original'); } }
+  else if (a === 'iadd') { const x = $('#idT').value.trim(); if (!x) return; IDEAS.push({ id: uid(), x, t: Date.now(), ok: 0 }); save('ideas', IDEAS); touch(); cfg(); } else if (a === 'iok') { im.ok = im.ok ? 0 : 1; save('ideas', IDEAS); touch(); re(); }
+  else if (a === 'idel') { if (await ask('Borrar idea', '¿Seguro?', 'Borrar', 1)) { IDEAS = IDEAS.filter(x => x !== im); save('ideas', IDEAS); touch(); re(); } }
+  else if (a === 'ied') { const b = t.closest('.id'); b.querySelector('p').outerHTML = `<textarea>${esc(im.x)}</textarea>`; t.dataset.a = 'isv'; t.textContent = 'Guardar'; b.querySelector('textarea').focus(); } else if (a === 'isv') { const x = t.closest('.id').querySelector('textarea').value.trim(); if (x) im.x = x; save('ideas', IDEAS); touch(); re(); }
+});
+/* ventanas */
+function dlgNew(h){ $('#dlg')?.close(); $('#dlg')?.remove(); const d = document.createElement('dialog'); d.id = 'dlg'; d.innerHTML = h; d.addEventListener('close', () => { d.querySelectorAll('input').forEach(i => i.value = ''); d.remove(); }); document.body.appendChild(d); d.showModal(); return d; }
+const info = t => ask(NAME, t, 'Entendido', 0, 1);
+function ask(ti, tx, si, bad, one){ return new Promise(r => { const d = dlgNew(`<h3>${esc(ti)}</h3><p style="font-size:.86rem">${esc(tx)}</p><div class="r" style="justify-content:flex-end">${one ? '' : '<button class="btn" value="">Cancelar</button>'}<button class="btn ${bad ? 'd' : 'p'}" value="1">${esc(si)}</button></div>`); let v = false; d.querySelectorAll('button').forEach(b => b.onclick = () => { v = !!b.value; d.close(); }); d.addEventListener('close', () => r(v)); }); }
+let ED = null;
+function appDlg(a){
+  ED = a ? clone(a) : { id: uid(), n: '', u: '', d: '', cat: C.cats[0].id, c: PAL[C.apps.length % PAL.length], own: true }; const nw = !a, loc = ED.u.startsWith('../') ? new URL(ED.u, location.href).href : ED.u;
+  const d = dlgNew(`<h3>${nw ? 'Añadir app' : 'Editar app'}</h3><div class="f"><div class="g"><label>Enlace o nombre de la carpeta<input id="eU" inputmode="url" autocapitalize="off" autocomplete="off" value="${esc(loc)}" placeholder="p. ej. nuevaapp"></label><button class="btn" id="eF">Rellenar</button></div>
+    <label>Nombre<input id="eN" maxlength="60" value="${esc(ED.n)}"></label><label>Categoría<select id="eC">${C.cats.map(c => `<option value="${esc(c.id)}" ${c.id === ED.cat ? 'selected' : ''}>${esc(c.n)}</option>`).join('')}<option value="+">＋ Categoría nueva…</option></select></label><label id="eCN" hidden>Nombre de la categoría nueva<input id="eCn" maxlength="40"></label><label>Descripción (sirve para buscarla)<input id="eD" maxlength="160" value="${esc(ED.d)}"></label>
+    <div class="r" style="margin:0"><span id="eI">${icon(ED)}</span><button class="btn" id="eP">Elegir imagen</button><button class="btn" id="eL">Letra o emoji</button><input type="color" id="eK" value="${okC(ED.c) ? ED.c : PAL[0]}" aria-label="Color del icono" ${ED.ic ? 'hidden' : ''}></div><label class="ck"><input type="checkbox" id="eH" ${ED.hid ? 'checked' : ''}>Oculta en la portada</label></div>
+    <div class="r" style="margin-bottom:0">${!nw && ED.own ? '<button class="btn d" id="eX">Quitar</button>' : ''}<span style="flex:1"></span><button class="btn" id="e0">Cancelar</button><button class="btn p" id="e1">Guardar</button></div>`);
+  const ic = () => { ED.n = $('#eN').value; $('#eI').innerHTML = icon(ED); $('#eK').hidden = !!ED.ic; };
+  $('#eC').onchange = () => { $('#eCN').hidden = $('#eC').value !== '+'; }; $('#eN').oninput = ic; $('#eK').oninput = e => { ED.c = e.target.value; ic(); }; $('#eP').onclick = () => $('#fImg').click(); $('#fImg').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (f) try { ED.ic = await shrink(f); ic(); } catch (x) { toast('No se puede leer esa imagen'); } };
+  $('#eL').onclick = () => { const v = prompt('Una letra o un emoji:', ED.l || ''); if (v === null) return; delete ED.ic; const g = [...new Intl.Segmenter('es', { granularity: 'grapheme' }).segment(v.trim())].slice(0, 2).map(s => s.segment).join(''); if (g) ED.l = g; else delete ED.l; if (!okC(ED.c)) ED.c = PAL[5]; ic(); };
+  $('#eF').onclick = async () => { const b = $('#eF'); b.disabled = true; b.textContent = '…'; const r = await probe($('#eU').value); b.disabled = false; b.textContent = 'Rellenar'; if (r.err) return toast(r.err, 4200); if (r.n) $('#eN').value = r.n; if (r.d) $('#eD').value = r.d; if (r.ic) ED.ic = r.ic; if (r.c) ED.c = r.c; ic(); toast(r.ic ? 'Datos encontrados' : 'Encontrada, pero sin icono'); };
+  $('#e0').onclick = () => d.close(); if ($('#eX')) $('#eX').onclick = () => { C.apps = C.apps.filter(x => x.id !== ED.id); saveC(); d.close(); cfg(); toast('Quitada de aquí. La app y sus datos siguen donde estaban.', 3500); };
+  $('#e1').onclick = () => { const raw = $('#eU').value.trim(), u = raw === loc && !nw ? ED.u : normU(raw), n = $('#eN').value.trim(); if (!u) return toast('Escribe un enlace válido'); if (!n) return toast('Falta el nombre'); let cat = $('#eC').value; if (cat === '+') { const cn = $('#eCn').value.trim(); if (!cn) return toast('Falta el nombre de la categoría'); cat = uid(); C.cats.push({ id: cat, n: cn, c: PAL[C.cats.length % PAL.length], cl: false }); }
+    Object.assign(ED, { u, n, d: $('#eD').value.trim() }); if ($('#eH').checked) ED.hid = true; else delete ED.hid; const i = C.apps.findIndex(x => x.id === ED.id), was = i >= 0 ? C.apps[i].cat : null; ED.cat = cat; if (i < 0) C.apps.push(ED); else if (was === cat) C.apps[i] = ED; else { C.apps.splice(i, 1); C.apps.push(ED); } saveC(); d.close(); cfgY(); toast('Guardada'); };
+}
+function catDlg(c, then){
+  const nw = !c, n = nw ? 0 : C.apps.filter(a => a.cat === c.id).length, ot = C.cats.filter(x => x !== c);
+  const d = dlgNew(`<h3>${nw ? 'Crear categoría' : 'Editar categoría'}</h3><div class="f"><div class="g"><label>Nombre<input id="cN" maxlength="40" value="${esc(c?.n)}"></label><input type="color" id="cC" aria-label="Color" value="${c?.c || PAL[C.cats.length % PAL.length]}"></div><label class="ck"><input type="checkbox" id="cL" ${c?.cl ? 'checked' : ''}>Cerrada en la portada</label>${!nw && ot.length && n ? `<label>Si la borras, sus ${n === 1 ? 'app pasa' : n + ' apps pasan'} a<select id="cM">${ot.map(x => `<option value="${esc(x.id)}">${esc(x.n)}</option>`).join('')}</select></label>` : ''}</div>
+    <div class="r" style="margin-bottom:0">${!nw && ot.length ? '<button class="btn d" id="cX">Borrar categoría</button>' : ''}<span style="flex:1"></span><button class="btn" id="c0">Cancelar</button><button class="btn p" id="c1">Guardar</button></div>`);
+  $('#c0').onclick = () => d.close(); $('#c1').onclick = () => { const v = $('#cN').value.trim(); if (!v) return toast('Falta el nombre'); const o = { n: v, c: $('#cC').value, cl: $('#cL').checked }; const id = c?.id || uid(); if (nw) C.cats.push({ id, ...o }); else Object.assign(c, o); d.close(); if (then) then(id); else { saveC(); cfg(); } };
+  if ($('#cX')) $('#cX').onclick = () => { const to = $('#cM')?.value; C.apps.forEach(a => { if (a.cat === c.id) a.cat = to; }); C.cats = C.cats.filter(x => x !== c); saveC(); d.close(); cfg(); toast('Categoría borrada'); };
+}
+async function shrink(b){ const u = URL.createObjectURL(b), im = new Image(); try { await new Promise((ok, no) => { im.onload = ok; im.onerror = no; im.src = u; }); } finally { URL.revokeObjectURL(u); } const c = document.createElement('canvas'); c.width = c.height = 144; const w = im.naturalWidth || 144, h = im.naturalHeight || 144, s = Math.min(w, h); c.getContext('2d').drawImage(im, (w - s) / 2, (h - s) / 2, s, s, 0, 0, 144, 144); return c.toDataURL('image/png'); }
+// Lee la página de la app nueva y su manifiesto (solo en mis sitios)
+async function probe(raw){
+  const u = normU(raw); if (!u) return { err: 'Escribe un enlace o el nombre de una carpeta' }; let base = new URL(u, location.href), r;
+  try { r = await fetch(base.href, { cache: 'no-cache' }); } catch (e) { return { err: 'Ese sitio no deja leer sus datos (o no hay conexión): rellena el nombre a mano' }; } if (!r.ok) return { err: 'No encuentro ninguna app en esa dirección' };
+  base = new URL(r.url); const p = new DOMParser().parseFromString(await r.text(), 'text/html'), at = (s, k) => p.querySelector(s)?.getAttribute(k), o = { n: (p.title || '').trim().slice(0, 60), d: (at('meta[name=description]', 'content') || '').slice(0, 160) }; let ics = [];
+  try { const m = at('link[rel~=manifest]', 'href'); if (m) { const mu = new URL(m, base), j = await (await fetch(mu)).json(); o.n = String(j.short_name || j.name || o.n).slice(0, 60); o.d = String(j.description || o.d).slice(0, 160); if (okC(j.theme_color)) o.c = j.theme_color; ics = (j.icons || []).filter(i => !/^maskable$/.test(i.purpose || '')).sort((a, b) => Math.abs(parseInt(a.sizes) - 192 || 0) - Math.abs(parseInt(b.sizes) - 192 || 0)).map(i => new URL(i.src, mu).href); } } catch (e) {}
+  const l = at('link[rel=apple-touch-icon]', 'href') || at('link[rel~=icon]', 'href'); if (l) ics.push(new URL(l, base).href); for (const i of ics) try { const q = await fetch(i); if (!q.ok) continue; o.ic = await shrink(await q.blob()); break; } catch (e) {} return o;
+}
+/* ===== COPIA LOCAL ===== */
+function dl(name, o){ const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 1)], { type: 'application/json' })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+const pack = () => ({ app: APP, version: VERSION, fecha: new Date().toISOString(), conf: C, pref: P, ideas: IDEAS });
+async function exp(){ dl(`mi-guitarra-${new Date().toISOString().slice(0, 10)}.json`, pack()); BK = { t: Date.now(), n: 0 }; await save('bk', BK); $('#note').hidden = true; toast('Copia descargada'); }
+// Lee y valida una copia (abierta o cifrada) sin tocar nada
+async function readBk(f, c){
+  try { let kk = null, b = f; if (td.decode(await f.slice(0, MG.length).arrayBuffer()) === MG) ({ b, kk } = await decBlob(f, c, () => { toast('', 1); return askPw('Contraseña con la que se hizo esta copia'); })); const o = JSON.parse(await b.text()); toast('', 1); const old = OLD && o.app === OLD.app && Array.isArray(o.data?.ideas); if (old) return { o: { fecha: o.date, conf: C, pref: P, ideas: OLD.ideas(o.data.ideas), old } }; const conf = o.app === APP && clean(o.conf); if (!conf) throw 'x'; return { o: { ...o, conf }, kk }; }
+  catch (e) { toast('', 1); if (e !== 'cancel') await info(e === 'pw' ? 'Contraseña incorrecta o copia dañada. No se ha tocado nada.' : e === 'trunc' ? 'La copia está incompleta. No se ha tocado nada.' : `Ese archivo no es una copia de «${NAME}». No se ha tocado nada.`); return null; }
+}
+async function applyBk(o){
+  if (!await ask('Restaurar copia', o.old ? `Copia de la portada anterior, del ${fdt(o.fecha)}: se recuperan sus ${o.ideas.length} ideas. Tus apps y categorías no cambian.` : `Copia del ${fdt(o.fecha)} con ${o.conf.apps.length} apps y ${o.conf.cats.length} categorías. Sustituirá lo que tienes ahora.`, 'Restaurar')) return false;
+  const pref = { ...D_PREF }; for (const k in D_PREF) if (o.pref && typeof o.pref[k] === typeof D_PREF[k]) pref[k] = o.pref[k]; if (!o.pref?.v) pref.win = 'dentro'; const ideas = okIdeas(o.ideas), bk = { t: BK.t, n: 0 };
+  try { await kvAll({ conf: o.conf, pref, ideas, bk }); } catch (e) { await info('No se pudo restaurar. Tus datos no han cambiado.'); return false; } C = o.conf; P = pref; IDEAS = ideas; BK = bk; $('#note').hidden = true; theme(); cfgY(); toast('Copia restaurada'); return true;
+}
+const okIdeas = l => (Array.isArray(l) ? l : []).filter(i => i && typeof i.x === 'string').map(i => ({ id: String(i.id || uid()), x: i.x, t: +i.t || Date.now(), ok: i.ok ? 1 : 0 }));
+$('#fJson').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; const r = await readBk(f, await spGet()); if (r) applyBk(r.o); };
+/* ===== PUENTE DE GOOGLE DRIVE =====
+   Solo se usa cuando tú lo pides; todo sale de aquí ya cifrado. Nada queda guardado en claro:
+   - La contraseña de copias no se guarda. Solo una clave derivada de ella, de la que no se puede volver atrás.
+   - Esa clave, la dirección y la clave del puente se guardan cifradas con una clave del dispositivo que no se puede extraer.
+   - Se descifran en el momento de usarlas y no se conservan en variables de la app. */
+const te = new TextEncoder(), td = new TextDecoder(), CH = 4194304, IT = 250000, PART = 3145728, SPAD = te.encode(SPX + '/pte/v1'), PUV = /^https:\/\/script\.google\.com\/(a\/macros\/[\w.-]+\/|macros\/)s\/[\w-]+\/exec$/;
+const b64 = u => { let s = ''; u = new Uint8Array(u); for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode(...u.subarray(i, i + 8192)); return btoa(s); }, ub64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), rnd = n => crypto.getRandomValues(new Uint8Array(n)), u32 = n => { const a = new Uint8Array(4); new DataView(a.buffer).setUint32(0, n); return a; }, rd32 = u => new DataView(u.buffer, u.byteOffset).getUint32(0);
+const hex = u => [...new Uint8Array(u)].map(b => b.toString(16).padStart(2, '0')).join(''), sleep = ms => new Promise(r => setTimeout(r, ms)), sha = async s => hex(await crypto.subtle.digest('SHA-256', te.encode(s)));
+let SP = null, DUP = false, DM = ''; const spOn = () => !!(SP && SP.ct), spSave = async o => { SP = { ...SP, ...o }; await kvSet('sp', SP); };
+async function spKey(mk){ let k = await kvGet('dev'); if (!k && mk) { k = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); await kvSet('dev', k); } return k; }
+async function spSet(c){ const k = await spKey(true), iv = rnd(12); await spSave({ iv, ct: new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: SPAD }, k, te.encode(JSON.stringify({ u: c.u, k: c.k, bs: c.bs, bk: c.bk })))) }); }
+async function spGet(){ if (!spOn()) return null; try { return JSON.parse(td.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: SP.iv, additionalData: SPAD }, await spKey(), SP.ct))); } catch (e) { await info('No se pudo leer la conexión con Drive. Vuelve a conectar.'); return null; } }
+async function mkK(p, salt, it = IT){ const s = salt ? ub64(salt) : rnd(16), raw = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: s, iterations: it }, await crypto.subtle.importKey('raw', te.encode(p), 'PBKDF2', false, ['deriveBits']), 256)), o = { bs: b64(s), bk: b64(raw) }; raw.fill(0); return o; }
+const impK = async o => { const r = ub64(o.bk), k = await crypto.subtle.importKey('raw', r, 'AES-GCM', false, ['encrypt', 'decrypt']); r.fill(0); return k; };
+function askPw(t){ return new Promise(r => { const d = dlgNew(`<h3>${esc(t)}</h3><div class="f"><label>Contraseña de copias<input id="pw" type="password" autocomplete="off"></label></div><div class="r" style="justify-content:flex-end"><button class="btn" id="p0">Cancelar</button><button class="btn p" id="p1">Aceptar</button></div>`); let v = null; const ok = () => { v = $('#pw').value; if (v) d.close(); }; $('#p0').onclick = () => d.close(); $('#p1').onclick = ok; $('#pw').onkeydown = e => { if (e.key === 'Enter') ok(); }; d.addEventListener('close', () => r(v)); }); }
+// Cambiar datos, borrar copias o desconectar pide la huella (si la activaste) o la contraseña de copias
+async function spAuth(why){ const c = await spGet(); if (!c) return null; if (SP.cid) try { await navigator.credentials.get({ publicKey: { challenge: rnd(32), rpId: location.hostname, allowCredentials: [{ type: 'public-key', id: ub64(SP.cid) }], userVerification: 'required', timeout: 60000 } }); return c; } catch (e) { toast('Huella no disponible: usa la contraseña de copias', 3000); } const p = await askPw(why); if (!p) return null; if ((await mkK(p, c.bs)).bk !== c.bk) { await info('Contraseña incorrecta.'); return null; } return c; }
+async function spHu(){ if (SP.cid) { if (await ask('Quitar la huella', 'Para los cambios del puente se pedirá la contraseña de copias.', 'Quitar')) await spSave({ cid: null }); return cfgY(); } if (!await spAuth('Activar la huella')) return; try { const c = await navigator.credentials.create({ publicKey: { challenge: rnd(32), rp: { name: NAME, id: location.hostname }, user: { id: rnd(16), name: SPX + '-puente', displayName: NAME + ' · puente' }, pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }], authenticatorSelection: { authenticatorAttachment: 'platform', residentKey: 'preferred', userVerification: 'required' }, timeout: 60000 } }); await spSave({ cid: b64(c.rawId) }); cfgY(); toast('Huella activada'); } catch (e) { toast('No se pudo activar la huella'); } }
+// Formato .gdc, el mismo que en las demás apps
+const gz = (b, T) => new Response(b.stream().pipeThrough(new T('gzip'))).blob();
+async function encBlob(bl, o){ const k = await impK(o), h = te.encode(JSON.stringify({ app: APP, ver: VERSION, salt: o.bs, it: IT, ch: CH, date: new Date().toISOString(), full: true, z: 1 })), parts = [te.encode(MG), u32(h.length), h]; let n = 0; const w = async d => { const iv = rnd(12), ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: u32(n++) }, k, d)); parts.push(u32(ct.length), iv, ct); }; for (let i = 0; i < bl.size; i += CH) await w(new Uint8Array(await bl.slice(i, i + CH).arrayBuffer())); await w(te.encode('GD-FIN')); return new Blob(parts); }
+async function decBlob(f, c, askP){ let o = MG.length; const rd = async n => { const u = new Uint8Array(await f.slice(o, o + n).arrayBuffer()); if (u.length < n) throw 'trunc'; o += n; return u; }, h = JSON.parse(td.decode(await rd(rd32(await rd(4))))), out = []; let kk = c && c.bs === h.salt ? c : null; if (!kk) { const p = await askP(); if (!p) throw 'cancel'; toast('Descifrando…', 6e4); kk = await mkK(p, h.salt, Math.min(5e6, +h.it || IT)); } const k = await impK(kk); let n = 0; for (;;) { const l = rd32(await rd(4)), iv = await rd(12), ct = await rd(l); let d; try { d = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv, additionalData: u32(n++) }, k, ct)); } catch (e) { throw 'pw'; } if (o >= f.size) { if (td.decode(d) !== 'GD-FIN') throw 'trunc'; break; } out.push(d); } return { b: await gz(new Blob(out), DecompressionStream), kk }; }
+// Protocolo del puente, versión 1
+const hmac = async (k, m) => hex(await crypto.subtle.sign('HMAC', await crypto.subtle.importKey('raw', te.encode(k), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']), te.encode(m)));
+async function drvCall(c, a, pr, d){ if (!PUV.test(c.u)) throw 'url'; const ts = Date.now(), n = hex(rnd(16)), ps = JSON.stringify(pr || {}), s = await hmac(c.k, ['1', a, DAPP, ts, n, ps, d ? await sha(d) : ''].join('|')); let r, j; try { r = await fetch(c.u, { method: 'POST', body: JSON.stringify({ v: 1, a, app: DAPP, ts, n, ps, d: d || '', s }), redirect: 'follow', credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' }); } catch (e) { throw 'net'; } try { j = await r.json(); } catch (e) { throw 'resp'; } if (!j || !j.ok) { DM = (j && j.m) || ''; throw (j && j.e) || 'int'; } return j; }
+async function drv(c, a, pr, d){ for (let t = 0; ; t++) try { return await drvCall(c, a, pr, d); } catch (e) { if ((e === 'net' || e === 'resp' || e === 'busy') && t < 2) { await sleep(1500 * (t + 1)); continue; } throw e; } }
+const drvErr = e => typeof e !== 'string' ? 'Error: ' + (e?.message || e) : ({ url: 'La dirección del puente no es válida: debe ser https://script.google.com/…/exec', net: 'Sin conexión, o la dirección del puente no responde.', resp: 'El puente no devolvió una respuesta válida. Revisa que la dirección termina en /exec.', auth: 'La clave del puente no es correcta.', ts: 'La hora del dispositivo no coincide con la de Google: activa la fecha y hora automáticas.', rep: 'Petición repetida: inténtalo otra vez.', nosecret: 'Al puente le falta la propiedad SECRET.', busy: 'El puente está ocupado: inténtalo en un minuto.', nf: 'No se encontró esa copia en Drive.', sz: 'Un trozo llegó incompleto: inténtalo otra vez.', miss: 'La copia en Drive está incompleta: inténtalo otra vez.' }[e] || `Error del puente (${e}${DM ? ': ' + DM : ''})`);
+const fdt = t => t ? new Date(t).toLocaleString('es-ES', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'nunca';
+async function drvUp(){
+  if (!spOn()) return drvConn(); if (DUP) return toast('Ya hay una copia en curso'); DUP = true;
+  try { const c = await spGet(); if (!c) return; toast('Conectando con Drive…', 6e4); const top = ((await drv(c, 'list')).l || [])[0];
+    if (top && top.id !== SP.lastId) { toast('', 1); if (!await ask('Hay una copia más reciente en Drive', `Es del ${fdt(top.d)}, hecha desde otro dispositivo, y no la has cargado aquí. Si subes la tuya será la más reciente y no tendrá lo que cambiaste allí. La otra no se borra.`, 'Subir de todos modos')) return; }
+    toast('Subiendo a Drive…', 6e4); const n = BK.n, now = new Date(), bl = await encBlob(await gz(new Blob([JSON.stringify(pack())]), CompressionStream), c), p2 = x => String(x).padStart(2, '0'), day = `${now.getFullYear()}-${p2(now.getMonth() + 1)}-${p2(now.getDate())}`, id = `${day}_${p2(now.getHours())}-${p2(now.getMinutes())}-${p2(now.getSeconds())}_v${VERSION.replace(/\W/g, '_')}_completa`, tot = Math.max(1, Math.ceil(bl.size / PART));
+    for (let i = 0; i < tot; i++) { const pt = bl.slice(i * PART, (i + 1) * PART); await drv(c, 'put', { id, i: i + 1, sz: pt.size }, b64(await pt.arrayBuffer())); }
+    await drv(c, 'fin', { id, total: tot, size: bl.size, name: `${DAPP}_v${VERSION}_completa_cifrada_${day}.gdc`, keep: SP.keep || 10 }); await spSave({ last: +now, lastId: id }); BK = { t: Date.now(), n: Math.max(0, BK.n - n) }; await save('bk', BK); $('#note').hidden = true; cfgY(); toast('Copia subida a Drive ✓');
+  } catch (e) { toast('', 1); await info('No se pudo subir la copia. Tus datos no han cambiado. ' + drvErr(e)); } finally { DUP = false; }
+}
+function drvForm(c, title, pw, go){
+  const d = dlgNew(`<h3>${title}</h3><p class="h">Son la misma dirección y la misma clave que en tus otras apps.</p><div class="f"><label>Dirección del puente (termina en /exec)<input id="dU" inputmode="url" autocomplete="off" autocapitalize="off" value="${esc(c?.u)}" placeholder="https://script.google.com/macros/s/…/exec"></label><label>Clave del puente<input id="dK" type="password" autocomplete="off" placeholder="${c ? 'Guardada. Vacía, no cambia' : ''}"></label>${pw ? `<label>Contraseña de copias (mínimo 8 caracteres)<input id="dP" type="password" autocomplete="new-password" placeholder="${c ? 'Guardada. Vacía, no cambia' : 'Puedes usar la de tus otras apps'}"></label><label>Repítela<input id="dQ" type="password" autocomplete="new-password"></label><span class="h">Apúntala: en otro dispositivo, sin ella no se abren las copias.</span>` : ''}</div><div class="r" style="justify-content:flex-end"><button class="btn" id="d0">Cancelar</button><button class="btn p" id="d1">Continuar</button></div>`);
+  $('#d0').onclick = () => d.close(); $('#d1').onclick = async () => {
+    const u = $('#dU').value.trim(), k = $('#dK').value.trim() || c?.k || ''; if (!PUV.test(u)) return toast('La dirección debe empezar por https://script.google.com/ y terminar en /exec', 4000); if (k.length < 16) return toast('La clave del puente tiene al menos 16 caracteres', 3500); let p = ''; if (pw) { p = $('#dP').value; if (p !== $('#dQ').value) return toast('Las contraseñas no coinciden'); if (p ? p.length < 8 : !c) return toast('La contraseña de copias necesita al menos 8 caracteres', 3500); }
+    const b = $('#d1'); b.disabled = true; try { await go({ u, k }, p, d); } catch (e) { toast(drvErr(e), 5000); } b.disabled = false; };
+}
+async function drvConn(){ let c = null; if (spOn() && !(c = await spAuth('Cambiar los datos del puente'))) return; drvForm(c, 'Conectar con Drive', true, async (n, p, d) => { toast('Probando conexión…', 6e4); const j = await drv(n, 'ping'); await spSet({ ...n, ...(p ? await mkK(p) : { bs: c.bs, bk: c.bk }) }); d.close(); cfgY(); toast(p && c ? 'Conectado. Las copias anteriores siguen con la contraseña antigua.' : 'Conectado · ' + j.folder, 3500); }); }
+async function drvTest(){ const c = await spGet(); if (!c) return; toast('Probando conexión…', 6e4); try { toast('Conexión correcta · ' + (await drv(c, 'ping')).folder, 3500); } catch (e) { toast('', 1); info(drvErr(e)); } }
+async function drvOff(){ if (!await ask('Desconectar Drive', 'Se quita de este dispositivo. Las copias que ya están en Drive no se borran.', 'Desconectar', 1) || !await spAuth('Desconectar Drive')) return; await kvSet('sp', null); await kvSet('dev', null); SP = null; cfgY(); toast('Desconectado'); }
+async function drvList(){ const c = await spGet(); if (c) return drvShow(c); if (spOn()) return; drvForm(null, 'Restaurar desde Drive', false, async (n, p, d) => { await drv(n, 'ping'); d.close(); await drvShow(n); }); }
+async function drvShow(c){
+  toast('Buscando copias…', 6e4); let L; try { L = (await drv(c, 'list')).l || []; } catch (e) { toast('', 1); return info(drvErr(e)); } toast('', 1);
+  const d = dlgNew(`<h3>Copias en Drive</h3>${L.map((x, i) => `<div class="rw"><span class="n">${esc(fdt(x.d))}${SP?.lastId === x.id ? ' · la de aquí' : ''}</span><button class="btn p" data-i="${i}">Restaurar</button>${spOn() ? `<button class="btn d" data-x="${i}" aria-label="Borrar copia">✕</button>` : ''}</div>`).join('') || '<div class="none">No hay copias en Drive.</div>'}<div class="r" style="justify-content:flex-end"><button class="btn" id="d0">Cerrar</button></div>`); $('#d0').onclick = () => d.close();
+  d.addEventListener('click', async e => { const r = e.target.dataset.i, x = e.target.dataset.x;
+    if (x !== undefined) { const it = L[+x]; d.close(); if (await ask('Borrar copia', `La del ${fdt(it.d)} irá a la papelera de Drive.`, 'Borrar', 1) && await spAuth('Borrar una copia de Drive')) try { await drv(c, 'del', { id: it.id }); toast('Copia borrada'); } catch (z) { await info(drvErr(z)); } drvShow(c); }
+    if (r !== undefined) { const it = L[+r]; d.close(); try { toast('Descargando de Drive…', 6e4); const ps = []; for (let n = 1; n <= it.t; n++) ps.push(ub64((await drv(c, 'get', { id: it.id, i: n })).d)); const bl = new Blob(ps); if (bl.size !== it.s) throw 'miss'; const o = await readBk(bl, c); if (!o || !await applyBk(o.o)) return; if (!spOn() && o.kk) await spSet({ ...c, ...o.kk }); await spSave({ lastId: it.id }); cfgY(); } catch (z) { toast('', 1); info('No se pudo descargar la copia. No se ha tocado nada. ' + drvErr(z)); } } });
+}
+const drvHtml = () => `<h2>Copia en Google Drive</h2>${spOn() ? `<p class="h">Conectado · carpeta Apps/Backups/${DAPP} · última subida desde aquí: ${fdt(SP.last)}</p><div class="r"><button class="btn p" data-a="dup">⬆ Subir copia</button><button class="btn" data-a="dls">Ver copias y restaurar</button></div><label class="op">Copias que se conservan en Drive<select data-keep="1">${[5, 10, 20, 30].map(x => `<option ${(SP.keep || 10) === x ? 'selected' : ''}>${x}</option>`).join('')}</select></label><div class="r"><button class="btn" data-a="dts">Probar</button><button class="btn" data-a="dcn">Cambiar datos</button><button class="btn" data-a="dhu">${SP.cid ? 'Quitar huella' : 'Huella para los cambios'}</button><button class="btn d" data-a="dof">Desconectar</button></div>` : '<p class="h">Usa el mismo puente que tus otras apps. Solo se sube cuando tú lo pides, y sale de aquí ya cifrado.</p><div class="r"><button class="btn p" data-a="dcn">Conectar con Drive</button><button class="btn" data-a="dls">Restaurar desde Drive</button></div>'}`;
+function bkAsk(){ if (!BK.n && !BK.t) return; const m = BK.t ? (Date.now() - BK.t) / 2.63e9 : 0; if (BK.n < P.bkC && !(BK.t && m >= P.bkM && BK.n)) return; $('#noteT').textContent = BK.n === 1 ? 'Hay 1 cambio sin copia.' : `Hay ${BK.n} cambios sin copia.`; $('#noteY').textContent = spOn() ? 'Subir a Drive' : 'Descargar copia'; $('#note').hidden = false; }
+$('#noteN').onclick = () => $('#note').hidden = true; $('#noteY').onclick = () => spOn() ? drvUp() : exp();
+/* ===== VERSIÓN NUEVA E INSTALACIÓN ===== */
+let BIP = null, UT = 0, NO = ''; addEventListener('beforeinstallprompt', e => { e.preventDefault(); BIP = e; if (!$('#cfg').hidden && TAB === 'mas') cfg(); });
+async function upd(hand){ if (!hand && Date.now() - UT < 6e5) return; UT = Date.now(); let v = ''; try { const r = await fetch('sw.js?t=' + UT, { cache: 'no-store' }); v = r.ok ? ((await r.text()).match(/VERSION = '([\w.]+)'/) || [])[1] : ''; } catch (e) {} if (!v) { if (hand) toast('No se puede comprobar: ¿hay conexión?'); return; } if (v === VERSION) { if (hand) toast('Tienes la última versión'); return; } if (!hand && (WINS.length || NO === v || $('#dlg'))) return;
+  if (!await ask('Hay una versión nueva', `Tienes la ${VERSION} y ya está la ${v}. Tus datos no se tocan.${WINS.length ? ' Se cerrarán las apps que tienes abiertas.' : ''}`, 'Actualizar')) { NO = v; return; } try { await (await navigator.serviceWorker.getRegistration())?.update(); await fetch('./', { cache: 'reload' }); } catch (e) {} location.reload(); }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') upd(); });
+/* ===== ARRANQUE ===== */
+(async () => {
+  try { let [c, p, i, b, l] = await Promise.all(['conf', 'pref', 'ideas', 'bk', 'last'].map(kvGet)); SP = await kvGet('sp') || null; if (c) { C = clean(c) || C; if (JSON.stringify(C) !== JSON.stringify(c)) save('conf', C); } else if (OLD) ({ i, l } = await OLD.load() || { i, l }); if (p) { P = { ...D_PREF, ...p }; if (!p.v) { P.win = 'dentro'; P.v = 2; save('pref', P); } } if (Array.isArray(i)) IDEAS = i; if (b) BK = b; if (Array.isArray(l)) LAST = l; } catch (e) {}
+  if (history.state) history.replaceState(null, ''); theme(); render(); bkAsk(); if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {}); setTimeout(upd, 4000);
 })();
 </script>
 </body>
