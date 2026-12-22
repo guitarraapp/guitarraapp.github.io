@@ -111,7 +111,7 @@ dialog h3{font-size:1rem;margin-bottom:7px}
 <input type="file" id="fJson" hidden><input type="file" id="fImg" accept="image/*" hidden>
 <script>
 'use strict';
-const VERSION = '4.1.0', APP = 'mi-guitarra', NAME = 'Mi guitarra', SPX = 'gh', DAPP = 'guitarra', MG = 'GHENC1\n';
+const VERSION = '4.1.1', APP = 'mi-guitarra', NAME = 'Mi guitarra', SPX = 'gh', DAPP = 'guitarra', MG = 'GHENC1\n';
 /* ===== LO QUE VIENE DE FÁBRICA =====
    Si algún día se pierden los datos y no hay copia, la página vuelve a quedar así.
    Una app añadida aquí en una versión futura aparece sola, sin tocar lo que hayas configurado. */
@@ -146,7 +146,7 @@ const db = () => dbp ||= new Promise((ok, no) => { const q = indexedDB.open(DBN,
 const kvGet = async k => { const d = await db(); return new Promise((ok, no) => { const q = d.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); }); };
 const kvSet = async (k, v) => { const d = await db(); return new Promise((ok, no) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = () => ok(); t.onerror = t.onabort = () => no(t.error); }); };
 const kvAll = async o => { const d = await db(); return new Promise((ok, no) => { const t = d.transaction('kv', 'readwrite'), s = t.objectStore('kv'); for (const k in o) s.put(o[k], k); t.oncomplete = () => ok(); t.onerror = t.onabort = () => no(t.error); }); };
-const clone = o => JSON.parse(JSON.stringify(o)), D_PREF = { theme: 'auto', size: 'g', last: true, win: 'dentro', v: 2, bkM: 1, bkC: 1 };
+const clone = o => JSON.parse(JSON.stringify(o)), D_PREF = { theme: 'auto', size: 'n', last: true, win: 'dentro', v: 3, bkM: 1, bkC: 1 };
 const factory = () => ({ cats: clone(D_CATS), apps: clone(D_APPS), seen: D_APPS.map(a => a.id), seenC: D_CATS.map(c => c.id) });
 let C = factory(), P = { ...D_PREF }, IDEAS = [], BK = { t: 0, n: 0 }, LAST = [], TAB = 'apps';
 const save = async (k, v) => { try { await kvSet(k, v); return true; } catch (e) { toast('No se ha podido guardar en este navegador', 4000); return false; } };
@@ -365,7 +365,7 @@ async function upd(hand){ if (!hand && Date.now() - UT < 6e5) return; UT = Date.
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') upd(); });
 /* ===== ARRANQUE ===== */
 (async () => {
-  try { let [c, p, i, b, l] = await Promise.all(['conf', 'pref', 'ideas', 'bk', 'last'].map(kvGet)); SP = await kvGet('sp') || null; if (c) { C = clean(c) || C; if (JSON.stringify(C) !== JSON.stringify(c)) save('conf', C); } else if (OLD) ({ i, l } = await OLD.load() || { i, l }); if (p) { P = { ...D_PREF, ...p }; if (!p.v) { P.win = 'dentro'; P.v = 2; save('pref', P); } } if (Array.isArray(i)) IDEAS = i; if (b) BK = b; if (Array.isArray(l)) LAST = l; } catch (e) {}
+  try { let [c, p, i, b, l] = await Promise.all(['conf', 'pref', 'ideas', 'bk', 'last'].map(kvGet)); SP = await kvGet('sp') || null; if (c) { C = clean(c) || C; if (JSON.stringify(C) !== JSON.stringify(c)) save('conf', C); } else if (OLD) ({ i, l } = await OLD.load() || { i, l }); if (p) { P = { ...D_PREF, ...p }; if (!p.v) { P.win = 'dentro'; P.v = 2; save('pref', P); } if (OLD && P.v < 3) { P.size = 'n'; P.v = 3; save('pref', P); } } if (Array.isArray(i)) IDEAS = i; if (b) BK = b; if (Array.isArray(l)) LAST = l; } catch (e) {}
   if (history.state) history.replaceState(null, ''); theme(); render(); bkAsk(); if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {}); setTimeout(upd, 4000);
 })();
 </script>

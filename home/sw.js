@@ -1,5 +1,5 @@
 // Service worker de «Mi guitarra»: guarda solo los archivos de esta carpeta. No atiende a las demás apps ni toca sus cachés.
-const VERSION = '4.1.0';   // igual que en index.html
+const VERSION = '4.1.1';   // igual que en index.html
 const P = 'home-', CACHE = P + VERSION, BASE = new URL('./', self.location).href;
 const ICONS = 'afinador bateria cursos editorpdf gimnasio loop metronomo oido partituras plan ritmos solfeo teoria visor'.split(' ').map(n => `icons/${n}.png`);
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', ...ICONS];
